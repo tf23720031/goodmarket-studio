@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GoodMarket Studio 專題介紹</title>
+<meta name="claude:search" content="Interactive project site in Chinese for GoodMarket Studio, a tool that tells exhibition teams what to keep after a show. Visitors rotate a 3D booth, try a two-item example with a slider, cancel events and see how many items to keep. Includes how-to steps, phone UI, comparison, trial results, Gantt chart, team roles, SWOT and FAQ. Charcoal, cream and baby blue portfolio style.">
+<meta name="description" content="展覽結束後，展板和燈箱該留幾件？GoodMarket Studio 幫你算。">
+<meta property="og:title" content="GoodMarket Studio 專題介紹">
+<meta property="og:description" content="展覽結束後，展板和燈箱該留幾件？可以直接試用。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tf23720031.github.io/goodmarket-studio/">
+<meta property="og:image" content="https://tf23720031.github.io/goodmarket-studio/img/expo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f1f20'/%3E%3Cpath d='M7 22V9h5v13zM14 22V13h5v9zM21 22V6h4v16z' fill='%23d5e5f7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Mr+Dafoe&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1f1f20;--cream:#fffdf5;--sky:#d5e5f7;--deep:#8db8e6;--mute:#5b5c60;--line:#1f1f20}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:#38383b}
+body{max-width:1680px;margin:0 auto;padding:0 max(clamp(6px,1.4vw,20px),env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(clamp(6px,1.4vw,20px),env(safe-area-inset-left));background:#38383b;color:var(--ink);font:500 16px/1.6 Montserrat,'Noto Sans TC',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h2{font-size:clamp(32px,4.6vw,52px);line-height:1.1;font-weight:900;letter-spacing:-.02em}
+h2,h3,figcaption{text-wrap:balance}
+h3{font-size:20px;line-height:1.3;font-weight:900}
+.script{font-family:'Mr Dafoe',cursive;font-weight:400;letter-spacing:0}
+.board{border-radius:26px;margin-top:14px;padding:clamp(26px,4.4vw,60px) clamp(18px,4.4vw,64px);position:relative}
+.cream{background:var(--cream)}.dark{background:var(--ink);color:var(--cream)}.sky{background:var(--sky)}
+.lead{max-width:62ch;margin-top:12px;color:var(--mute)}.dark .lead{color:#c9c9c6}.sky .lead{color:#3b4654}
+button{font:700 15px/1.2 Montserrat,'Noto Sans TC',Arial,sans-serif;color:inherit;cursor:pointer;min-height:44px}
+.pill{border:2px solid var(--line);border-radius:14px;background:var(--sky);padding:10px 20px;color:var(--ink);text-decoration:none;font-weight:700;display:inline-flex;align-items:center;transition:transform .2s,box-shadow .2s}
+.pill:hover{transform:translate(-2px,-3px);box-shadow:4px 5px 0 var(--ink)}
+:focus-visible{outline:3px solid #2f7fd6;outline-offset:3px}
+@media (hover:none){.pill:hover,.modes button:hover,.flow li:hover,.nums div:hover,.rb button:hover,.sw4 section:hover,.w3 div:hover,.steps li:hover{transform:none!important;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.modes button,.seg button{white-space:nowrap}
+@media(max-width:560px){.gr.kd{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:14px}.kd>span{width:100%}.kd .gb{height:auto;min-height:36px;padding:6px 12px}.kd .gb::before{content:attr(data-m) "　";color:var(--sky);white-space:pre}}
+@media(max-width:380px){.modes{left:8px;right:8px;gap:6px}.modes button{padding:8px 10px;font-size:14px}.seg button{padding:6px 2px;font-size:13px}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;overscroll-behavior-x:contain;padding-top:env(safe-area-inset-top)!important;z-index:20;background:var(--ink);color:var(--cream);border-radius:0 0 20px 20px;display:flex;justify-content:space-around;overflow-x:auto;scrollbar-width:none;padding:0 10px}
+nav a{flex:none;color:inherit;text-decoration:none;font-weight:700;padding:16px 14px;position:relative}
+nav a::after{content:'';position:absolute;left:14px;right:14px;bottom:10px;height:3px;border-radius:3px;background:var(--deep);transform:scaleX(0);transition:transform .25s}
+nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+#top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;min-height:min(660px,calc(100svh - 80px));padding-block:32px}
+.brand{position:relative;font-size:clamp(44px,6.5vw,92px);line-height:.9;font-weight:900;letter-spacing:-.055em}
+.brand{width:max-content;max-width:100%;padding-right:.55em}.brand .script{position:absolute;left:44%;top:62%;font-size:1.12em;line-height:1;transform:rotate(-7deg);white-space:nowrap;text-shadow:3px 0 var(--cream),-3px 0 var(--cream),0 3px var(--cream),0 -3px var(--cream)}
+#top .say{margin:clamp(64px,8vw,104px) 0 24px;font-size:clamp(17px,1.6vw,21px);line-height:1.6;max-width:25em;font-weight:700}
+.stage{position:relative;border:2px solid var(--line);border-radius:26px;background:var(--sky);height:clamp(300px,min(52vw,calc(100svh - 96px)),620px);overflow:hidden}
+.stage canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.modes{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:8px;justify-content:center}
+.modes button{border:2px solid var(--line);border-radius:14px;background:var(--cream);padding:8px 16px;transition:transform .2s}
+.modes button:hover{transform:translateY(-3px)}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.tip{position:absolute;left:18px;top:14px;font-size:14px;font-weight:700}
+.nogl{position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;font-weight:700}
+@media(max-width:820px){#top{grid-template-columns:minmax(0,1fr);min-height:0}.stage{height:clamp(280px,min(100vw,calc(100svh - 96px)),460px)}#top .say{margin-top:64px}nav{justify-content:flex-start}}
+</style>
+<nav aria-label="頁面導覽"><a href="#what">這是什麼</a><a href="#story">看例子</a><a href="#studio">試用</a><a href="#screens">手機畫面</a><a href="#compare">差在哪</a><a href="#research">試算結果</a><a href="#plan">時程分工</a><a href="#faq">常見問題</a></nav>
+<header id="top" class="board cream" style="margin-top:14px">
+  <div>
+    <h1 class="brand">GOOD<br>MARKET<span class="script">Studio</span></h1>
+    <p class="say">展覽結束後，展板和燈箱要留還是丟？這個工具幫你算出該留幾件，下一場才不用重做。</p>
+    <a class="pill" href="#studio">試用看看</a>
+  </div>
+  <div class="stage" id="stage">
+    <p class="tip" id="tip">按住左右拖，可以轉動</p>
+    <div class="modes" role="group" aria-label="展位狀態"><button id="m0" aria-pressed="true">展出中</button><button id="m1" aria-pressed="false">拆下來</button><button id="m2" aria-pressed="false">收進倉庫</button></div>
+  </div>
+</header>
+
+<style>
+.w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.w3 div{border:2px solid var(--line);border-radius:22px;padding:22px;background:var(--sky);transition:transform .25s}.w3 div:hover{transform:translateY(-6px)}
+.w3 div:nth-child(2){background:var(--ink);color:var(--cream)}.w3 div:nth-child(3){background:var(--deep)}
+.w3 p{margin-top:8px}
+@media(max-width:760px){.w3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="what" class="board cream">
+  <h2>GoodMarket Studio 是什麼？</h2>
+  <p class="lead">一個網頁工具。展覽拆下來之後，它會告訴你：展板、展示台、燈箱各留幾件比較划算。</p>
+  <div class="w3">
+    <div><h3>給誰用</h3><p>自己有展板和燈箱、一年要辦好幾場展覽的公司或團隊。</p></div>
+    <div><h3>什麼時候用</h3><p>展覽剛結束，要決定哪些東西搬回倉庫的時候。</p></div>
+    <div><h3>會得到什麼</h3><p>該留幾件、為什麼、大概要花多少錢，還有哪一場展覽最該先問清楚。</p></div>
+  </div>
+</section>
+
+<style>
+.bento{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px}
+.bento .board{margin-top:14px}
+.flow{display:grid;gap:10px;margin-top:24px}
+.flow li{list-style:none;display:flex;gap:14px;align-items:center;padding:13px 18px;border-radius:16px;background:#303033;transition:transform .25s,background .25s}
+.flow li:hover{transform:translateX(10px);background:#44444a}
+.flow b{color:var(--deep);flex:none;width:5em}
+.bento .cream{container-type:inline-size}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.nums div{border:2px solid var(--line);border-radius:18px;background:var(--sky);padding:16px clamp(6px,2cqi,12px);text-align:center;transition:transform .2s}
+.nums div:hover{transform:rotate(-2deg) translateY(-4px)}
+.nums strong{display:block;font-size:clamp(15px,6.5cqi,46px);line-height:1.1;font-weight:900;letter-spacing:-.04em}
+.nums span{font-size:14px;line-height:1.4;display:block;margin-top:6px}
+@media(max-width:820px){.bento{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<div class="bento" id="why">
+  <section class="board dark">
+    <h2>展覽結束，<span style="display:inline-block">東西要留還是丟？</span></h2>
+    <ul class="flow">
+      <li><b>說不準</b><span>下一場展覽可能會辦，也可能臨時取消。</span></li>
+      <li><b>放不下</b><span>全部留著，倉庫會爆滿。</span></li>
+      <li><b>要重做</b><span>全部丟掉，下次又要花錢做新的。</span></li>
+    </ul>
+  </section>
+  <section class="board cream">
+    <h2>我們先用電腦試算過</h2>
+    <p class="lead">數字是我們自己假設的，還沒有用到真實公司的資料。</p>
+    <div class="nums">
+      <div><strong data-n="108">108</strong><span>種不同情況</span></div>
+      <div><strong data-n="3240">3,240</strong><span>次試算</span></div>
+      <div><strong data-n="35640">35,640</strong><span>筆結果都重算核對過</span></div>
+    </div>
+    <p class="lead">這學期要做三件事：訪問 5–10 位做展覽的人、把工具做出來、再試算一次確認結果。</p>
+  </section>
+</div>
+
+<style>
+.pic{display:block;width:100%;height:auto;border:2px solid var(--line);border-radius:22px;object-fit:cover}
+footer .pic{border-color:#6a6a70}
+.trip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(12px,2vw,24px)}
+.trip figure{margin:0;transition:transform .35s cubic-bezier(.2,1.5,.4,1)}.trip figure:nth-child(odd){transform:rotate(-1.2deg)}.trip figure:nth-child(2){transform:translateY(14px) rotate(1deg)}
+.trip figure:hover{transform:scale(1.04)}
+.trip figcaption{font-weight:700;margin-top:12px;text-align:center}
+@media(max-width:700px){.trip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:8px 18px 14px}.trip figure{flex:none;width:78%;scroll-snap-align:center}}
+</style>
+<section class="board sky" aria-label="展覽結束後的流程"><div class="trip">
+<figure><img class="pic" src="img/expo.jpg" width="1200" height="900" alt="布置好的展位，有展板、展示台和燈箱"><figcaption>展覽進行中</figcaption></figure>
+<figure><img class="pic" src="img/tear.jpg" width="1200" height="900" alt="拆到一半的展位，旁邊堆著木箱"><figcaption>展覽結束，拆下來</figcaption></figure>
+<figure><img class="pic" src="img/store.jpg" width="1200" height="900" alt="倉庫層架上放滿展板、燈箱和箱子"><figcaption>倉庫只有這麼大</figcaption></figure>
+</div></section>
+
+<style>
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.pair figure{margin:0;border:2px solid var(--line);border-radius:22px;overflow:hidden;background:#fff;transition:transform .35s cubic-bezier(.2,1.5,.4,1),box-shadow .3s}
+.pair figure.win{transform:translateY(-8px);box-shadow:0 8px 0 var(--deep)}
+.pair img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.pair figcaption{padding:16px 20px}.pair figcaption p{margin-top:4px}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;margin-top:24px}
+.play>div{border:2px solid var(--line);border-radius:22px;padding:22px;background:#fff}
+.play .say2{background:var(--ink);color:var(--cream);border-radius:18px;padding:18px;margin-top:14px;font-weight:700;font-size:18px;min-height:6.6em}
+.opt{margin-top:14px}.opt:first-of-type{margin-top:10px}.opt span{display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.opt i{display:block;height:24px;border-radius:9px;border:2px solid var(--line);background:var(--sky);margin-top:5px;transition:width .35s}
+.opt.best i{background:var(--ink)}
+@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}.pair figcaption{padding:12px 14px}}
+</style>
+<section id="story" class="board cream">
+  <h2>用一個小例子看懂</h2>
+  <p class="lead">倉庫只剩一個位置，下面兩組東西只能留一組。你會留哪一組？（這是簡單的假設例子）</p>
+  <div class="pair">
+    <figure id="fa"><img src="img/itemA.jpg" width="960" height="720" alt="四片靠牆放的展板"><figcaption><h3>展板組</h3><p>下一場<b>一定會用到</b>。丟掉的話，重做要 1,500 元。</p></figcaption></figure>
+    <figure id="fb"><img src="img/itemB.jpg" width="960" height="720" alt="四個發亮的燈箱"><figcaption><h3>燈箱組</h3><p>下一場<b>不一定用得到</b>。丟掉又剛好要用，重做要 3,000 元。</p></figcaption></figure>
+  </div>
+  <div class="play">
+    <div><label for="chance">用到燈箱的機會：<span id="chv"></span></label><input type="range" id="chance" min="0" max="100" step="5" value="70">
+      <p style="font-size:15px;color:var(--mute)">拉拉看，答案會改變。留任何一組，都要付 300 元保管。</p><p class="say2" id="ssay" aria-live="polite"></p></div>
+    <div><h3>平均大概要花多少錢</h3><div id="opts"></div><p class="note" id="first"></p></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;counter-reset:s}
+.steps li{list-style:none;border-radius:22px;background:#303033;padding:20px;transition:transform .25s,background .25s;display:flex;flex-direction:column;gap:8px}
+.steps li:hover{transform:translateY(-8px);background:#434348}
+.steps p{color:#d2d2ce;font-size:15px}
+.mini{height:118px;border-radius:16px;background:var(--sky);color:var(--ink);padding:14px;display:grid;align-content:center;gap:9px;font-weight:700;font-size:14px;margin-bottom:6px}
+.mini u{display:flex;justify-content:space-between;text-decoration:none;background:var(--cream);border:2px solid var(--line);border-radius:9px;padding:3px 10px}
+.mini em{height:12px;border:2px solid var(--line);border-radius:8px;background:linear-gradient(90deg,var(--ink) var(--p),#fff var(--p));animation:sl 4s ease-in-out infinite alternate}@property --p{syntax:'<percentage>';inherits:false;initial-value:60%}@keyframes sl{from{--p:25%}to{--p:85%}}
+.mini .n{display:flex;justify-content:space-around;text-align:center;font-size:13px}.mini .n b{display:block;font-size:32px;line-height:1.1;font-weight:900}
+@media(max-width:480px){.play>div,.pair figcaption{padding:14px}.opt span{font-size:15px}}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how" class="board dark">
+  <h2>怎麼用？四個步驟</h2>
+  <ol class="steps" style="padding:0;margin-bottom:0">
+    <li><div class="mini" aria-hidden="true"><u><span>展板</span>40 件</u><u><span>燈箱</span>20 件</u></div><h3>輸入有什麼東西</h3><p>填上展板、展示台、燈箱各有幾件，倉庫放得下多少。</p></li>
+    <li><div class="mini" aria-hidden="true"><span>設計週特展 70%</span><em></em><span>品牌快閃店 50%</span><em style="animation-delay:-2s"></em></div><h3>寫下接下來的展覽</h3><p>每一場要用幾件、會辦的機會大概多少。不確定就先估。</p></li>
+    <li><div class="mini" aria-hidden="true"><div class="n"><span><b>22</b>展板</span><span><b>26</b>展示台</span><span><b>12</b>燈箱</span></div></div><h3>看該留幾件</h3><p>工具會算出答案，並說明為什麼。最後還是由人決定。</p></li>
+    <li><div class="mini" aria-hidden="true"><u style="text-decoration:line-through"><span>科技展攤位</span>不辦了</u><u><span>展板</span>少留 2 件</u></div><h3>有變動就再算一次</h3><p>有展覽取消，按一下就知道哪些東西不用留了。</p></li>
+  </ol>
+  <p style="margin-top:26px"><a class="pill" href="#studio">自己試試看</a></p>
+</section>
+
+<style>
+#studio .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:end}
+.desk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;margin-top:26px}
+.pane:last-child{align-self:start;position:sticky;top:74px}.pane{border:2px solid var(--line);border-radius:22px;padding:20px;background:#fff}
+.ev{border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:12px;background:var(--cream);transition:opacity .3s,background .3s,transform .3s}
+.ev.off{opacity:.62;background:#ecebe6;transform:scale(.985)}.ev.ok{background:var(--sky)}
+.ev .r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.ev small{font-size:14px;color:var(--mute);font-weight:500}
+.seg{display:flex;border:2px solid var(--line);border-radius:12px;overflow:hidden;margin-top:10px}
+.seg button{flex:1;border:0;background:transparent;padding:6px;border-left:2px solid var(--line)}.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+input[type=range]{width:100%;height:44px;accent-color:var(--ink);margin:0;cursor:pointer}
+label{font-weight:700;display:block}
+.ask{border-radius:20px;background:var(--ink);color:var(--cream);padding:20px;position:relative;overflow:hidden}
+.ask strong{display:block;font-size:clamp(24px,2.8vw,34px);line-height:1.2;font-weight:900;margin:4px 0}
+.ask .script{color:var(--deep);font-size:32px;line-height:1.1}
+.ask p{color:#d7d7d3;font-size:15px}
+.keep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.keep div{border:2px solid var(--line);border-radius:18px;padding:14px 10px;text-align:center;background:var(--sky)}
+.pane{container-type:inline-size}.keep strong{font-size:clamp(28px,11cqi,46px);line-height:1;font-weight:900;display:block;font-variant-numeric:tabular-nums}
+.keep em{font-style:normal;font-size:14px;display:block;min-height:1.6em;font-weight:700}
+.pop{animation:pop .45s}@keyframes pop{40%{transform:scale(1.12) rotate(-2deg)}}
+.store{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;margin:8px 0 6px}
+.store i{aspect-ratio:1;border-radius:3px;border:1.5px solid #bdbbb2;transition:background .3s,border-color .3s;transition-delay:calc(var(--i)*4ms)}
+.store .a{background:var(--cream);border-color:var(--ink)}.store .b{background:var(--ink);border-color:var(--ink)}.store .c{background:var(--deep);border-color:var(--ink)}
+.why{display:grid;gap:8px;margin-top:12px;font-size:15px;line-height:1.5}
+.why li{list-style:none;padding-left:14px;position:relative}.why li::before{content:'';position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--deep)}
+.cost{display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--line);margin-top:14px;padding-top:12px;font-weight:900}
+.cost span:last-child{font-size:22px;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+@media(max-width:900px){.desk{grid-template-columns:minmax(0,1fr)}.pane{padding:16px}.pane:last-child{position:static}}
+</style>
+<section id="studio" class="board cream">
+  <div class="head"><div><h2>試試看：少辦一場，要留幾件？</h2><p class="lead">左邊按「不辦了」，或拉動「會辦的機會」，結果會馬上更新。展覽名稱、數量和金額都是範例。</p></div>
+  <div style="display:flex;gap:10px"><button class="pill" id="undo">上一步</button><button class="pill" id="reset">重新開始</button></div></div>
+  <div class="desk">
+    <div class="pane"><h3>接下來有哪些展覽</h3><div id="events"></div>
+      <div class="two"><div><label for="cap">倉庫有多大 <span id="capv"></span></label><input type="range" id="cap" min="24" max="120" step="4"></div>
+      <div><label for="hold">放一件要花多少 <span id="holdv"></span></label><input type="range" id="hold" min="30" max="600" step="10"></div></div></div>
+    <div class="pane">
+      <div class="ask" aria-live="polite"><span class="script">Ask first</span><strong id="askn"></strong><p id="askp"></p></div>
+      <div class="keep" id="keep"></div>
+      <div style="margin-top:16px"><b>倉庫用了 <span id="use"></span></b><div class="store" id="store" aria-hidden="true"></div></div>
+      <ul class="why" id="why2"></ul>
+      <div class="cost"><span>估計總共要花</span><span id="cost"></span></div>
+    </div>
+  </div>
+  <p class="note">怎麼算的：留一件要付保管的錢，不留的話下次要花錢重做。如果重做比較貴，就留下來；倉庫放不下時，先放掉比較不划算的。重做一件的費用假設是：展板 500 元、展示台 800 元、燈箱 1,100 元。燈箱比較大，占 2 格。</p>
+</section>
+
+<style>
+.rail{display:flex;gap:clamp(18px,3vw,38px);overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 6px 22px;scrollbar-width:thin}
+.ph{flex:none;width:min(272px,78vw);scroll-snap-align:center}
+.dev{height:556px;border-radius:42px;background:var(--ink);padding:9px;box-shadow:0 16px 0 -6px #a9c6e6;transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+.ph:nth-child(odd) .dev{transform:rotate(-1.6deg)}.ph:nth-child(even) .dev{transform:rotate(1.4deg) translateY(12px)}
+.ph:hover .dev{transform:translateY(-10px)}
+.scr{height:100%;border-radius:34px;background:var(--cream);overflow:hidden;padding:40px 15px 14px;position:relative;font-size:14px;line-height:1.45;display:flex;flex-direction:column;gap:10px}
+.scr::before{content:'';position:absolute;top:10px;left:50%;width:78px;height:20px;margin-left:-39px;border-radius:12px;background:var(--ink)}
+.scr h4{margin:0;font-size:22px;line-height:1.2;font-weight:900}
+.scr .c{border:2px solid var(--line);border-radius:16px;padding:10px 12px;background:#fff}
+.scr .c b{display:block}
+.scr .big{font-size:42px;font-weight:900;line-height:1}
+.scr .bt{margin-top:auto;border-radius:16px;background:var(--ink);color:var(--cream);font-weight:700;min-height:46px;width:100%;border:0}
+.scr .bt.alt{background:var(--sky);color:var(--ink);border:2px solid var(--line);margin-top:0}
+.bar{height:12px;border-radius:8px;border:2px solid var(--line);background:#fff;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--deep);transition:width .5s}
+.ph>p{text-align:center;margin-top:28px;font-weight:700}
+.ph>p small{display:block;font-weight:500;font-size:14px;color:#3b4654}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.spec>div{border:2px solid var(--line);border-radius:20px;background:var(--cream);padding:18px}
+.sw{display:flex;margin-top:12px;border:2px solid var(--line);border-radius:14px;overflow:hidden}.sw span{flex:1;padding:28px 6px 8px;font-size:13px;text-align:center}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.st span{border:2px solid var(--line);border-radius:12px;padding:7px 13px;font-weight:700;font-size:14px}
+@media(max-width:360px){.keep{gap:6px}.keep div{padding:12px 4px}.keep em{font-size:13px}.gr{grid-template-columns:4.6em repeat(12,minmax(0,1fr));font-size:13px}.gb{letter-spacing:-.03em}}
+@media(max-width:820px){.spec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="screens" class="board sky">
+  <div class="head" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:end"><div><h2>用手機也能看</h2><p class="lead">這五個畫面可以按。在手機上改，上面的結果也會跟著變。</p></div><div style="display:flex;gap:10px"><button class="pill" id="prev" aria-label="上一個畫面">上一個</button><button class="pill" id="next" aria-label="下一個畫面">下一個</button></div></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="手機畫面"></div>
+  <div class="spec">
+    <div><h3>用到的顏色</h3><div class="sw"><span style="background:#1f1f20;color:#fffdf5">炭黑</span><span style="background:#fffdf5">米白</span><span style="background:#d5e5f7">淡藍</span><span style="background:#8db8e6">強調藍</span></div></div>
+    <div><h3>展覽的三種狀態</h3><div class="st"><span style="background:#fffdf5">還不確定</span><span style="background:#d5e5f7">確定要辦</span><span style="background:#ecebe6;text-decoration:line-through">不辦了</span></div><p class="note">除了顏色也有寫字，色弱的人也看得懂。</p></div>
+    <div><h3>好不好用</h3><p style="margin-top:10px;font-size:15px">按鈕夠大，手指好按。每個結果都會說明原因。按錯了可以按「上一步」。</p></div>
+  </div>
+</section>
+
+<style>
+.ct{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;border:2px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
+.ct th,.ct td{text-align:left;padding:15px 18px;border-top:1px solid #e4e1d6;vertical-align:top}.ct thead th{background:var(--ink);color:var(--cream);border:0}
+.ct tbody th{font-weight:900;width:20%}.ct .us>*{background:var(--sky);border-top:2px solid var(--line)}
+@media(max-width:700px){.ct thead{display:none}.ct,.ct tbody,.ct tr,.ct th,.ct td{display:block;width:auto!important}.ct td{border:0;padding:2px 18px 10px}.ct td::before{content:attr(data-l) '：';font-weight:900}.ct .us>*{border-top:0}.ct .us th{border-top:2px solid var(--line)}}
+</style>
+<section id="compare" class="board cream">
+  <h2>跟現在的做法差在哪？</h2>
+  <p class="lead">其他做法都有好用的地方。我們只想補上「該留幾件」這一塊。</p>
+  <table class="ct"><thead><tr><th>做法</th><th>好的地方</th><th>還缺什麼</th></tr></thead><tbody>
+    <tr><th scope="row">靠經驗決定</th><td data-l="好的地方">最快，不用輸入資料</td><td data-l="還缺什麼">換一個人可能就有不同答案，也很難說明原因</td></tr>
+    <tr><th scope="row">用 Excel</th><td data-l="好的地方">大家都會用，也能自己寫公式</td><td data-l="還缺什麼">要自己想算法；展覽一有變動，就要自己改</td></tr>
+    <tr><th scope="row">租借管理軟體</th><td data-l="好的地方">會管理庫存；活動取消後，東西會馬上變回可以借</td><td data-l="還缺什麼">我們查過兩套的說明，沒看到會建議該留幾件</td></tr>
+    <tr class="us"><th scope="row">GoodMarket Studio</th><td data-l="好的地方">直接說該留幾件、為什麼，以及先問哪一場</td><td data-l="還缺什麼">還在做，也還沒有真的公司用過</td></tr>
+  </tbody></table>
+  <p class="note">兩套軟體是 Rentman 和 Current RMS。我們只看了官方說明，沒有實際用過。</p>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.res>div:first-child{container-type:inline-size}.huge{font-size:clamp(60px,25cqi,176px);line-height:.9;font-weight:900;letter-spacing:-.07em;color:var(--sky);font-variant-numeric:tabular-nums}
+.rb{display:grid;gap:12px}
+.rb button{border:0;background:#303033;border-radius:18px;padding:14px 18px;text-align:left;color:var(--cream);width:100%;transition:background .2s,transform .2s}
+.rb button:hover{transform:translateX(-6px)}.rb button[aria-pressed=true]{background:#4a4a50}
+.rb span{display:flex;justify-content:space-between;gap:12px}
+.rb i{display:block;height:16px;border-radius:9px;background:var(--deep);margin-top:9px;transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1)}@keyframes grow{from{transform:scaleX(.1)}}
+.rb .top i{background:var(--cream)}
+@media(max-width:820px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="research" class="board dark">
+  <div class="res">
+    <div><h2>先問清楚一場，也許能少花錢</h2><p class="huge" id="huge">4.07%</p><p class="lead" id="rtext" style="min-height:5em"></p></div>
+    <div class="rb" id="rb" role="group" aria-label="平均可以少花多少"></div>
+  </div>
+  <p class="lead" style="max-width:none;font-size:15px;margin-top:28px">這是用假設的數字試算出來的，還不能當成定論。最上面那項是跟我們的簡單算法比，其他三項是跟複雜算法比。另外也假設問客戶不用花錢，而且客戶的回答都是對的。這學期會把這些條件補上，再試算一次。</p>
+</section>
+
+<style>
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.who button{border:2px solid var(--line);border-radius:14px;background:#fff;padding:8px 15px}.who button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.gt{border:2px solid var(--line);border-radius:22px;background:#fff;overflow:hidden}
+.gr{display:grid;grid-template-columns:7.6em repeat(12,minmax(0,1fr));align-items:center;min-height:54px;border-top:1px solid #e4e1d6;padding:0 12px 0 16px;font-weight:700}
+.gr.h{border:0;background:var(--ink);color:var(--cream);min-height:44px}.gr.h span{grid-column:span 2;text-align:center}
+.gb{height:36px;border-radius:12px;border:2px solid var(--line);background:var(--sky);display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1.1;text-align:center;transition:opacity .3s,transform .35s cubic-bezier(.2,1.5,.4,1),background .3s;padding:0 5px;overflow:hidden}
+.gb.k{background:var(--ink);color:var(--cream)}
+.gt.pick .gb{opacity:.18}.gt.pick .gb.on{opacity:1;transform:scale(1.03);background:var(--deep);color:var(--ink)}
+.job{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.job div{border-radius:18px;background:var(--sky);padding:15px 17px}.job small{font-size:14px;display:block}.job b{display:block;line-height:1.4;margin-top:3px}
+@media(max-width:820px){.gr{grid-template-columns:5.4em repeat(12,minmax(0,1fr));padding:0 6px 0 9px;font-size:14px}.gb{font-size:13px;border-radius:9px;padding:0 2px}.job{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="plan" class="board cream">
+  <h2>六個人怎麼分工</h2>
+  <p class="lead">2027 年 1–6 月。點一個人，看他負責哪些事。</p>
+  <div class="who" id="who" role="group" aria-label="角色"></div>
+  <div class="gt" id="gt"></div>
+  <div class="job" id="job" aria-live="polite"></div>
+</section>
+
+<style>
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.now>div{border:2px solid var(--line);border-radius:22px;padding:22px;background:var(--cream)}.now>div:nth-child(1){background:var(--ink);color:var(--cream)}.now>div:nth-child(3){background:transparent;border-style:dashed}
+.now ul{display:grid;gap:8px;margin-top:12px}.now li{list-style:none;padding-left:18px;position:relative}.now li::before{content:'';position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--deep)}
+.later{margin-top:38px}.later .trip{margin-top:18px}
+@media(max-width:760px){.now{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="status" class="board sky">
+  <h2>現在做到哪裡？</h2>
+  <div class="now">
+    <div><h3>已經做好</h3><ul><li>想清楚要解決什麼問題</li><li>用假設的數字試算過 3,240 次</li><li>這個可以操作的網頁範例</li></ul></div>
+    <div><h3>這學期要做</h3><ul><li>訪問 5–10 位做展覽的人</li><li>做出可以存資料的正式版</li><li>找同學或業者試用，再修改</li><li>重新試算「先問哪一場」</li></ul></div>
+    <div><h3>這學期不做</h3><ul><li>公司之間互相借東西</li><li>幫忙設計新的展位</li><li>給一般家庭用的版本</li></ul></div>
+  </div>
+  <div class="later"><h3>以後也許能用在這些地方</h3><p class="lead">它們也會重複用到東西、也要找地方放。不過這只是想法，還沒去驗證。</p>
+  <div class="trip">
+    <figure><img class="pic" src="img/theatre.jpg" width="960" height="720" alt="有藍色布幕、沙發和立燈的小舞台"><figcaption>劇場的布景和道具</figcaption></figure>
+    <figure><img class="pic" src="img/market.jpg" width="960" height="720" alt="兩個有條紋棚頂的市集攤位"><figcaption>市集的棚子和攤位</figcaption></figure>
+    <figure><img class="pic" src="img/shop.jpg" width="960" height="720" alt="店裡的層架、圓形展示台和燈箱"><figcaption>店面的層架和展示台</figcaption></figure>
+  </div></div>
+</section>
+
+<style>
+.sw4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.sw4 section{border-radius:26px;padding:clamp(20px,3vw,38px);position:relative;overflow:hidden;transition:transform .3s}
+.sw4 section:hover{transform:translateY(-6px)}
+.sw4 .L{position:absolute;right:14px;bottom:-.22em;font-size:clamp(120px,19vw,240px);font-weight:900;line-height:1;opacity:.09;pointer-events:none}
+.sw4 h2{font-size:clamp(28px,3.4vw,40px)}
+.sw4 ul{display:grid;gap:9px;margin-top:16px;position:relative}.sw4 li{list-style:none;padding-left:18px;position:relative}.sw4 li::before{content:'';position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:currentColor}
+footer{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center}
+footer .t{display:grid;gap:10px}footer .t div{border:2px solid #6a6a70;border-radius:16px;padding:13px 17px}footer .t b{color:var(--deep);margin-right:10px}
+@media(max-width:700px){.sw4,footer{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="sw4" id="swot">
+  <section class="cream"><span class="L" aria-hidden="true">S</span><h2>我們的優點</h2><ul><li>已經試算過，而且有重算核對</li><li>算法簡單，講得出為什麼要留、為什麼要丟</li><li>六個人分工，寫程式和計算都有人做</li><li>去訪問的人會接著幫忙做系統，知道使用者要什麼</li></ul></section>
+<section class="dark"><span class="L" aria-hidden="true">W</span><h2>我們的不足</h2><ul><li>還沒訪問過做展覽的人</li><li>金額和取消機會都是自己假設的</li><li>參考的論文大多只看過摘要</li><li>只有一學期，不能做太多功能</li></ul></section>
+<section class="sky"><span class="L" aria-hidden="true">O</span><h2>有利的地方</h2><ul><li>台灣有研究提到，訂做的木作展完後沒有人回收</li><li>我們查過兩套租借軟體，說明裡沒提到會建議留幾件</li><li>劇場和活動可能也有一樣的困擾</li><li>有 AI 幫忙，寫程式和測試會比較快</li></ul></section>
+<section style="background:var(--deep)"><span class="L" aria-hidden="true">T</span><h2>要小心的地方</h2><ul><li>受訪的人可能不能決定要留還是丟</li><li>公司可能不想給我們看金額和行程</li><li>別的軟體之後也可能做一樣的功能</li><li>對方可能覺得用 Excel 就好</li></ul></section>
+</div>
+<style>
+.fq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
+.fq details{border:2px solid var(--line);border-radius:18px;background:#fff;margin-bottom:10px;overflow:hidden}
+.fq summary{cursor:pointer;list-style:none;padding:16px 54px 16px 20px;font-weight:900;font-size:17px;position:relative;min-height:44px}
+.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:'+';position:absolute;right:20px;top:8px;font-size:28px;transition:transform .25s}.fq details[open] summary::after{transform:rotate(45deg)}
+.fq details[open] summary{background:var(--sky)}.fq details p{padding:14px 20px 18px}
+@media(max-width:760px){.fq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="faq" class="board cream"><div class="fq">
+  <div><h2>大家可能會問</h2><p class="lead">點問題，看答案。</p></div>
+  <div>
+    <details open><summary>為什麼不全部留下來就好？</summary><p>因為倉庫要錢，空間也有限。如果下一場根本不會用到，留著就是白付保管費。</p></details>
+    <details><summary>「會辦的機會」要怎麼填？</summary><p>先用自己的經驗估。客戶說「應該會辦」可以填 80%，完全說不準就填 50%。之後知道更多，再改就好。</p></details>
+    <details><summary>如果機會估錯了怎麼辦？</summary><p>答案會變差一點。我們試過故意少估或多估 20%：用現在這套簡單算法，平均會多花約 3.4% 和 1.6%。所以不用估得很準，但也不要亂填。</p></details>
+    <details><summary>為什麼要「先問哪一場」？</summary><p>不是每一場都一樣重要。有些展覽就算問清楚了，該留的東西還是一樣。工具會找出問了最有幫助的那一場。</p></details>
+    <details><summary>這是 AI 幫我決定的嗎？</summary><p>不是。數字是用固定的算法算的，每次輸入一樣，答案就一樣。要留還是丟，最後由人決定。</p></details>
+    <details><summary>真的可以省錢嗎？</summary><p>還不知道。現在的結果都是用假設的數字算的。要訪問業者、拿到真實資料後，才能回答這一題。</p></details>
+    <details><summary>壞掉或不安全的東西也會叫我留嗎？</summary><p>工具看不出東西有沒有壞。要先請人檢查，壞掉的不要算進去。</p></details>
+  </div></div>
+</section>
+
+<footer class="board dark">
+  <div><h2>第一步：找人聊聊</h2><p class="lead">先問做展覽的人，平常怎麼決定要留還是丟。如果大家根本沒有這個困擾，我們就換題目方向，不會硬做。</p><div class="t" style="margin-top:22px"><div><b>2 月底</b>約好 5 位受訪者</div><div><b>3 月底</b>決定要不要照這個方向做</div><div><b>5 月底</b>不再加新功能</div><div><b>6 月</b>口試或交件，日期還沒確定</div></div></div>
+  <img class="pic" src="img/interview.jpg" width="1200" height="900" alt="圓桌旁有兩張椅子、兩杯咖啡和一本筆記，後面是展板">
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script id="engine">
+const TY=[{n:'展板',I:40,w:1,b:500},{n:'展示台',I:40,w:1,b:800},{n:'燈箱',I:20,w:2,b:1100}];
+const prob=e=>e.st==='yes'?1:e.st==='no'?0:e.p;
+// probability-weighted demand totals for one period and one item type
+function dist(ev,t,k){let o=[[0,1]];ev.filter(e=>e.t===t).forEach(e=>{const p=prob(e);o=o.flatMap(([d,q])=>[[d,q*(1-p)],[d+e.d[k],q*p]])});return o}
+function gain(ev,k,j){let g=0;for(const t of[0,1])for(const[d,q]of dist(ev,t,k))if(d>=j)g+=q;return g*TY[k].b}
+function rule(ev,h,W){const u=[];TY.forEach((T,k)=>{for(let j=1;j<=T.I;j++){const n=gain(ev,k,j)-h;if(n>1e-9)u.push({k,j,n,r:n/T.w})}});
+  u.sort((a,b)=>a.r-b.r||a.n-b.n||TY[b.k].w-TY[a.k].w||b.k-a.k||b.j-a.j);let v=u.reduce((s,x)=>s+TY[x.k].w,0);while(v>W)v-=TY[u.shift().k].w;
+  const s=[0,0,0];u.forEach(x=>s[x.k]++);return s}
+function cost(ev,h,s){let c=h*(s[0]+s[1]+s[2]);TY.forEach((T,k)=>{for(const t of[0,1])for(const[d,q]of dist(ev,t,k))c+=q*T.b*Math.max(d-s[k],0)});return c}
+// expected saving if event i were confirmed before deciding
+function ask(ev,h,W,i){const e=ev[i];if(e.st!=='maybe')return 0;const now=cost(ev,h,rule(ev,h,W));let a=0;
+  for(const[st,q]of[['yes',e.p],['no',1-e.p]]){const v=ev.map((x,j)=>j===i?{...x,st}:x);a+=q*cost(v,h,rule(v,h,W))}return Math.max(0,now-a)}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,fmt=n=>Math.round(n).toLocaleString('en-US');
+const START={h:100,W:72,ev:[{n:'設計週特展',m:'上半年',t:0,p:.7,st:'maybe',d:[18,12,8]},{n:'品牌快閃店',m:'上半年',t:0,p:.5,st:'maybe',d:[10,16,4]},{n:'文創市集展',m:'下半年',t:1,p:.8,st:'maybe',d:[14,8,6]},{n:'科技展攤位',m:'下半年',t:1,p:.5,st:'maybe',d:[16,18,9]}]};
+const copy=o=>JSON.parse(JSON.stringify(o));
+let S=copy(START),hist=[],last=null,diff=[0,0,0],kept=[0,0,0],scene=null;
+const push=()=>{hist.push(copy(S));if(hist.length>40)hist.shift()};
+$('events').innerHTML=S.ev.map((e,i)=>`<div class="ev" id="ev${i}"><div class="r"><h3>${e.n}</h3><small>${e.m}，要用展板 ${e.d[0]}、展示台 ${e.d[1]}、燈箱 ${e.d[2]}</small></div>
+<div class="seg" role="group" aria-label="${e.n}狀態">${[['maybe','還不確定'],['yes','確定要辦'],['no','不辦了']].map(([v,t])=>`<button data-i="${i}" data-st="${v}">${t}</button>`).join('')}</div>
+<label for="p${i}" style="margin-top:8px">會辦的機會 <span id="pv${i}"></span></label><input type="range" id="p${i}" min="5" max="95" step="5"></div>`).join('');
+$('store').innerHTML=Array.from({length:120},(_,i)=>`<i style="--i:${i}"></i>`).join('');
+$('keep').innerHTML=TY.map((t,k)=>`<div id="k${k}"><span>${t.n}</span><strong id="kn${k}"></strong><em id="kd${k}"></em></div>`).join('');
+const phone=(id,cap,sub)=>`<div class="ph"><div class="dev"><div class="scr" id="${id}"></div></div><p>${cap}<small>${sub}</small></p></div>`;
+$('rail').innerHTML=phone('s1','所有展覽','哪幾場還不確定')+phone('s2','先問哪一場','問清楚可以少花多少')+phone('s3','該留幾件','每種東西各留多少')+phone('s4','如果不辦了','先看差多少再決定')+phone('s5','最後確認','人看過東西才算數');
+const word={maybe:'還不確定',yes:'確定要辦',no:'不辦了'};
+function draw(){
+  const s=rule(S.ev,S.h,S.W),c=cost(S.ev,S.h,s),vals=S.ev.map((_,i)=>ask(S.ev,S.h,S.W,i)),top=vals.indexOf(Math.max(...vals)),has=vals[top]>.5;
+  diff=last?s.map((x,k)=>x-last[k]):[0,0,0];const moved=last&&diff.some(x=>x);last=s;kept=s;
+  S.ev.forEach((e,i)=>{const b=$('ev'+i);b.className='ev'+(e.st==='no'?' off':e.st==='yes'?' ok':'');b.querySelectorAll('[data-st]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.st===e.st));
+    const p=$('p'+i);p.value=Math.round(e.p*100);p.disabled=e.st!=='maybe';$('pv'+i).textContent=e.st==='maybe'?Math.round(e.p*100)+'%':word[e.st]});
+  $('cap').value=S.W;$('capv').textContent=S.W+' 格';$('hold').value=S.h;$('holdv').textContent=S.h+' 元';
+  $('askn').textContent=has?'先問「'+S.ev[top].n+'」會不會辦':'現在不用急著問';
+  $('askp').textContent=has?`先知道答案再決定留幾件，估計最多可以少花 ${fmt(vals[top])} 元。`:'先問清楚也不會省更多錢。';
+  s.forEach((x,k)=>{$('kn'+k).textContent=x;const d=diff[k];$('kd'+k).textContent=d>0?'多留 '+d+' 件':d<0?'少留 '+-d+' 件':'共 '+TY[k].I+' 件';if(moved&&d){const q=$('k'+k);q.classList.remove('pop');void q.offsetWidth;q.classList.add('pop')}});
+  const used=s.reduce((a,x,k)=>a+x*TY[k].w,0),cells=$('store').children;let n=0;
+  s.forEach((x,k)=>{for(let j=0;j<x*TY[k].w;j++)cells[n++].className='abc'[k]});for(let j=n;j<120;j++){cells[j].className='';}
+  for(let j=0;j<120;j++)cells[j].style.visibility=j<S.W?'visible':'hidden';
+  $('use').textContent=used+'／'+S.W+' 格';
+  const why=TY.map((T,k)=>{if(s[k]===T.I)return `${T.n}全部留下，因為重做比保管貴。`;const g=gain(S.ev,k,s[k]+1);
+    return g>S.h?`${T.n}留 ${s[k]} 件。再多留也划算，但倉庫放不下了。`:`${T.n}留 ${s[k]} 件就夠。再多留一件，保管要 ${S.h} 元，估計只省 ${fmt(g)} 元。`});
+  $('why2').innerHTML=why.map(t=>`<li>${t}</li>`).join('');$('cost').textContent=fmt(c)+' 元';$('undo').disabled=!hist.length;$('undo').style.opacity=hist.length?1:.45;
+  // phones share the same state
+  $('s1').innerHTML=`<h4>接下來的展覽</h4>`+S.ev.map(e=>`<div class="c" style="background:${e.st==='yes'?'var(--sky)':e.st==='no'?'#ecebe6':'#fff'}"><b style="${e.st==='no'?'text-decoration:line-through':''}">${e.n}</b>${e.m}，${word[e.st]}${e.st==='maybe'?` ${Math.round(e.p*100)}%<div class="bar"><i style="width:${e.p*100}%"></i></div>`:''}</div>`).join('');
+  $('s2').innerHTML=`<h4>${has?'先問這一場':'不用急著問'}</h4><div class="c" style="background:var(--sky)"><b>${has?S.ev[top].n:'每一場都夠清楚了'}</b>${has?'問清楚最多可少花':'可以少花'}<div class="big">${fmt(has?vals[top]:0)}</div>元</div>`+S.ev.map((e,i)=>`<div><b>${e.n}</b> ${e.st==='maybe'?fmt(vals[i])+' 元':word[e.st]}<div class="bar"><i style="width:${has?vals[i]/vals[top]*100:0}%"></i></div></div>`).join('')+(has?`<button class="bt" data-i="${top}" data-st="yes">改成確定要辦</button>`:'');
+  $('s3').innerHTML=`<h4>這次留 ${s[0]+s[1]+s[2]} 件</h4>`+TY.map((T,k)=>`<div class="c"><b>${T.n}</b><span class="big">${s[k]}</span> ／${T.I} 件<div class="bar"><i style="width:${s[k]/T.I*100}%"></i></div></div>`).join('')+`<div>倉庫用了 ${used}／${S.W} 格</div>`;
+  const act=S.ev.map((e,i)=>({e,i})).filter(x=>x.e.st!=='no'),im=act.map(({e,i})=>{const r=rule(S.ev.map((x,j)=>j===i?{...x,st:'no'}:x),S.h,S.W);return{e,i,d:r.reduce((a,b)=>a+b,0)-s.reduce((a,b)=>a+b,0)}});
+  $('s4').innerHTML=`<h4>如果不辦了</h4>`+(im.length?im.map(x=>`<div class="c"><b>${x.e.n}</b>${x.d<0?'少留 '+-x.d+' 件':x.d>0?'多留 '+x.d+' 件':'件數不變'}<button class="bt alt" style="min-height:44px;margin-top:6px" data-i="${x.i}" data-st="no">這場不辦了</button></div>`).slice(0,3).join(''):'<div class="c">所有展覽都不辦了。</div>')+(im.length>3?'<div>還有 1 場沒列出來</div>':'');
+  $('s4').style.overflowY='auto';
+  $('s5').innerHTML=`<h4>最後再看一次</h4><div class="c"><b>留下</b>${TY.map((T,k)=>T.n+' '+s[k]).join('、')}</div><div class="c"><b>不留</b>${TY.map((T,k)=>T.n+' '+(T.I-s[k])).join('、')}</div><div class="c"><b>要請人檢查</b>有沒有壞、安不安全、是不是自己的</div><div class="c" style="background:var(--sky)"><b>估計總共要花</b>${fmt(c)} 元</div><div style="margin-top:auto">正式版會在這裡放確認按鈕，並記下是誰決定的。</div>`;
+  if(scene)scene.sync();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const v=S.ev[+b.dataset.i];if(v.st===b.dataset.st)return;push();v.st=b.dataset.st;draw()});
+S.ev.forEach((_,i)=>{const p=$('p'+i);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S.ev[i].p=p.value/100;draw()})});
+for(const[id,k]of[['cap','W'],['hold','h']]){const p=$(id);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S[k]=+p.value;draw()})}
+$('undo').onclick=()=>{if(hist.length){S=hist.pop();draw()}};$('reset').onclick=()=>{push();S=copy(START);draw()};
+const step=d=>$('rail').scrollBy({left:d*300,behavior:calm?'auto':'smooth'});$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('rail').addEventListener('keydown',e=>{if(e.target!==$('rail'))return;if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+// small example: one free slot, two sets
+function story(){const q=$('chance').value/100,o=[['兩組都丟',1500+3000*q],['留展板組',300+3000*q],['留燈箱組',1800]],m=Math.min(...o.map(x=>x[1])),tie=Math.abs(o[1][1]-o[2][1])<1;
+  $('chv').textContent=Math.round(q*100)+'%';$('opts').innerHTML=o.map(x=>`<div class="opt ${x[1]-m<1?'best':''}"><span><b>${x[0]}${x[1]-m<1?'（最省）':''}</b><b>${fmt(x[1])} 元</b></span><i style="width:${x[1]/4500*100}%"></i></div>`).join('');
+  $('fa').classList.toggle('win',tie||o[1][1]<o[2][1]);$('fb').classList.toggle('win',tie||o[2][1]<o[1][1]);
+  $('ssay').textContent=tie?'剛好一半機會時，留哪一組都一樣，平均都要花 1,800 元。':o[1][1]<o[2][1]?'燈箱比較可能用不到，所以留展板組比較省。':'燈箱重做很貴，又很可能會用到，所以留燈箱組比較省。';
+  const sv=m-((1-q)*300+q*1800);$('first').textContent=sv<1?'答案已經很確定，不用再問客戶。':`如果先問客戶，確定燈箱會不會用到，再決定留哪一組，平均最多還能少花 ${fmt(sv)} 元。這就是「先問清楚」的好處。`}
+$('chance').addEventListener('input',story);story();
+
+// research
+const RS=[['換成更複雜的算法',1.33,'算得更複雜，省下的錢卻不多。所以我們用簡單的算法就好。'],['隨便挑一場先問',2.48,'不特別挑，隨便先問清楚一場會不會辦。'],['先問最重要的那一場',4.07,'挑對要問的那一場，平均可以少花 4.07%。這是我們這學期最想弄清楚的事。'],['四場全部都先知道',12.17,'省最多，但現實中很難全部先問到。']];
+let ani=0;function pick(i){$('rb').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('rtext').textContent=RS[i][2];const to=RS[i][1],from=parseFloat($('huge').textContent),t0=performance.now(),id=++ani;
+  if(calm){$('huge').textContent=to.toFixed(2)+'%';return}(function f(t){if(id!==ani)return;const q=Math.min(1,Math.max(0,(t-t0)/500));$('huge').textContent=(from+(to-from)*(1-(1-q)**3)).toFixed(2)+'%';if(q<1)requestAnimationFrame(f)})(t0)}
+$('rb').innerHTML=RS.map((r,i)=>`<button class="${i===2?'top':''}"><span><b>${r[0]}</b><b>${r[1]}%</b></span><i style="width:${r[1]/12.17*100}%"></i></button>`).join('');
+$('rb').querySelectorAll('button').forEach((b,i)=>{b.onclick=()=>pick(i);b.onmouseenter=()=>pick(i)});pick(2);
+
+// plan
+const RO=[['組長＋訪談','約受訪者、排進度','訪問、整理重點','幫忙做系統、整合成果','訪談重點、進度表'],['報告＋訪談','看論文、想訪談問題','記錄訪談內容','先幫忙做系統，再寫報告','論文整理、期末報告'],['計算 A','寫試算程式','跑完試算、決定算法','把算法放進系統','試算程式和結果'],['計算 B','另外寫一份來對答案','核對結果，換數字再試','測試系統、檢查數字','核對紀錄、測試報告'],['後端','建資料庫、匯入資料','算出該留幾件','修問題、放上網','後端和資料庫'],['前端','做出可以按的草稿','照訪談結果做畫面','接上後端、修問題','網站畫面']];
+const GA=[['準備訪談',1,4,'組長、報告',[0,1]],['訪問業者',5,4,'組長、報告',[0,1]],['電腦試算',1,8,'計算 A、B 互相對答案',[2,3]],['做出系統',3,8,'前後端，5 月加 2 人',[0,1,4,5]],['測試修改',9,3,'全員',[0,1,2,3,4,5]],['寫報告',9,4,'全員',[0,1,2,3,4,5]]];
+$('gt').innerHTML='<div class="gr h"><b>工作</b>'+[1,2,3,4,5,6].map(m=>`<span>${m} 月</span>`).join('')+'</div>'+GA.map(g=>`<div class="gr"><span>${g[0]}</span><div class="gb" data-r="${g[4]}" style="grid-column:${g[1]+1}/span ${g[2]}">${g[3]}</div></div>`).join('')+`<div class="gr kd"><span>重要日期</span><div class="gb k" data-m="1–2 月" style="grid-column:2/span 4">約到 5 位</div><div class="gb k" data-m="3 月" style="grid-column:6/span 2">定方向</div><div class="gb k" data-m="4–5 月" style="grid-column:8/span 4">不再加功能</div><div class="gb k" data-m="6 月" style="grid-column:12/span 2">口試</div></div>`;
+$('who').innerHTML=RO.map(r=>`<button>${r[0]}</button>`).join('');
+let role=-1;function who(i){role=role===i?-1:i;$('who').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===role));$('gt').classList.toggle('pick',role>=0);
+  $('gt').querySelectorAll('[data-r]').forEach(b=>b.classList.toggle('on',b.dataset.r.split(',').includes(''+role)));const r=RO[role]||['','約人、看論文、做草稿','訪談、試算、做主要功能','合在一起、測試、寫報告','企劃書、系統、期末報告'];
+  $('job').innerHTML=['1–2 月','3–4 月','5–6 月','要交什麼'].map((t,k)=>`<div><small>${t}</small><b>${r[k+1]}</b></div>`).join('')}
+$('who').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>who(i));who(-1);
+
+// nav state and one-time number count
+const links=[...document.querySelectorAll('nav a')],spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollTo({left:a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:calm?'auto':'smooth'})}})}),{rootMargin:'-30% 0px -60% 0px'});
+links.forEach(a=>{const t=document.querySelector(a.hash);if(t)spy.observe(t)});
+if(!calm){const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cnt.unobserve(e.target);const N=+e.target.dataset.n,t0=performance.now();(function f(t){const q=Math.min(1,Math.max(0,(t-t0)/900));e.target.textContent=fmt(N*(1-(1-q)**3));if(q<1)requestAnimationFrame(f)})(t0)}));document.querySelectorAll('[data-n]').forEach(x=>cnt.observe(x))}
+
+// 3D booth: every part has a booth pose, a sorted pose and a warehouse pose
+function booth(){
+  const T=window.THREE,box=$('stage');if(!T)throw 0;
+  const R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.outputEncoding=T.sRGBEncoding;
+  box.prepend(R.domElement);R.domElement.setAttribute('role','img');R.domElement.setAttribute('aria-label','可旋轉的展位模型：展板、展示台與燈箱');
+  const sc=new T.Scene(),cam=new T.OrthographicCamera(-5,5,5,-5,.1,80),world=new T.Group();sc.add(world);
+  sc.add(new T.HemisphereLight(0xffffff,0xc9d6e6,.72));const sun=new T.DirectionalLight(0xfff1dc,.42);sun.position.set(6,11,7);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9});sun.shadow.bias=-.002;sc.add(sun);
+  const M=c=>new T.MeshLambertMaterial({color:new T.Color(c).convertSRGBToLinear()}),ink=new T.LineBasicMaterial({color:0x1f1f20});
+  const mk=(w,h,d,m)=>{const g=new T.BoxGeometry(w,h,d),o=new T.Mesh(g,m);o.castShadow=o.receiveShadow=true;o.add(new T.LineSegments(new T.EdgesGeometry(g),ink));return o};
+  const floor=mk(7.4,.24,6,M(0x2b2b2d));floor.position.y=-.12;world.add(floor);
+  const carpet=new T.Mesh(new T.PlaneGeometry(6.2,4.9),M(0xf3efe2));carpet.rotation.x=-Math.PI/2;carpet.position.y=.012;carpet.receiveShadow=true;world.add(carpet);
+  const art=n=>{const c=document.createElement('canvas');c.width=128;c.height=320;const x=c.getContext('2d');x.fillStyle=['#fffdf5','#d5e5f7','#fffdf5','#1f1f20','#fffdf5'][n%5];x.fillRect(0,0,128,320);x.fillStyle=n%5===3?'#fffdf5':'#1f1f20';
+    if(n%5===0){x.beginPath();x.arc(64,120,42,0,7);x.fill()}else if(n%5===1){for(let i=0;i<6;i++)x.fillRect(18,60+i*32,92-i*11,14)}else if(n%5===2){x.fillStyle='#8db8e6';x.fillRect(0,170,128,150);x.fillStyle='#1f1f20';x.beginPath();x.moveTo(20,170);x.lineTo(64,80);x.lineTo(108,170);x.fill()}else if(n%5===3){x.font='900 84px Arial';x.textAlign='center';x.fillText('GM',64,180,112)}else{x.lineWidth=12;x.beginPath();x.arc(64,150,40,0,7);x.stroke()}
+    const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return new T.MeshLambertMaterial({map:t})};
+  const P=[];const add=(o,k,p,r)=>{world.add(o);P.push({o,k,i:P.filter(x=>x.k===k).length,a:[...p,0,r||0]})};
+  const white=M(0xfffdf5);
+  for(let i=0;i<5;i++){const a=art(i);add(mk(1.08,2.7,.1,[white,white,white,white,a,a]),0,[-2.24+i*1.12,1.36,-2.2])}
+  for(let i=0;i<3;i++){const a=art(i+1);add(mk(1.08,2.7,.1,[white,white,white,white,a,a]),0,[-2.85,1.36,-1.55+i*1.12],Math.PI/2)}
+  for(const[x,z,h]of[[-1.4,-.5,.8],[.1,.6,1.05],[1.5,-.6,.65],[1.9,1.4,.9]])add(mk(.8,h,.8,M(0x1f1f20)),1,[x,h/2+.02,z]);
+  for(const[x,z]of[[-1.7,.95],[.95,-1.35],[2.7,.2]]){const m=new T.MeshLambertMaterial({color:new T.Color(0x8db8e6).convertSRGBToLinear(),emissive:new T.Color(0x9fc8f2).convertSRGBToLinear(),emissiveIntensity:.35});add(mk(.55,1.7,.4,m),2,[x,.87,z])}
+  // rack
+  const rack=new T.Group();for(const y of[0,2.75]){const s=mk(5.6,.09,1.5,M(0xfffdf5));s.position.y=y+.05;rack.add(s)}for(const x of[-2.75,2.75])for(const z of[-.7,.7]){const s=mk(.09,4,.09,M(0x1f1f20));s.position.set(x,2,z);rack.add(s)}rack.position.set(.1,-6,-1.2);world.add(rack);
+  const cnt=k=>P.filter(p=>p.k===k).length;let look=1.05,mode=0,yaw=.62,vy=0,drag=null,live=true,seen=true;
+  function target(p){const keep=p.i<Math.round(cnt(p.k)*kept[p.k]/TY[p.k].I);
+    if(mode===0)return p.a.concat(1);
+    if(mode===1){const x=[-2.2,.1,2.2][p.k];return p.k===0?[x,.12+p.i*.13,.2,-Math.PI/2,0,1]:p.k===1?[x+(p.i%2)*.95-.4,p.a[1],-.9+Math.floor(p.i/2)*1.5,0,0,1]:[x+.2+p.i*.12,.87,-1.2+p.i*1.05,0,0,1]}
+    if(!keep)return[3.4+p.i*.5,.5,3.6+p.k*.4,.4,1,.001];
+    return p.k===0?[-2.2+p.i*.42,1.42,-1.2,0,Math.PI/2,.96]:p.k===1?[-.45+p.i*.72,2.82+p.a[1]*.72,-1.2,0,0,.72]:[-2.25+p.i*.55,3.4,-1.2,0,0,.62]}
+  P.forEach(p=>{p.c=p.a.concat(1);p.v=0});
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h,false);const v=Math.max(3.8,4.75*h/w),a=w/h;cam.left=-v*a;cam.right=v*a;cam.top=v;cam.bottom=-v;cam.updateProjectionMatrix();live=true};
+  const place=()=>{cam.position.set(Math.sin(yaw)*14,10.5,Math.cos(yaw)*14);look+=((mode===2?1.75:1.05)-look)*.06;cam.lookAt(0,look,0)};
+  let t0=0;function frame(t){requestAnimationFrame(frame);if(!seen)return;const dt=Math.min(.05,(t-t0)/1000||.016);t0=t;if(!drag&&!calm){vy*=.94;yaw+=vy+Math.sin(t/3200)*.0007}else if(!drag)vy=0;
+    P.forEach((p,n)=>{const g=target(p),f=calm?1:1-Math.exp(-dt*(4.6-n*.13));let far=0;g.forEach((x,i)=>{const d=x-p.c[i];p.c[i]+=d*f;if(i<3)far+=Math.abs(d)});const o=p.o;o.position.set(p.c[0],p.c[1]+Math.min(1.5,far*.3),p.c[2]);o.rotation.set(p.c[3],p.c[4],0);o.scale.setScalar(Math.max(.001,p.c[5]));o.visible=p.c[5]>.02});
+    rack.position.y+=((mode===2?0:-6)-rack.position.y)*(calm?1:1-Math.exp(-dt*5));rack.visible=rack.position.y>-5.6;place();R.render(sc,cam)}
+  const cv=R.domElement;cv.addEventListener('pointerdown',e=>{drag=e.clientX;cv.setPointerCapture(e.pointerId)});cv.addEventListener('pointermove',e=>{if(drag===null)return;vy=(drag-e.clientX)*.008;yaw+=vy;drag=e.clientX});for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{drag=null});
+  const say=()=>['按住左右拖，可以轉動','按種類分開，數一數有幾件',`留下展板 ${kept[0]}、展示台 ${kept[1]}、燈箱 ${kept[2]} 件`][mode];
+  const set=m=>{mode=m;[0,1,2].forEach(i=>$('m'+i).setAttribute('aria-pressed',i===m));$('tip').textContent=say()};
+  [0,1,2].forEach(i=>$('m'+i).onclick=()=>set(i));const ro=new ResizeObserver(size);ro.observe(box);const vis=new IntersectionObserver(e=>{seen=e[0].isIntersecting});vis.observe(box);size();requestAnimationFrame(frame);
+  return{sync(){$('tip').textContent=say()}}
+}
+const go=d=>{if(d&&d.ev&&d.ev.length===4){const{ch,...o}=d;S=o;if(ch!=null){$('chance').value=ch;story()}}draw();try{scene=booth()}catch(_){const d=document.createElement('p');d.className='nogl';d.textContent='這台裝置看不到 3D 畫面，下面的工具還是可以用。';$('stage').prepend(d);document.querySelector('.modes').hidden=true;$('tip').textContent=''}};
+window.claude?.hot?.snapshot?.(()=>({...S,ch:$('chance').value}));
+window.claude?.hot?.ready?window.claude.hot.ready(go):go(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
