@@ -36,6 +36,25 @@ button{font:700 15px/1.2 Montserrat,'Noto Sans TC',Arial,sans-serif;color:inheri
 @media(max-width:560px){.gr.kd{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:14px}.kd>span{width:100%}.kd .gb{height:auto;min-height:36px;padding:6px 12px}.kd .gb::before{content:attr(data-m) "　";color:var(--sky);white-space:pre}}
 @media(max-width:380px){.modes{left:8px;right:8px;gap:6px}.modes button{padding:8px 10px;font-size:14px}.seg button{padding:6px 2px;font-size:13px}}
 [hidden]{display:none!important}
+input[type=range]{touch-action:pan-y}
+#decide .dc:not([style])>.box:first-child,.two2>.box:last-child{align-self:start}@media(min-width:821px){#decide .dc:not([style])>.box:first-child,.two2>.box:last-child{position:sticky;top:74px}}
+.lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;font-weight:700;margin-top:14px}.lg span{display:inline-flex;align-items:center;gap:6px}.lg i{width:16px;height:16px;border-radius:5px;border:2px solid var(--line)}
+i.h{background:#8db8e6}i.d{background:#e8a87c}i.p{background:#f4dc8a}i.g{background:#c9c6bb}
+.stk{margin-top:14px}.stk>span{display:flex;justify-content:space-between;gap:10px}.stk>span b:last-child{white-space:nowrap}.stk small{display:block;font-size:14px;margin-top:3px}
+.bar3{display:flex;height:28px;border:2px solid var(--line);border-radius:9px;overflow:hidden;margin-top:5px;transition:width .35s;background:#fff}.bar3 i{flex:0 1 0;min-width:0;transition:flex-grow .35s}
+.box.k .bar3,.box.k .lg i{border-color:var(--cream)}.box.k .stk small{color:#c9c9c5}.box.k .stk.best .bar3{outline:3px solid var(--deep);outline-offset:2px}
+.rk .ax{display:flex;justify-content:space-between;background:none;padding:0 4px;font-size:14px;font-weight:700;color:#c9c9c5}
+.dvg{grid-column:1/-1;display:block;height:14px;margin:5px 0;border-radius:7px;background:linear-gradient(90deg,transparent calc(50% - 1px),currentColor 0 calc(50% + 1px),transparent 0),rgba(141,184,230,.18)}.dvg i{display:block;height:100%;margin-left:50%;background:var(--deep);border-radius:0 7px 7px 0;transition:width .35s}.rk .on .dvg i{background:#2f6da8}.dvg i.neg{margin-left:auto;margin-right:50%;background:#e8a87c;border-radius:7px 0 0 7px}
+.stp{display:grid;grid-template-columns:minmax(0,1fr) 44px 5.4em 44px;align-items:center;gap:6px;grid-column:1/-1;border-top:1px solid #dcd9cd;padding:8px 0}.stp span{font-weight:700}.stp button{width:44px;height:44px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:22px;line-height:1}.stp output{text-align:center;font-weight:900;font-variant-numeric:tabular-nums}.stp small{display:block;font-size:13px;font-weight:500;color:var(--mute)}
+.cvb{margin-top:16px;background:#fff}.cvh{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end}.cvh>div:first-child{flex:1 1 300px}.cvg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:center;margin-top:14px}#cv{width:100%;height:auto;display:block}#cv text{font:700 16px Montserrat,'Noto Sans TC',sans-serif;fill:#5b5c60}.cvb .say2{background:var(--ink);color:var(--cream);border-radius:18px;padding:16px;margin-top:8px;font-weight:700;min-height:7.6em}
+.cvk{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;font-weight:700}
+@media(max-width:820px){.cvg{grid-template-columns:minmax(0,1fr);gap:8px}#cv text{font-size:22px}}
+.src{padding:0 18px 16px}.src table{width:100%;border-collapse:collapse}.src th,.src td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid #dcd9cd;font-size:15px}.src thead th{border:0;font-size:14px}.src td:nth-child(2){white-space:nowrap;font-weight:900}.src a,.vo a{color:#1d5c96;text-underline-offset:3px}.src p{padding:12px 0 0}
+@media(max-width:640px){.src thead{display:none}.src tr{display:block;border-top:1px solid #dcd9cd;padding:10px 0}.src th,.src td{display:block;border:0;padding:1px 0}.src td::before{content:attr(data-l) '：';font-weight:900}}
+#live{position:fixed;z-index:19;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translate(-50%,160%);width:min(760px,calc(100vw - 20px));background:var(--ink);color:var(--cream);border:2px solid var(--deep);border-radius:18px;padding:8px 10px 8px 16px;display:flex;align-items:center;gap:10px;transition:transform .3s;visibility:hidden}#live.on{transform:translate(-50%,0);visibility:visible}
+#lvb{flex:1;display:flex;flex-wrap:wrap;gap:0 16px;font-size:14px;line-height:1.55}#lvb span{white-space:nowrap}#lvb b{margin-left:5px;font-size:16px;font-variant-numeric:tabular-nums}#lvb em{font-style:normal;font-weight:700;color:var(--deep);margin-left:3px;font-size:13px}#live a{flex:none;background:var(--sky);color:var(--ink);border-radius:12px;font-weight:700;text-decoration:none;min-height:44px;padding:0 13px;display:flex;align-items:center;font-size:14px}
+#live.fl{animation:fl .8s}@keyframes fl{0%{background:#2f6da8}}
+@media(max-width:480px){#live{padding-left:12px}#lvb{gap:0 11px;font-size:13px}#lvb b{font-size:15px;margin-left:3px}}
 </style>
 </head>
 <body>
@@ -61,7 +80,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .nogl{position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;font-weight:700}
 @media(max-width:820px){#top{grid-template-columns:minmax(0,1fr);min-height:0}.stage{height:clamp(280px,min(100vw,calc(100svh - 96px)),460px)}#top .say{margin-top:64px}nav{justify-content:flex-start}}
 </style>
-<nav aria-label="頁面導覽"><a href="#what">專題介紹</a><a href="#things">物資類型</a><a href="#story">簡單案例</a><a href="#studio">互動試算</a><a href="#decide">詢問與等待</a><a href="#reuse">物資再利用</a><a href="#screens">手機畫面</a><a href="#research">模擬結果</a><a href="#plan">分工</a><a href="#faq">常見問題</a></nav>
+<nav aria-label="頁面導覽"><a href="#what">專題介紹</a><a href="#things">物資類型</a><a href="#story">簡單案例</a><a href="#studio">互動試算</a><a href="#decide">詢問與等待</a><a href="#reuse">物資再利用</a><a href="#screens">手機畫面</a><a href="#voices">業界觀點</a><a href="#research">模擬結果</a><a href="#plan">分工</a><a href="#faq">常見問題</a></nav>
 <header id="top" class="board cream" style="margin-top:14px">
   <div>
     <h1 class="brand">GOOD<br>MARKET<span class="script">Studio</span></h1>
@@ -93,7 +112,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
     </div>
     <dl class="qa">
       <div><dt>這是誰做的？</dt><dd>六人專題，預計 2027 年 6 月完成。</dd></div>
-      <div><dt>現在可以用嗎？</dt><dd>下方可操作原型。展覽與成本均為模擬資料，尚不能作為實際決策依據。</dd></div>
+      <div><dt>現在可以用嗎？</dt><dd>下方可操作原型。展覽為模擬資料，成本參考公開行情，尚不能作為實際決策依據。</dd></div>
       <div><dt>要做什麼準備嗎？</dt><dd>免註冊、免下載，手機與電腦皆可使用。</dd></div>
     </dl>
   </div>
@@ -111,13 +130,22 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 </style>
 <section id="things" class="board cream">
   <h2>目前支援的物資</h2>
-  <p class="lead">原型先以三類展覽物資試算，成本為假設值。</p>
+  <p class="lead">原型先以三類展覽物資試算，成本參考公開行情設定，並非廠商報價。</p>
   <div class="th3">
-    <article><img src="img/itemA.jpg" width="960" height="720" alt="四片靠在一起的展板"><div><h3>展板</h3><p>供海報、照片與文字展示使用。</p><ul><li>重做一件<b>500 元</b></li><li>在倉庫占<b>1 格</b></li></ul></div></article>
-    <article><img src="img/itemC.jpg" width="960" height="720" alt="三個高矮不同的展示台，上面放著小盒子"><div><h3>展示台</h3><p>用來陳列商品或作品。</p><ul><li>重做一件<b>800 元</b></li><li>在倉庫占<b>1 格</b></li></ul></div></article>
-    <article><img src="img/itemB.jpg" width="960" height="720" alt="四個發亮的燈箱"><div><h3>燈箱</h3><p>帶有照明的展示構件，常用於圖像或招牌。</p><ul><li>重做一件<b>1,100 元</b></li><li>在倉庫占<b>2 格</b></li></ul></div></article>
+    <article><img src="img/itemA.jpg" width="960" height="720" alt="四片靠在一起的展板"><div><h3>展板</h3><p>供海報、照片與文字展示使用。</p><ul><li>重做一件<b>3,000 元</b></li><li>在倉庫占<b>1 格</b></li></ul></div></article>
+    <article><img src="img/itemC.jpg" width="960" height="720" alt="三個高矮不同的展示台，上面放著小盒子"><div><h3>展示台</h3><p>用來陳列商品或作品。</p><ul><li>重做一件<b>4,800 元</b></li><li>在倉庫占<b>1 格</b></li></ul></div></article>
+    <article><img src="img/itemB.jpg" width="960" height="720" alt="四個發亮的燈箱"><div><h3>燈箱</h3><p>帶有照明的展示構件，常用於圖像或招牌。</p><ul><li>重做一件<b>6,600 元</b></li><li>在倉庫占<b>2 格</b></li></ul></div></article>
   </div>
   <p class="note">「格」為本案例的空間單位。72 格可容納 72 片展板或 36 個燈箱。</p>
+  <details class="how" id="price"><summary>成本設定依據</summary>
+    <div class="src"><table><thead><tr><th>項目</th><th>預設值</th><th>參考行情</th></tr></thead><tbody>
+      <tr><th scope="row">展板重製</th><td data-l="預設值">3,000 元</td><td data-l="參考行情">室內<a href="https://chisun-design.com/wood-partition-price-guide-material-differences/" target="_blank" rel="noopener">木作隔間牆</a>，每 30 公分寬大約 2,100–2,750 元。展板較薄且不需固定，故設定較低。若採租用，<a href="https://www.home-show.com.tw/device/category/7" target="_blank" rel="noopener">一片隔板</a> 1–3 天為 600–800 元。</td></tr>
+      <tr><th scope="row">展示台重製</th><td data-l="預設值">4,800 元</td><td data-l="參考行情">未找到公開的訂製價格。<a href="https://recynow.com.tw/%E5%B1%95%E5%BA%97%E8%A8%AD%E5%82%99/%E6%9C%A8%E6%AB%83%E5%8F%B0%E2%94%82%E5%B1%95%E7%A4%BA%E5%8F%B0%E2%94%82%E5%B1%95%E7%A4%BA%E6%AB%83" target="_blank" rel="noopener">現成的木櫃台和展示櫃</a>售價約 2,150–7,999 元，取中間值。</td></tr>
+      <tr><th scope="row">燈箱重製</th><td data-l="預設值">6,600 元</td><td data-l="參考行情">60×120 公分的<a href="https://yearsart.com.tw/product/q3b03e/" target="_blank" rel="noopener">立式小燈箱</a>一組 5,000 元。無邊框<a href="https://tw.ttnet.net/products/j64wn3bzjiugv3uxp3vt.html" target="_blank" rel="noopener">布面燈箱</a>約 3,000–40,000 元。</td></tr>
+      <tr><th scope="row">單件保管，每年</th><td data-l="預設值">600 元</td><td data-l="參考行情"><a href="https://www.jd0903888933.com/Info/409.html?l1=9006" target="_blank" rel="noopener">台中倉庫</a>每坪月租約 300–900 元；假設每坪放 15 件，單件每年約 240–720 元。<a href="https://uptogo.com.tw/%E5%95%86%E6%A5%AD/%E8%B2%A8%E9%81%8B%E7%89%A9%E6%B5%81/%E5%8F%B0%E5%8C%97%E7%A7%9F%E5%80%89%E5%BA%AB%E5%A4%9A%E5%B0%91%E9%8C%A2%EF%BC%9F/" target="_blank" rel="noopener">台北迷你倉</a>較高，單件每年約 2,000–2,400 元。</td></tr>
+      <tr><th scope="row">等待期間暫存</th><td data-l="預設值">一格一天 15 元</td><td data-l="參考行情"><a href="https://www.shooshoo.com.tw/warehouse-storage-fee-guide/" target="_blank" rel="noopener">倉儲代管</a>每個棧板每日 16 元。</td></tr>
+      <tr><th scope="row">詢問一場</th><td data-l="預設值">300 元</td><td data-l="參考行情">自行假設：聯絡、追蹤與記錄約需 1 小時。</td></tr>
+    </tbody></table><p>查詢時間為 2026 年 12 月。此處僅計物資重製與保管，<b>不是辦一場展覽的總費用</b>，未含場地、設計、人力與搬運。訪談後將以業者資料更新。</p></div></details>
 </section>
 
 <style>
@@ -171,12 +199,12 @@ footer .pic{border-color:#6a6a70}
   <h2>案例：只能留一組物資</h2>
   <p class="lead">倉庫只剩一個位置，展板和燈箱只能留一組。你會選哪一組？</p>
   <div class="pair">
-    <figure id="fa"><img src="img/itemA.jpg" width="960" height="720" alt="四片靠牆放的展板"><figcaption><h3>展板組</h3><p>下一場<b>確定需要</b>，重新製作需 1,500 元。</p></figcaption></figure>
-    <figure id="fb"><img src="img/itemB.jpg" width="960" height="720" alt="四個發亮的燈箱"><figcaption><h3>燈箱組</h3><p>下一場<b>需求未定</b>，若需重做，費用為 3,000 元。</p></figcaption></figure>
+    <figure id="fa"><img src="img/itemA.jpg" width="960" height="720" alt="四片靠牆放的展板"><figcaption><h3>展板組</h3><p>下一場<b>確定需要</b>，重新製作需 9,000 元。</p></figcaption></figure>
+    <figure id="fb"><img src="img/itemB.jpg" width="960" height="720" alt="四個發亮的燈箱"><figcaption><h3>燈箱組</h3><p>下一場<b>需求未定</b>，若需重做，費用為 18,000 元。</p></figcaption></figure>
   </div>
   <div class="play">
     <div><label for="chance">下一場會用到燈箱的機會：<span id="chv"></span></label><input type="range" id="chance" min="0" max="100" step="5" value="70">
-      <p style="font-size:15px;color:var(--mute)">調整需求機率，觀察哪個方案較省。每組保管費皆為 300 元。</p><p class="say2" id="ssay" aria-live="polite"></p></div>
+      <p style="font-size:15px;color:var(--mute)">調整需求機率，觀察哪個方案較省。每組保管費皆為 1,800 元。</p><p class="say2" id="ssay" aria-live="polite"></p></div>
     <div><h3>三種方案的期望成本</h3><div id="opts"></div><p class="note" id="first"></p></div>
   </div>
 </section>
@@ -240,8 +268,9 @@ label{font-weight:700;display:block}
   <div class="desk">
     <div class="pane"><h3>接下來有哪些展覽</h3><div id="events"></div>
       <div class="two"><div><label for="cap">倉儲容量 <span id="capv"></span></label><input type="range" id="cap" min="24" max="120" step="4"></div>
-      <div><label for="hold">單件保管費 <span id="holdv"></span></label><input type="range" id="hold" min="30" max="600" step="10"></div></div>
-      <label class="ck" for="lock"><input type="checkbox" id="lock"><span>優先保留已確定檔期的需求<small>空間不足時，優先滿足已確認的需求</small></span></label></div>
+      <div><label for="hold">單件保管費（每年）<span id="holdv"></span></label><input type="range" id="hold" min="180" max="3600" step="60"></div></div>
+      <div style="margin-top:10px"><label for="ut">可沿用至下一檔的比例 <span id="utv"></span></label><input type="range" id="ut" min="20" max="100" step="10"><p class="note" style="margin-top:0">依特定主題製作、無法用於下一檔的物資不計入。</p></div>
+      <label class="ck" for="lock"><input type="checkbox" id="lock"><span>優先保留已確定檔期的需求<small>空間不足時，優先滿足已確認的需求</small></span></label><p class="note" id="lkn" style="margin-top:4px"></p></div>
     <div class="pane">
       <h3 style="margin-bottom:10px">建議留存數量</h3><div class="keep" id="keep"></div>
       <div style="margin-top:16px"><b>倉庫用了 <span id="use"></span></b><div class="store" id="store" aria-hidden="true"></div></div>
@@ -249,7 +278,9 @@ label{font-weight:700;display:block}
       <div class="cost"><span>預估保管與重製成本</span><span id="cost"></span></div><p class="note" id="less" hidden>取消展覽會減少需求。成本下降不等於系統節省的金額。</p><div class="ask" style="margin-top:16px" aria-live="polite"><span class="lb">值得先詢問嗎？</span><strong id="askn"></strong><p id="askp"></p></div>
     </div>
   </div>
-  <details class="how"><summary>計算方式</summary><p>先估算多留一件物資可避免的預期重製費，再與保管費比較。</p><p>簡單算法優先保留預期效益較高的物資，直到符合倉儲容量。必要時會改用完整列舉比較。</p><p>例如展板重製費 500 元、需求機率 50%，預期重製費為 250 元。若保管費是 100 元，且空間足夠，保留較划算。</p></details>
+  <div class="box cvb"><div class="cvh"><div><h3>留存數量與成本</h3><p>留越多，保管費越高；留越少，重製成本越高。總成本最低處即為最划算的數量。</p></div><div class="chips" id="cvt" role="group" aria-label="選擇物資"></div></div>
+    <div class="cvg"><div><div class="lg" style="margin:0 0 6px"><span><i style="background:#1f1f20"></i>總成本</span><span><i class="h"></i>保管</span><span><i style="background:#a65b2a"></i>重製</span><span>● 建議數量</span></div><svg id="cv" viewBox="0 0 640 300" role="img" aria-labelledby="cvs"></svg><p class="note" style="margin:0;text-align:center">橫軸為留存數量，縱軸為期望成本</p></div><div><label for="tryn">自訂留存數量 <span id="trynv"></span></label><input type="range" id="tryn" min="0" max="40" step="1"><p id="cvs" class="say2" aria-live="polite"></p></div></div></div>
+  <details class="how"><summary>計算方式</summary><p>先估算多留一件物資可避免的預期重製費，再與保管費比較。</p><p>簡單算法優先保留預期效益較高的物資，直到符合倉儲容量。必要時會改用完整列舉比較。</p><p>例如展板重製費 3,000 元、需求機率 50%，預期重製費為 1,500 元。若保管費是 600 元，且空間足夠，保留較划算。</p></details>
 </section>
 
 <style>
@@ -271,15 +302,15 @@ label{font-weight:700;display:block}
   <p class="lead">詢問客戶可以降低不確定性，但也需要時間與暫存空間。調整條件，看看先詢問是否比直接決定划算。</p>
   <div class="dc">
     <div class="box"><h3>詢問條件</h3>
-      <p style="font-size:15px">詢問也有成本。例如聯絡與記錄花 15 分鐘，假設成本為 50 元。</p><div class="cs" id="cs"></div>
+      <p style="font-size:15px"><b>詢問一場需要多少人力？</b>聯絡、追蹤與記錄的時間換算為成本，每小時以 300 元計。<b>這不是辦展費用。</b></p><div class="cs" id="cs"></div>
       <label for="ar">回答可靠度 <span id="arv"></span></label><input type="range" id="ar" min="50" max="100" step="5">
       <label for="ad">等待回覆天數 <span id="adv"></span></label><input type="range" id="ad" min="0" max="14" step="1">
-      <label for="af">每日暫存費／格 <span id="afv"></span></label><input type="range" id="af" min="0" max="50" step="1">
+      <label for="af">每日暫存費／格 <span id="afv"></span></label><input type="range" id="af" min="0" max="100" step="5">
       <label for="ax">額外暫存空間 <span id="axv"></span></label><input type="range" id="ax" min="0" max="30" step="1"></div>
     <div class="box k" aria-live="polite"><strong id="dv"></strong><p id="dp"></p><p class="warn" id="dw" hidden></p><div id="dopt"></div><h3 style="margin-top:22px">先問哪一場最划算？</h3><p style="font-size:15px;margin-top:2px">已扣除詢問與暫存成本。</p><div class="rk" id="rk"></div></div>
   </div>
   <div class="dc" style="grid-template-columns:minmax(0,1fr);margin-top:16px"><div class="box"><h3>哪些物資現在就能決定？</h3><p id="hs"></p>
-    <table class="hold"><thead><tr><th></th><th>立即保留</th><th>不再留存</th><th>等客戶回覆</th></tr></thead><tbody id="ht"></tbody></table></div></div>
+    <table class="hold"><thead><tr><th></th><th>立即保留</th><th>不再留存</th><th>等回覆</th></tr></thead><tbody id="ht"></tbody></table></div></div>
   <h3 style="margin-top:34px">進一步比較</h3>
   <div class="tri">
     <div class="box"><h3>舉辦與取消的方案比較</h3><div class="chips" id="fc" role="group" aria-label="選一場展覽"></div><div class="fut" id="fu" aria-live="polite"></div></div>
@@ -301,13 +332,13 @@ label{font-weight:700;display:block}
   <p class="lead">優先評估直接轉用，再比較修補與重製成本；暫無可行用途的物資才列為待處理。</p>
   <div class="two2">
     <div class="box" style="background:var(--sky)"><h3 id="fs" aria-live="polite"></h3>
-      <table class="hold fl"><thead><tr><th></th><th>不留存</th><th>直接轉用</th><th>修補轉用</th><th>待處理</th></tr></thead><tbody id="ft"></tbody></table>
-      <div class="use" id="fl"></div></div>
+      <table class="hold fl"><thead><tr><th></th><th>不留存</th><th>直接轉用</th><th>修補轉用</th><th>待處理</th></tr></thead><tbody id="ft"></tbody></table><div id="fg" style="margin-top:14px"></div>
+      <h3 style="margin-top:20px">分配對象</h3><p id="fm" style="margin-top:2px"></p><div class="use" id="fl"></div></div>
     <div class="box"><h3>物資條件</h3>
       <label for="xd">可移交時間 <span id="xdv"></span></label><input type="range" id="xd" min="0" max="30" step="1">
       <label for="xb">需修補比例 <span id="xbv"></span></label><input type="range" id="xb" min="0" max="100" step="5">
-      <label for="xt">單件搬運費 <span id="xtv"></span></label><input type="range" id="xt" min="0" max="1200" step="20">
-      <p class="note">假設修補費為展板 150 元、展示台 250 元、燈箱 600 元，工期 5 天。修補與搬運比重製便宜才建議轉用；實際移交前仍需確認尺寸與安全。</p></div>
+      <label for="xt">單件搬運費 <span id="xtv"></span></label><input type="range" id="xt" min="0" max="7200" step="120">
+      <p class="note">假設修補費為展板 900 元、展示台 1,500 元、燈箱 3,600 元，工期 5 天。修補與搬運比重製便宜才建議轉用；實際移交前仍需確認尺寸與安全。</p></div>
   </div>
   <div class="box" style="margin-top:16px"><h3>用剩餘物資規劃展位</h3><p id="cs2">預設使用上方待處理的物資。可調整數量，查看哪些展位方案需要補料。</p><div class="cnt" id="cn"></div><div class="use g2" id="du" aria-live="polite"></div></div>
 </section>
@@ -365,6 +396,26 @@ label{font-weight:700;display:block}
 </section>
 
 <style>
+.vo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.vo article{border:2px solid var(--line);border-radius:22px;padding:20px;background:#fff;display:flex;flex-direction:column;gap:8px}.vo article p{flex:1}.vo small{font-size:14px;color:var(--mute);font-weight:700}.vo .do{border-top:1px solid #dcd9cd;padding-top:10px;flex:none!important}.vo .no{background:var(--sky)}
+@media(max-width:900px){.vo{grid-template-columns:minmax(0,1fr)}}
+.ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;align-items:start}.ex .box{color:var(--ink)}.ex .opt i{background:var(--deep)}.ex .opt.best i{background:var(--ink)}.ex .box b{display:inline;color:inherit;font-size:inherit;margin:0}.ex .box p+p{margin-top:10px}.ex .opt span b:last-child,.rb span b:last-child,.stk>span b:last-child{flex:none;white-space:nowrap}.ex .chips{margin-top:12px}.ex .chips button{padding:6px 11px;font-size:14px}.ex .big2{font-size:18px;font-weight:900;line-height:1.45}
+@media(max-width:1000px){.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="voices" class="board cream">
+  <h2>展覽從業者怎麼看？</h2>
+  <p class="lead vo" style="display:block;margin-top:12px">本組訪談尚未開始，以下整理自<a href="https://etds.lib.ntnu.edu.tw/thesis/detail/96769e735398013dd7a7ef5cc0915ab4" target="_blank" rel="noopener">黃冠龍（2022）碩士論文</a>。該研究於 2019 年訪談 3 位策展人、2 位展示設計師與 2 位木工。內容為重點摘要，非受訪者原句。</p>
+  <div class="vo">
+    <article><h3>倉儲空間有限</h3><p>館內儲藏空間小，無法將展示構件全部留用。</p><small>策展人 A，第 132 頁</small><p class="do"><b>對應設計：</b>將倉儲容量列為必要條件。</p></article>
+    <article><h3>用不到的可轉給其他單位</h3><p>建議定期盤點，不再使用的構件可捐贈或出借。</p><small>策展人 A，第 132 頁</small><p class="do"><b>對應設計：</b>不留存的物資優先評估轉用。</p></article>
+    <article><h3>需要物資清單</h3><p>彙整可再利用的構件，讓館員知道有哪些資源可用。</p><small>策展人 A、C，第 134、138 頁</small><p class="do"><b>對應設計：</b>正式版支援建立與保存清單。</p></article>
+    <article class="no"><h3>留存不一定較便宜</h3><p>保存與運輸成本相加，不一定低於重新製作。</p><small>設計師 A，第 141 頁</small><p class="do"><b>設計提醒：</b>須比較完整成本，不預設留存較佳。</p></article>
+    <article class="no"><h3>主題影響可用程度</h3><p>設計時約六成可沿用、四成配合該檔主題。此為個人經驗，非統計結果。</p><small>設計師 A，第 140 頁</small><p class="do"><b>對應功能：</b>「可沿用至下一檔的比例」。</p></article>
+    <article class="no"><h3>業主需求影響設計</h3><p>若業主未要求，不會主動採用可重複使用的設計，因為會增加時間與成本。</p><small>設計師 B，第 143 頁</small><p class="do"><b>設計提醒：</b>訪談對象須包含決策者。</p></article>
+  </div>
+  <p class="note">受訪者主要談同一間博物館，不能代表整體產業。訪談未提及檔期取消與實際金額，將列入本組訪談。</p>
+</section>
+
+<style>
 .fd{margin-top:34px;border-top:2px solid #55555b;padding-top:24px}.fd ul{margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.fd li{list-style:none;color:#d7d7d3}.fd b{display:block;color:var(--cream);font-size:18px;margin-bottom:4px}@media(max-width:820px){.fd ul{grid-template-columns:minmax(0,1fr)}}
 .hw{display:flex;align-items:baseline;gap:10px}.hw b{font-size:24px}
 .pre{max-width:44em;margin-bottom:clamp(28px,4vw,48px)}.pre p{margin-top:12px;color:#d7d7d3}
@@ -384,7 +435,13 @@ label{font-weight:700;display:block}
     <div><h2>先確認需求是否有效？</h2><p class="lead">以原成本 100 元計，平均減少</p><p class="hw"><span class="huge" id="huge">3.95</span><b>元</b></p><p class="lead" id="rtext" style="min-height:5em"></p></div>
     <div class="rb" id="rb" role="group" aria-label="平均可以少花多少"></div>
   </div>
-  <div class="fd"><h3>模擬發現</h3><ul><li><b>詢問不一定划算。</b>當一次詢問成本為 500 元時，模擬中約四成案例值得詢問。</li><li><b>暫存空間會影響效益。</b>超過半數案例空間不足；無額外空間時，每 100 元的平均改善由 3.95 元降為 3.35 元。</li><li><b>結果來自模擬。</b>仍須取得業者資料驗證，不能視為實際節省金額。</li></ul></div>
+  <div class="fd"><h3>模擬發現</h3><ul><li><b>詢問不一定划算。</b>當一次詢問成本為 3,000 元時，模擬中約四成案例值得詢問。</li><li><b>暫存空間會影響效益。</b>超過半數案例空間不足；無額外空間時，每 100 元的平均改善由 3.95 元降為 3.35 元。</li><li><b>結果來自模擬。</b>仍須取得業者資料驗證，不能視為實際節省金額。</li></ul></div>
+  <div class="fd" id="extra"><h3>延伸實驗</h3><p class="lead">由兩份獨立撰寫的程式分別計算，平均與最差結果一致。</p>
+    <div class="ex">
+      <div class="box"><h3>1. 能否預測該用哪種算法？</h3><p class="big2">無法有效預測，也沒有必要。</p><p>以決策樹預測是否需要完整列舉，結果一律判為不需要，591 個應使用的案例全數遺漏。</p><p>由於兩種算法都很快，系統直接計算兩者再比較。</p></div>
+      <div class="box"><h3>2. 種類增加時，簡單規則夠用嗎？</h3><p>簡單規則與最佳解的成本差距：</p><div id="x2"></div><p class="note" style="color:var(--ink)">種類增加時，差 5% 以上的案例更多，需保留最佳化算法；12 類物資可在 1 秒內完成計算。</p></div>
+      <div class="box"><h3>3. 依日期分配足夠好嗎？</h3><p>較早需要者優先，與最佳分配相比少省的比例：</p><div class="chips" id="x3t" role="group" aria-label="看平均或最糟"></div><div id="x3"></div><p id="x3n" style="font-weight:700"></p></div>
+    </div></div>
 </section>
 
 <style>
@@ -467,54 +524,58 @@ footer .t{display:grid;gap:10px}footer .t div{border:2px solid #6a6a70;border-ra
     <details><summary>如果機率估錯了怎麼辦？</summary><p>機率估錯可能改變方案與成本。可利用敏感度分析檢查影響，不代表每個案例的誤差都很小。</p></details>
     <details><summary>為什麼要「先問哪一場」？</summary><p>有些檔期即使確認後，留存數量也不會改變。系統會比較詢問效益與所需成本。</p></details>
     <details><summary>這是由 AI 決定的嗎？</summary><p>不是。原型以規則與數學計算比較方案，最終決策仍由使用者確認。</p></details>
+    <details><summary>成本數字從哪裡來？</summary><p>參考公開行情設定，並非廠商報價，來源列於<a href="#price">「成本設定依據」</a>。僅包含物資重製與保管成本，不是辦一場展覽的總費用。</p></details>
     <details><summary>能節省多少成本？</summary><p>目前只有模擬結果。實際效益需以業者資料與操作測試驗證。</p></details>
     <details><summary>損壞的物資能否納入留存？</summary><p>由人員先確認物資狀態，再判斷是否可留存或修補。不安全的物資不可直接使用。</p></details>
   </div></div>
 </section>
 
+<div id="live" aria-hidden="true"><div id="lvb"></div><a href="#studio" tabindex="-1">調整條件</a></div>
 <footer class="board dark">
   <div><h2>下一步：業者訪談與驗證</h2><p class="lead">了解業者如何決定留存、處理倉儲及確認檔期。若此問題不具實際需求，將調整研究方向。</p><div class="t" style="margin-top:22px"><div><b>2 月底</b>安排 5 位受訪者</div><div><b>3 月底</b>確認研究方向</div><div><b>5 月底</b>凍結功能範圍</div><div><b>6 月</b>口試或交件（日期待定）</div></div></div>
   <img class="pic" src="img/interview.jpg" width="1200" height="900" alt="圓桌旁有兩張椅子、兩杯咖啡和一本筆記，後面是展板">
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="lib/three.min.js"></script>
+<script>window.THREE||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>
 <script id="engine">
-const TY=[{n:'展板',I:40,w:1,b:500},{n:'展示台',I:40,w:1,b:800},{n:'燈箱',I:20,w:2,b:1100}];
+const TY=[{n:'展板',I:40,w:1,b:3000},{n:'展示台',I:40,w:1,b:4800},{n:'燈箱',I:20,w:2,b:6600}];
+let FIT=1;const fit=k=>Math.round(TY[k].I*FIT);
 const prob=e=>e.st==='yes'?1:e.st==='no'?0:e.p;
 // probability-weighted demand totals for one period and one item type
 function dist(ev,t,k){let o=[[0,1]];ev.filter(e=>e.t===t).forEach(e=>{const p=prob(e);o=o.flatMap(([d,q])=>[[d,q*(1-p)],[d+e.d[k],q*p]])});return o}
 function gain(ev,k,j){let g=0;for(const t of[0,1])for(const[d,q]of dist(ev,t,k))if(d>=j)g+=q;return g*TY[k].b}
 // units a confirmed show needs; lock=true drops them last when space runs out
-const need=(ev,k)=>Math.min(TY[k].I,Math.max(...[0,1].map(t=>ev.filter(e=>e.t===t&&e.st==='yes').reduce((a,e)=>a+e.d[k],0))));
-function rule(ev,h,W,lock,cap){const u=[];TY.forEach((T,k)=>{const m=lock?need(ev,k):0,ds=[dist(ev,0,k),dist(ev,1,k)],M=cap?cap[k]:T.I;for(let j=1;j<=M;j++){let g=0;for(const o of ds)for(const[d,q]of o)if(d>=j)g+=q;const n=g*T.b-h;if(n>1e-9||j<=m)u.push({k,j,n,l:+(j<=m),r:n/T.w})}});
+const need=(ev,k)=>Math.min(fit(k),Math.max(...[0,1].map(t=>ev.filter(e=>e.t===t&&e.st==='yes').reduce((a,e)=>a+e.d[k],0))));
+function rule(ev,h,W,lock,cap){const u=[];TY.forEach((T,k)=>{const m=lock?need(ev,k):0,ds=[dist(ev,0,k),dist(ev,1,k)],M=Math.min(cap?cap[k]:T.I,fit(k));for(let j=1;j<=M;j++){let g=0;for(const o of ds)for(const[d,q]of o)if(d>=j)g+=q;const n=g*T.b-h;if(n>1e-9||j<=m)u.push({k,j,n,l:+(j<=m),r:n/T.w})}});
   const z=x=>Math.abs(x)<1e-7?0:x;u.sort((a,b)=>a.l-b.l||z(a.r-b.r)||z(a.n-b.n)||TY[b.k].w-TY[a.k].w||b.k-a.k||b.j-a.j);
   let v=u.reduce((t,x)=>t+TY[x.k].w,0),i=0;while(v>W)v-=TY[u[i++].k].w;const s=[0,0,0];for(;i<u.length;i++)s[u[i].k]++;return s}
 function cost(ev,h,s){let c=h*(s[0]+s[1]+s[2]);TY.forEach((T,k)=>{for(const t of[0,1])for(const[d,q]of dist(ev,t,k))c+=q*T.b*Math.max(d-s[k],0)});return c}
 // expected saving if event i were confirmed before deciding
 // true optimum by checking every combination that fits
 function best(ev,h,W,lock,cap){const F=TY.map((T,k)=>Array.from({length:T.I+1},(_,n)=>{let c=h*n;for(const t of[0,1])for(const[d,q]of dist(ev,t,k))c+=q*T.b*Math.max(d-n,0);return c}));
-  let m=lock?TY.map((_,k)=>need(ev,k)):[0,0,0];if(m[0]+m[1]+2*m[2]>W)return rule(ev,h,W,lock,cap);const X=cap||[40,40,20];if(m.some((x,k)=>x>X[k]))return rule(ev,h,W,lock,cap);let b=1e18,s=m;
+  let m=lock?TY.map((_,k)=>need(ev,k)):[0,0,0];if(m[0]+m[1]+2*m[2]>W)return rule(ev,h,W,lock,cap);const X=TY.map((T,k)=>Math.min(cap?cap[k]:T.I,fit(k)));if(m.some((x,k)=>x>X[k]))return rule(ev,h,W,lock,cap);let b=1e18,s=m;
   for(let z=m[2];z<=X[2];z++)for(let x=m[0];x<=X[0];x++)for(let y=m[1];y<=X[1]&&x+y+2*z<=W;y++){const c=F[0][x]+F[1][y]+F[2][z];if(c<b-1e-9){b=c;s=[x,y,z]}}return s}
 // the one decision every screen uses: simple rule, unless checking everything is at least 5% cheaper
 function choose(ev,h,W,lock,cap){const a=rule(ev,h,W,lock,cap),b=best(ev,h,W,lock,cap),x=cost(ev,h,a);return x>0&&(x-cost(ev,h,b))/x>=.05?b:a}
 const vol=s=>s.reduce((a,x,k)=>a+x*TY[k].w,0);
 // asking about event i. o: ac answer accuracy, days, fee per slot-day, spare extra temporary slots
 function option(ev,h,W,i,o,lock){const e=ev[i],s=choose(ev,h,W,lock),now=cost(ev,h,s),ac=o.ac??1;
-  if(e.st!=='maybe')return{gross:0,fee:0,plans:[s,s],H:s,lo:s,need:vol(s),tight:false};
+  if(e.st!=='maybe')return{gross:0,fee:0,plans:[s,s],H:s,lo:s,need:vol(s),tight:false,kept:s[0]+s[1]+s[2]};
   const A=[1,0].map(y=>{const hit=y?ac:1-ac,q=e.p*hit+(1-e.p)*(1-hit),p=q<1e-12?0:e.p*hit/q;return{q,ev:ev.map((x,j)=>j===i?{...x,p}:x)}}).filter(a=>a.q>1e-12);
   const run=(f,cap)=>{const P=A.map(a=>f(a.ev,h,W,lock,cap));return{P,c:A.reduce((t,a,n)=>t+a.q*cost(a.ev,h,P[n]),0)}};
   let R=run(choose),H=TY.map((_,k)=>Math.max(...R.P.map(x=>x[k])));const need=vol(H),lim=W+(o.spare||0),tight=o.days>0&&need>lim;
   if(tight){while(vol(H)>lim){let z=1e18,b=-1;const base=run(rule,H).c;H.forEach((x,k)=>{if(!x)return;const c=H.slice();c[k]--;const l=(run(rule,c).c-base)/TY[k].w;if(l<z-1e-9){z=l;b=k}});H[b]--}R=run(choose,H)}
   const lo=TY.map((_,k)=>Math.min(...R.P.map(x=>x[k])));H=TY.map((_,k)=>Math.max(...R.P.map(x=>x[k])));
-  return{gross:Math.max(0,now-R.c),fee:(vol(H)-vol(lo))*(o.days||0)*(o.fee||0),plans:R.P,H,lo,need,tight}}
+  return{gross:Math.max(0,now-R.c),fee:(vol(H)-vol(lo))*(o.days||0)*(o.fee||0),plans:R.P,H,lo,need,tight,kept:A.reduce((t,a,n)=>t+a.q*R.P[n].reduce((x,y)=>x+y,0),0)}}
 const ask=(ev,h,W,i,ac,lock)=>option(ev,h,W,i,{ac,days:0},lock).gross;
 </script>
 <script>
 {
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,fmt=n=>Math.round(n).toLocaleString('en-US');
-const START={h:100,W:72,c:[50,50,50,50],r:1,D:1,f:5,x:4,rd:3,rb:20,rt:80,lk:false,fi:1,ev:[{n:'設計週特展',m:'上半年',t:0,p:.7,st:'maybe',d:[18,12,8]},{n:'品牌快閃店',m:'上半年',t:0,p:.5,st:'maybe',d:[10,16,4]},{n:'文創市集展',m:'下半年',t:1,p:.8,st:'maybe',d:[14,8,6]},{n:'科技展攤位',m:'下半年',t:1,p:.5,st:'maybe',d:[16,18,9]}]};
+const START={h:600,W:72,u:1,c:[300,300,300,300],r:1,D:1,f:15,x:4,rd:3,rb:20,rt:480,al:[false,false,false],lk:false,fi:1,ev:[{n:'設計週特展',m:'上半年',t:0,p:.7,st:'maybe',d:[18,12,8]},{n:'品牌快閃店',m:'上半年',t:0,p:.5,st:'maybe',d:[10,16,4]},{n:'文創市集展',m:'下半年',t:1,p:.8,st:'maybe',d:[14,8,6]},{n:'科技展攤位',m:'下半年',t:1,p:.5,st:'maybe',d:[16,18,9]}]};
 const copy=o=>JSON.parse(JSON.stringify(o));
-$('cs').innerHTML=START.ev.map((e,i)=>`<div><label for="c${i}">問${e.n} <span id="c${i}v"></span></label><input type="range" id="c${i}" min="0" max="2000" step="50"></div>`).join('');
+$('cs').innerHTML=START.ev.map((e,i)=>`<div class="stp" role="group" aria-label="詢問${e.n}的成本"><span>${e.n}</span><button data-c="${i}" data-d="-1" aria-label="少半小時">−</button><output id="c${i}v"></output><button data-c="${i}" data-d="1" aria-label="多半小時">＋</button></div>`).join('');
 let hv=[0,0,0],hvEdit=false;let S=copy(START),hist=[],last=null,diff=[0,0,0],kept=[0,0,0],scene=null;
 const push=()=>{hist.push(copy(S));if(hist.length>40)hist.shift()};
 $('events').innerHTML=S.ev.map((e,i)=>`<div class="ev" id="ev${i}"><div class="r"><h3>${e.n}</h3><small>${e.m}，要用展板 ${e.d[0]}、展示台 ${e.d[1]}、燈箱 ${e.d[2]}</small></div>
@@ -528,15 +589,20 @@ const word={maybe:'還不確定',yes:'確定要辦',no:'不辦了'};
 const bars=(o,mx)=>o.map(x=>`<div class="opt ${x[2]?'best':''}"><span><b>${x[0]}${x[2]?'（最省）':''}</b><b>${fmt(x[1])} 元</b></span><i style="width:${Math.max(2,x[1]/mx*100)}%"></i></div>`).join('');
 function more(s,c,O,top,go,any,say){
   const T0=O[top],w=T0.fee;
-  for(const[id,v,t]of[...S.c.map((x,i)=>['c'+i,x,fmt(x)+' 元']),['ax',S.x,S.x+' 格'],['ar',S.r*100,Math.round(S.r*100)+'%'],['ad',S.D,S.D?S.D+' 天':'當日回覆'],['af',S.f,S.f+' 元']]){$(id).value=v;$(id+'v').textContent=t}
+  for(const[id,v,t]of[['ax',S.x,S.x+' 格'],['ar',S.r*100,Math.round(S.r*100)+'%'],['ad',S.D,S.D?S.D+' 天':'當日回覆'],['af',S.f,S.f+' 元']]){$(id).value=v;$(id+'v').textContent=t}
+  S.c.forEach((x,i)=>{$('c'+i+'v').innerHTML=`${fmt(x)} 元<small>${x?x/300+' 小時':'不計'}</small>`});
   // what stays the same whichever answer comes back
   const lo=T0.lo,hi=T0.H,wait=hi.map((x,k)=>x-lo[k]);
   const all=cost(S.ev,S.h,[0,0,0]),later=c-T0.net,name=S.ev[top].n,m=Math.min(all,c,any?later:1e18);
   $('dv').textContent=go?(S.D?`先詢問「${name}」，${S.D} 天後決定`:`先詢問「${name}」，當日決定`):'無需詢問，現在即可決定';
   $('dp').textContent=go?`扣除詢問與暫存費後，預估可少花 ${fmt(c-later)} 元。`:any?`詢問「${name}」可減少約 ${fmt(T0.gross)} 元，但詢問費 ${fmt(S.c[top])} 元、暫存費 ${fmt(w)} 元，未能降低總成本。`:say;
-  $('dopt').innerHTML=bars([['立即全部淘汰',all],['不詢問，立即決定',c],...(any?[[S.D?`先詢問，等待 ${S.D} 天`:'先詢問，再決定',later]]:[])].map(x=>[...x,Math.abs(x[1]-m)<.5]),Math.max(all,c,later));
+  const hf=[20,20,10].map((x,k)=>Math.min(x,fit(k)));while(vol(hf)>S.W)hf[hf.indexOf(Math.max(...hf))]--;
+  const seg=(n,tot,kp,pay,best)=>({n,tot,hold:S.h*kp,pay,redo:Math.max(0,tot-S.h*kp-pay),best}),sm=a=>a.reduce((x,y)=>x+y,0),hc=cost(S.ev,S.h,hf);
+  const rows=[seg('各類約留一半',hc,sm(hf),0),seg('直接依建議留存',c,sm(s),0),...(any?[seg(S.D?`先詢問「${name}」，等 ${S.D} 天`:`先詢問「${name}」再決定`,later,T0.kept,T0.pay)]:[])],lo0=Math.min(...rows.map(x=>x.tot)),mx=Math.max(...rows.map(x=>x.tot));
+  $('dopt').innerHTML='<div class="lg"><span><i class="h"></i>保管</span><span><i class="d"></i>重製</span><span><i class="p"></i>詢問與暫存</span></div>'+rows.map(x=>`<div class="stk ${x.tot-lo0<.5?'best':''}"><span><b>${x.n}${x.tot-lo0<.5?'（最省）':''}</b><b>${fmt(x.tot)} 元</b></span><div class="bar3" style="width:${x.tot/mx*100}%"><i class="h" style="flex-grow:${x.hold}"></i><i class="d" style="flex-grow:${x.redo}"></i><i class="p" style="flex-grow:${x.pay}"></i></div><small>保管 ${fmt(x.hold)}＋重製 ${fmt(x.redo)}${x.pay?`＋詢問與暫存 ${fmt(x.pay)}`:''}</small></div>`).join('')+`<p style="font-size:15px">若全部不留，預期重製成本約 ${fmt(all)} 元；差距過大，未列入圖表。</p>`;
   $('dw').hidden=!T0.tight;$('dw').textContent=T0.tight?`等待期間需 ${T0.need} 格，可用空間僅 ${S.W+S.x} 格。因此須先減少暫存物資，預期效益也會降低。`:'';
-  $('rk').innerHTML=S.ev.map((e,i)=>({e,i,o:O[i]})).sort((a,b)=>b.o.net-a.o.net).map(({e,i,o})=>e.st!=='maybe'?`<div><b>${e.n}</b><b>${word[e.st]}</b></div>`:`<div class="${go&&i===top?'on':''}"><b>${e.n}</b><b>${o.net>.5?'省 '+fmt(o.net)+' 元':o.net<-.5?'多花 '+fmt(-o.net)+' 元':'沒差'}</b><small>預期減少 ${fmt(o.gross)} 元；詢問 ${fmt(S.c[i])} 元、暫存 ${fmt(o.fee)} 元${o.tight?'（空間受限）':''}</small></div>`).join('');
+  const nm=Math.max(1,...O.map((o,i)=>S.ev[i].st==='maybe'?Math.abs(o.net):0));
+  $('rk').innerHTML='<div class="ax" aria-hidden="true"><span>← 增加成本</span><span>節省成本 →</span></div>'+S.ev.map((e,i)=>({e,i,o:O[i]})).sort((a,b)=>b.o.net-a.o.net).map(({e,i,o})=>e.st!=='maybe'?`<div class="rw"><b>${e.n}</b><b>${word[e.st]}，無需詢問</b></div>`:`<div class="rw ${go&&i===top?'on':''}"><b>${e.n}</b><b>${o.net>.5?'省 '+fmt(o.net)+' 元':o.net<-.5?'多花 '+fmt(-o.net)+' 元':'無差異'}</b><span class="dvg"><i class="${o.net<0?'neg':''}" style="width:${Math.abs(o.net)/nm*50}%"></i></span><small>減少 ${fmt(o.gross)}，扣除詢問 ${fmt(S.c[i])}、暫存 ${fmt(o.fee)}${o.tight?'。暫存空間不足':''}</small></div>`).join('');
   const tot=wait.reduce((a,b)=>a+b,0);
   $('hs').textContent=!go?'全部物資現在即可決定，無須等待。':`100 件物資中，${100-tot} 件可立即決定，${tot} 件需等待「${name}」回覆。`;
   $('ht').innerHTML=TY.map((T,k)=>`<tr><th scope="row">${T.n}</th><td>${go?lo[k]:s[k]}</td><td>${go?T.I-hi[k]:T.I-s[k]}</td><td>${go?wait[k]:0}</td></tr>`).join('');
@@ -548,26 +614,27 @@ function more(s,c,O,top,go,any,say){
   $('sb').innerHTML=TY.map((T,k)=>`<div><span>${T.n}</span><span>${R[k][0]===R[k][1]?`都是 ${s[k]} 件`:`${R[k][0]}–${R[k][1]} 件，會變`}</span></div>`).join('');
   $('sn').textContent=bi<0?'在本次機率調整範圍內，建議留存量不變。':`「${S.ev[bi].n}」影響最大，建議優先確認其成立機率。`;
   const rc=cost(S.ev,S.h,rule(S.ev,S.h,S.W,S.lk)),oc=Math.min(rc,cost(S.ev,S.h,best(S.ev,S.h,S.W,S.lk))),gp=rc-oc;
-  $('al').innerHTML=bars([['簡單算法',rc],['完整列舉',oc]],Math.max(rc,1));$('an').textContent=gp<.5?'兩種方法結果相同，採用簡單規則。':gp/rc<.05?`成本僅差 ${fmt(gp)} 元，採用簡單規則。`:`採用完整列舉，預估少花 ${fmt(gp)} 元。`;
+  const ra=rule(S.ev,S.h,S.W,S.lk),oa=best(S.ev,S.h,S.W,S.lk),bt=gp>.5?oa:ra;$('al').innerHTML='<div class="fut">'+[['簡單規則',ra,rc],['完整列舉',bt,oc]].map(([n,q,m])=>`<div><b>${n}</b>${TY.map((T,k)=>`<span>${T.n}<b>${q[k]} 件</b></span>`).join('')}<span>成本<b>${fmt(m)} 元</b></span></div>`).join('')+'</div>';$('an').textContent=gp<.5?'兩種方法結果相同，採用簡單規則。':gp/rc<.05?`成本僅差 ${fmt(gp)} 元，採用簡單規則。`:`採用完整列舉，預估少花 ${fmt(gp)} 元。`;
   flow(TY.map((T,k)=>T.I-(go?hi[k]:s[k])),tot&&go?tot:0);
 }
 function draw(){
+  FIT=S.u;
   const s=choose(S.ev,S.h,S.W,S.lk),c=cost(S.ev,S.h,s),O=S.ev.map((e,i)=>{const o=option(S.ev,S.h,S.W,i,{ac:S.r,days:S.D,fee:S.f,spare:S.x},S.lk);o.pay=S.c[i]+o.fee;o.net=e.st==='maybe'?o.gross-o.pay:-1e9;return o});
   const nets=O.map(o=>o.net),top=nets.indexOf(Math.max(...nets)),T0=O[top],any=T0.gross>.5&&T0.net>-1e8,has=any&&T0.net>.5,fee=T0.pay;
   diff=last?s.map((x,k)=>x-last[k]):[0,0,0];const moved=last&&diff.some(x=>x);last=s;kept=s;
   S.ev.forEach((e,i)=>{const b=$('ev'+i);b.className='ev'+(e.st==='no'?' off':e.st==='yes'?' ok':'');b.querySelectorAll('[data-st]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.st===e.st));
     const p=$('p'+i);p.value=Math.round(e.p*100);p.disabled=e.st!=='maybe';$('pv'+i).textContent=e.st==='maybe'?Math.round(e.p*100)+'%':word[e.st]});
-  $('cap').value=S.W;$('capv').textContent=S.W+' 格';$('hold').value=S.h;$('holdv').textContent=S.h+' 元';
+  $('cap').value=S.W;$('capv').textContent=S.W+' 格';$('hold').value=S.h;$('holdv').textContent=fmt(S.h)+' 元';$('ut').value=S.u*100;$('utv').textContent=S.u===1?'全部':Math.round(S.u*10)+' 成';
   $('askn').textContent=has?'先問「'+S.ev[top].n+'」會不會辦':'無需詢問，現在即可決定';
   const say=has?`先確認需求可減少約 ${fmt(T0.gross)} 元；扣除 ${fmt(fee)} 元詢問與暫存費後，預估節省 ${fmt(T0.net)} 元。`:any?`詢問「${S.ev[top].n}」預估減少 ${fmt(T0.gross)} 元，但需花 ${fmt(fee)} 元，未能降低總成本。`:T0.tight?'暫存空間不足，等待未能降低成本，建議立即決定。':'目前確認需求未能降低成本，建議依現有方案決定。';
-  $('askp').textContent=say;$('less').hidden=!S.ev.some(e=>e.st==='no');$('lock').checked=S.lk;more(s,c,O,top,has,any,say);
+  $('askp').textContent=say;$('less').hidden=!S.ev.some(e=>e.st==='no');$('lock').checked=S.lk;{const o=choose(S.ev,S.h,S.W,!S.lk);$('lkn').textContent=!S.ev.some(e=>e.st==='yes')?'目前沒有已確定的檔期，勾選不影響結果。':o.every((x,k)=>x===s[k])?'目前勾選與否，建議數量相同。':S.lk?'已優先滿足確定檔期，建議數量因此改變。':'勾選後，建議數量會改變。'}more(s,c,O,top,has,any,say);
   s.forEach((x,k)=>{$('kn'+k).textContent=x;const d=diff[k];$('kd'+k).textContent=d>0?'多留 '+d+' 件':d<0?'少留 '+-d+' 件':'共 '+TY[k].I+' 件';if(moved&&d){const q=$('k'+k);q.classList.remove('pop');void q.offsetWidth;q.classList.add('pop')}});
   const used=s.reduce((a,x,k)=>a+x*TY[k].w,0),cells=$('store').children;let n=0;
   s.forEach((x,k)=>{for(let j=0;j<x*TY[k].w;j++)cells[n++].className='abc'[k]});for(let j=n;j<120;j++){cells[j].className='';}
   for(let j=0;j<120;j++)cells[j].style.visibility=j<S.W?'visible':'hidden';
   $('use').textContent=used+'／'+S.W+' 格';
-  const why=TY.map((T,k)=>{if(s[k]===T.I)return `${T.n}全部保留：預期重製成本較高。`;const g=gain(S.ev,k,s[k]+1);
-    return g>S.h?`${T.n}保留 ${s[k]} 件；再增加雖有收益，但倉庫放不下。`:`${T.n}保留 ${s[k]} 件；再留一件的保管費 ${S.h} 元，預期效益僅 ${fmt(g)} 元。`});
+  const why=TY.map((T,k)=>{if(FIT<1&&s[k]===fit(k))return `${T.n}可沿用 ${fit(k)} 件，全部保留。`;if(s[k]===T.I)return `${T.n}全部保留：預期重製成本較高。`;const g=gain(S.ev,k,s[k]+1);
+    return g>S.h?`${T.n}保留 ${s[k]} 件；再增加雖有收益，但倉庫放不下。`:`${T.n}保留 ${s[k]} 件；再留一件的保管費 ${fmt(S.h)} 元，預期效益僅 ${fmt(g)} 元。`});
   const full=why.every(t=>t.includes('倉庫放不下'));$('why2').innerHTML=(full?[`三類物資都有額外留存價值，但受 ${S.W} 格倉儲限制，優先保留效益較高的物資。`]:why).map(t=>`<li>${t}</li>`).join('');$('cost').textContent=fmt(c)+' 元';$('undo').disabled=!hist.length;$('undo').style.opacity=hist.length?1:.45;
   // phones share the same state
   $('s1').innerHTML=`<h4>接下來的展覽</h4>`+S.ev.map(e=>`<div class="c" style="background:${e.st==='yes'?'var(--sky)':e.st==='no'?'#ecebe6':'#fff'}"><b style="${e.st==='no'?'text-decoration:line-through':''}">${e.n}</b>${e.m}，${word[e.st]}${e.st==='maybe'?` ${Math.round(e.p*100)}%<div class="bar"><i style="width:${e.p*100}%"></i></div>`:''}</div>`).join('');
@@ -577,14 +644,32 @@ function draw(){
   $('s4').innerHTML=`<h4>如果不辦了</h4>`+(im.length?im.map(x=>`<div class="c"><b>${x.e.n}</b>${x.d<0?'少留 '+-x.d+' 件':x.d>0?'多留 '+x.d+' 件':'件數不變'}<button class="bt alt" style="min-height:44px;margin-top:6px" data-i="${x.i}" data-st="no">這場不辦了</button></div>`).slice(0,3).join(''):'<div class="c">所有展覽都不辦了。</div>')+(im.length>3?'<div>還有 1 場沒列出來</div>':'');
   $('s4').style.overflowY='auto';
   $('s5').innerHTML=`<h4>最後再看一次</h4><div class="c"><b>留下</b>${TY.map((T,k)=>T.n+' '+s[k]).join('、')}</div><div class="c"><b>不留</b>${TY.map((T,k)=>T.n+' '+(T.I-s[k])).join('、')}</div><div class="c"><b>人工確認項目</b>物資狀態、安全與所有權</div><div class="c" style="background:var(--sky)"><b>估計總共要花</b>${fmt(c)} 元</div><div style="margin-top:auto">正式版將支援確認及決策紀錄。</div>`;
+  if(tn===null||tk!==ck){tn=null}curve(s);live(s,c,has?S.ev[top].n:'');
   if(scene)scene.sync();
 }
+// total cost of keeping n pieces of one type, split into storage and remaking
+let ck=0,tk=0,tn=null;
+function curve(s){const T=TY[ck],D=[0,1].map(t=>dist(S.ev,t,ck)),N=T.I,re=n=>{let c=0;for(const o of D)for(const[d,q]of o)c+=q*T.b*Math.max(d-n,0);return c},F=Array.from({length:N+1},(_,n)=>[S.h*n,re(n)]),tot=F.map(x=>x[0]+x[1]),mx=Math.max(...tot,1)*1.08,X=n=>58+n/N*566,Y=v=>262-v/mx*238,ln=f=>F.map((_,n)=>`${n?'L':'M'}${X(n).toFixed(1)} ${Y(f(n)).toFixed(1)}`).join(''),low=tot.indexOf(Math.min(...tot)),n=tn===null?s[ck]:tn;
+  tk=ck;$('tryn').max=N;$('tryn').value=n;$('trynv').textContent=n+' 件';
+  $('cvt').innerHTML=TY.map((t,k)=>`<button data-k="${k}" aria-pressed="${k===ck}">${t.n}</button>`).join('');
+  const raw=mx/1.08/3,pw=10**Math.floor(Math.log10(raw)),st=[1,2,5,10].map(x=>x*pw).find(x=>x>=raw),yt=[0,1,2,3].map(i=>i*st).filter(v=>v<=mx);const tick=[0,.25,.5,.75,1].map(q=>Math.round(N*q));
+  $('cv').innerHTML=yt.map(v=>`<line x1="58" x2="624" y1="${Y(v)}" y2="${Y(v)}" stroke="#dcd9cd"/><text x="52" y="${Y(v)+6}" text-anchor="end">${v?+(v/1e4).toFixed(1)+'萬':0}</text>`).join('')+tick.map(t=>`<text x="${X(t)}" y="288" text-anchor="middle">${t}</text>`).join('')
+    +`<path d="${ln(n=>F[n][0])}L${X(N)} 262L58 262Z" fill="#8db8e6" opacity=".55"/><path d="${ln(n=>F[n][0])}" fill="none" stroke="#3f78b0" stroke-width="3"/><path d="${ln(n=>F[n][1])}" fill="none" stroke="#a65b2a" stroke-width="3" stroke-dasharray="8 6"/><path d="${ln(n=>tot[n])}" fill="none" stroke="#1f1f20" stroke-width="5" stroke-linejoin="round"/>`
+    +`<line x1="${X(s[ck])}" x2="${X(s[ck])}" y1="16" y2="262" stroke="#1f1f20" stroke-dasharray="3 5" stroke-width="2"/><circle cx="${X(s[ck])}" cy="${Y(tot[s[ck]])}" r="9" fill="#1f1f20"/>`+(n!==s[ck]?`<circle cx="${X(n)}" cy="${Y(tot[n])}" r="10" fill="#fffdf5" stroke="#1f1f20" stroke-width="4"/>`:'');
+  const df=tot[n]-tot[s[ck]];
+  $('cvs').textContent=`${T.n}留 ${n} 件：保管 ${fmt(F[n][0])}＋重製 ${fmt(F[n][1])}＝${fmt(tot[n])} 元。`+(n===s[ck]?(low>n?(FIT<1&&n===fit(ck)?'可沿用的數量僅此。':`留 ${low} 件成本更低，但受倉儲容量限制。`):'此為系統建議值。'):df>.5?`比建議方案多 ${fmt(df)} 元。`:df<-.5?`單看此項可省 ${fmt(-df)} 元，但會超出倉儲容量，需減少其他物資。`:'與建議方案成本相同。')}
+$('cvt').onclick=e=>{const b=e.target.closest('button');if(b){ck=+b.dataset.k;tn=null;curve(kept);$('cvt').children[ck].focus()}};$('tryn').addEventListener('input',()=>{tn=+$('tryn').value;curve(kept)});
+// always-visible answer so a slider and its result are never a scroll apart
+let lv=null;function live(s,c,who){const h=TY.map((T,k)=>{const d=lv?s[k]-lv.s[k]:0;return`<span>${T.n}<b>${s[k]}</b>${d?`<em>${d>0?'＋':'−'}${Math.abs(d)}</em>`:''}</span>`}).join('')+`<span class="m">成本<b>${fmt(c)} 元</b></span><span class="w">${who?`先詢問<b>${who}</b>`:'<b>無需詢問</b>'}</span>`;
+  const k=s.join()+Math.round(c)+who;if(lv&&lv.k!==k){const e=$('live');e.classList.remove('fl');void e.offsetWidth;e.classList.add('fl')}if(!lv||lv.k!==k)$('lvb').innerHTML=h;if(!lv||lv.k!==k)lv={s,k}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-st]');if(!b)return;const v=S.ev[+b.dataset.i];if(v.st===b.dataset.st)return;push();v.st=b.dataset.st;draw()});
 S.ev.forEach((_,i)=>{const p=$('p'+i);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S.ev[i].p=p.value/100;draw()})});
-for(const[id,k]of[['cap','W'],['hold','h'],['ar','r'],['ad','D'],['af','f'],['ax','x'],['xd','rd'],['xb','rb'],['xt','rt']]){const p=$(id);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S[k]=id==='ar'?p.value/100:+p.value;draw()})}
-S.c.forEach((_,i)=>{const p=$('c'+i);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S.c[i]=+p.value;draw()})});
+for(const[id,k]of[['cap','W'],['ut','u'],['hold','h'],['ar','r'],['ad','D'],['af','f'],['ax','x'],['xd','rd'],['xb','rb'],['xt','rt']]){const p=$(id);p.addEventListener('pointerdown',push);p.addEventListener('keydown',e=>/Arrow|Page|Home|End/.test(e.key)&&push());p.addEventListener('input',()=>{S[k]=id==='ar'||id==='ut'?p.value/100:+p.value;draw()})}
+$('cs').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c;push();S.c[i]=Math.min(12000,Math.max(0,S.c[i]+150*b.dataset.d));draw()};
+// a scroll that starts on a slider must not change the number
+document.querySelectorAll('input[type=range]').forEach(p=>{let v0;p.addEventListener('pointerdown',()=>{v0=p.value});p.addEventListener('pointercancel',()=>{if(v0!=null&&p.value!==v0){p.value=v0;p.dispatchEvent(new Event('input',{bubbles:true}))}v0=null})});
 $('lock').onchange=e=>{push();S.lk=e.target.checked;draw()};$('fc').onclick=e=>{const b=e.target.closest('[data-f]');if(b){S.fi=+b.dataset.f;draw();$('fc').children[S.fi].focus()}};
-$('undo').onclick=()=>{if(hist.length){S=hist.pop();draw()}};$('reset').onclick=()=>{$('tm').textContent='已恢復預設情境。';push();hvEdit=false;last=null;S=copy(START);draw()};
+$('undo').onclick=()=>{if(hist.length){S=hist.pop();draw()}};$('reset').onclick=()=>{$('tm').textContent='已恢復預設情境。';push();hvEdit=false;last=null;lv=null;tn=null;S=copy(START);draw()};
 const TRY=[['科技展不辦了',()=>{S.ev[3].st='no'}],['倉庫剩 40 格',()=>{S.W=40}],['品牌快閃店一定會辦',()=>{S.ev[1].st='yes'}]];
 document.querySelectorAll('[data-try]').forEach(b=>b.onclick=()=>{const[t,f]=TRY[b.dataset.try],a=choose(S.ev,S.h,S.W,S.lk);push();f();draw();const z=kept,ch=TY.map((T,k)=>z[k]===a[k]?'':`${T.n}從 ${a[k]} 件變成 ${z[k]} 件`).filter(Boolean);
   $('tm').textContent=t+'。'+(ch.length?ch.join('，')+'。下方可查看計算原因。':'建議留存量不變。')});
@@ -592,27 +677,35 @@ const step=d=>$('rail').scrollBy({left:d*300,behavior:calm?'auto':'smooth'});$('
 $('rail').addEventListener('keydown',e=>{if(e.target!==$('rail'))return;if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 
 // reuse: takes what the decision above gives up; earliest deadline first
-const TK=[{n:'社區活動',d:5,q:[6,2,0]},{n:'學校成果展',d:14,q:[8,6,0]},{n:'另一組的展覽',d:25,q:[4,4,5]}],FX=[150,250,600],FD=5;
+const TK=[{n:'社區活動',d:5,q:[6,2,0]},{n:'學校成果展',d:14,q:[8,6,0]},{n:'另一組的展覽',d:25,q:[4,4,5]}],FX=[900,1500,3600],FD=5;
 function flow(out,waiting){
   for(const[id,v,t]of[['xd',S.rd,S.rd?S.rd+' 天':'今天'],['xb',S.rb,S.rb+'%'],['xt',S.rt,fmt(S.rt)+' 元']]){$(id).value=v;$(id+'v').textContent=t}
   const bad=out.map(x=>Math.round(x*S.rb/100)),good=out.map((x,k)=>x-bad[k]),use=[0,0,0],fix=[0,0,0];
-  const got=TK.map(t=>{const a=[0,0,0],f=[0,0,0];t.q.forEach((q,k)=>{if(S.rd<=t.d&&S.rt<TY[k].b){a[k]=Math.min(q,good[k]);good[k]-=a[k];use[k]+=a[k]}if(S.rd+FD<=t.d&&S.rt+FX[k]<TY[k].b){f[k]=Math.min(q-a[k],bad[k]);bad[k]-=f[k];fix[k]+=f[k]}});return{t,a,f}});
+  const give=L=>{const g=good.slice(),w=bad.slice(),m=new Map();let v=0;for(const i of L){const t=TK[i],a=[0,0,0],f=[0,0,0];let x=0;t.q.forEach((q,k)=>{if(S.rd<=t.d&&S.rt<TY[k].b){a[k]=Math.min(q,g[k]);x+=a[k]*(TY[k].b-S.rt)}if(S.rd+FD<=t.d&&S.rt+FX[k]<TY[k].b){f[k]=Math.min(q-a[k],w[k]);x+=f[k]*(TY[k].b-S.rt-FX[k])}});
+    if(S.al[i]&&t.q.some((q,k)=>a[k]+f[k]<q)){m.set(i,{a:[0,0,0],f:[0,0,0],miss:t.q.map((q,k)=>q-a[k]-f[k])});continue}v+=x;a.forEach((q,k)=>{g[k]-=q;w[k]-=f[k]});m.set(i,{a,f})}return{v,m}};
+  // by date first; with all-or-nothing groups, also try skipping each of them or serving them first
+  const L=[0,1,2],base=give(L);let pickd=base;const al=L.filter(i=>S.al[i]);
+  if(al.length)for(let b=0;b<1<<al.length;b++){const on=L.filter(i=>!S.al[i]||b>>al.indexOf(i)&1);for(const o of[on,[...on].sort((x,y)=>S.al[y]-S.al[x]||x-y)]){const g=give(o);if(g.v>pickd.v+.5)pickd=g}}
+  const got=TK.map((t,i)=>({t,i,...(pickd.m.get(i)||{a:[0,0,0],f:[0,0,0],skip:1})}));got.forEach(({a,f})=>a.forEach((x,k)=>{good[k]-=x;use[k]+=x;bad[k]-=f[k];fix[k]+=f[k]}));
   const left=out.map((x,k)=>x-use[k]-fix[k]),sum=a=>a.reduce((x,y)=>x+y,0),list=a=>a.map((v,k)=>v?TY[k].n+' '+v:'').filter(Boolean).join('、');
   $('fs').textContent=sum(out)?`不留存的 ${sum(out)} 件中，${sum(use)} 件可直接轉用、${sum(fix)} 件可修補轉用，${sum(left)} 件待處理${waiting?`；另有 ${waiting} 件等待回覆`:''}`:'目前無需釋出物資';
   $('ft').innerHTML=TY.map((T,k)=>`<tr><th scope="row">${T.n}</th><td>${out[k]}</td><td>${use[k]}</td><td>${fix[k]}</td><td>${left[k]}</td></tr>`).join('');
-  $('fl').innerHTML=got.map(({t,a,f})=>{const n=sum(a)+sum(f);return`<div class="${n?'':'n'}"><b><span>${t.n}</span><span>${n?`可以給 ${n}／${sum(t.q)} 件`:'暫無可用物資'}</span></b><small>${n?[list(a)&&'直接轉用：'+list(a),list(f)&&'修補轉用：'+list(f)].filter(Boolean).join('；'):S.rd>t.d?`無法符合交期，晚 ${S.rd-t.d} 天`:sum(out)?'物資不足或搬運成本過高':'無可釋出物資'}</small><small>${t.d} 天後要用，需要 ${list(t.q)}</small></div>`}).join('');
+  $('fl').innerHTML=got.map(({t,a,f,i,miss,skip})=>{const n=sum(a)+sum(f);return`<div class="${n?'':'n'}"><b><span>${t.n}</span><span>${n?`可以給 ${n}／${sum(t.q)} 件`:'暫無可用物資'}</span></b><small>${n?[list(a)&&'直接轉用：'+list(a),list(f)&&'修補轉用：'+list(f)].filter(Boolean).join('；'):S.rd>t.d?`無法符合交期，晚 ${S.rd-t.d} 天`:S.al[i]&&miss?`數量不足，還缺 ${list(miss)}，故不分配`:skip?'優先分配給其他單位較省，本次不分配':sum(out)?'物資不足或搬運成本過高':'無可釋出物資'}</small><small>${t.d} 天後要用，需要 ${list(t.q)}</small><label class="ck" style="margin-top:4px;min-height:44px"><input type="checkbox" data-al="${i}" ${S.al[i]?'checked':''}><span>須全數滿足才分配</span></label></div>`}).join('');
+  $('fm').textContent=pickd===base?(al.length?'依日期先後分配；已比較其他順序，未能更省。':'依日期先後分配，較早需要者優先。'):`依日期分配會有單位無法湊齊；調整順序後可多省 ${fmt(pickd.v-base.v)} 元。`;
+  $('fg').innerHTML='<div class="lg"><span><i class="h"></i>直接轉用</span><span><i class="p"></i>修補轉用</span><span><i class="g"></i>待處理</span></div>'+TY.map((T,k)=>`<div class="stk"><span><b>${T.n}</b><b>${out[k]} 件</b></span>${out[k]?`<div class="bar3"><i class="h" style="flex-grow:${use[k]}"></i><i class="p" style="flex-grow:${fix[k]}"></i><i class="g" style="flex-grow:${left[k]}"></i></div>`:'<small>全部保留</small>'}</div>`).join('');
   if(!hvEdit){hv=left;make()}}
 const DS=[['小攤位',[6,2,1]],['品牌快閃店',[10,6,4]],['學生成果展',[16,4,0]],['主題展區',[20,16,10]]];
 $('cn').innerHTML=TY.map((T,k)=>`<div><span>${T.n}</span><button data-k="${k}" data-d="-1" aria-label="${T.n}少一件">−</button><output id="hv${k}"></output><button data-k="${k}" data-d="1" aria-label="${T.n}多一件">＋</button></div>`).join('');
 function make(){hv.forEach((x,k)=>$('hv'+k).textContent=x);$('du').innerHTML=DS.map(([n,q])=>{const l=q.map((x,k)=>Math.max(0,x-hv[k])),c=l.reduce((a,x,k)=>a+x*TY[k].b,0),a=q.reduce((x,y)=>x+y,0),z=l.reduce((x,y)=>x+y,0);return{n,q,l,c,pc:Math.round((a-z)/a*100)}}).sort((a,b)=>a.c-b.c).map(x=>`<div class="${x.c?'':'y'}"><b><span>${x.n}</span><span>${x.c?`材料有 ${x.pc}%`:'物資充足'}</span></b><small>${x.c?'還缺 '+x.l.map((v,k)=>v?TY[k].n+' '+v:'').filter(Boolean).join('、')+` 件，補做約 ${fmt(x.c)} 元`:'材料都夠'}</small><small>需要 ${x.q.map((v,k)=>v?TY[k].n+' '+v:'').filter(Boolean).join('、')}</small></div>`).join('')}
+$('fl').onchange=e=>{const i=e.target.dataset.al;if(i!=null){push();S.al[i]=e.target.checked;draw();$('fl').querySelector(`[data-al="${i}"]`).focus()}};
 $('cn').onclick=e=>{const b=e.target.closest('button');if(b){const k=+b.dataset.k;hvEdit=true;hv=hv.slice();hv[k]=Math.min(TY[k].I,Math.max(0,hv[k]+ +b.dataset.d));make()}};
 
 // small example: one free slot, two sets
-function story(){const q=$('chance').value/100,o=[['兩組都丟',1500+3000*q,`展板重做 1,500 ＋ 燈箱重做 3,000 × ${Math.round(q*100)}%`],['留展板組',300+3000*q,`保管 300 ＋ 燈箱重做 3,000 × ${Math.round(q*100)}%`],['留燈箱組',1800,'保管 300 ＋ 展板重做 1,500']],m=Math.min(...o.map(x=>x[1])),tie=Math.abs(o[1][1]-o[2][1])<1;
-  $('chv').textContent=Math.round(q*100)+'%';$('opts').innerHTML=o.map(x=>`<div class="opt ${x[1]-m<1?'best':''}"><span><b>${x[0]}${x[1]-m<1?'（最省）':''}</b><b>${fmt(x[1])} 元</b></span><i style="width:${x[1]/4500*100}%"></i><small>${x[2]}</small></div>`).join('');
+function story(){const q=$('chance').value/100,o=[['兩組都丟',9000+18000*q,`展板重做 9,000 ＋ 燈箱重做 18,000 × ${Math.round(q*100)}%`],['留展板組',1800+18000*q,`保管 1,800 ＋ 燈箱重做 18,000 × ${Math.round(q*100)}%`],['留燈箱組',10800,'保管 1,800 ＋ 展板重做 9,000']],m=Math.min(...o.map(x=>x[1])),tie=Math.abs(o[1][1]-o[2][1])<1;
+  $('chv').textContent=Math.round(q*100)+'%';$('opts').innerHTML=o.map(x=>`<div class="opt ${x[1]-m<1?'best':''}"><span><b>${x[0]}${x[1]-m<1?'（最省）':''}</b><b>${fmt(x[1])} 元</b></span><i style="width:${x[1]/27000*100}%"></i><small>${x[2]}</small></div>`).join('');
   $('fa').classList.toggle('win',tie||o[1][1]<o[2][1]);$('fb').classList.toggle('win',tie||o[2][1]<o[1][1]);
-  $('ssay').textContent=tie?'成立機率為 50% 時，兩種留存方案的期望成本同為 1,800 元。':o[1][1]<o[2][1]?'燈箱需求機率較低，保留展板的期望成本較低。':'燈箱需求機率較高且重製成本較高，保留燈箱較省。';
-  const sv=m-((1-q)*300+q*1800);$('first').textContent=sv<1?'此情境下，事先確認需求沒有額外成本效益。':`若能事先準確確認燈箱需求，最多可降低期望成本 ${fmt(sv)} 元，尚未扣除詢問成本。`}
+  $('ssay').textContent=tie?'成立機率為 50% 時，兩種留存方案的期望成本同為 10,800 元。':o[1][1]<o[2][1]?'燈箱需求機率較低，保留展板的期望成本較低。':'燈箱需求機率較高且重製成本較高，保留燈箱較省。';
+  const sv=m-((1-q)*1800+q*10800);$('first').textContent=sv<1?'此情境下，事先確認需求沒有額外成本效益。':`若能事先準確確認燈箱需求，最多可降低期望成本 ${fmt(sv)} 元，尚未扣除詢問成本。`}
 $('chance').addEventListener('input',story);story();
 
 // research
@@ -621,6 +714,12 @@ let ani=0;function pick(i){$('rb').querySelectorAll('button').forEach((b,j)=>b.s
   if(calm){$('huge').textContent=to.toFixed(2);return}(function f(t){if(id!==ani)return;const q=Math.min(1,Math.max(0,(t-t0)/500));$('huge').textContent=(from+(to-from)*(1-(1-q)**3)).toFixed(2);if(q<1)requestAnimationFrame(f)})(t0)}
 $('rb').innerHTML=RS.map((r,i)=>`<button class="${i===2?'top':''}"><span><b>${r[0]}</b><b>少 ${r[1]} 元</b></span><i style="width:${r[1]/11.41*100}%"></i></button>`).join('');
 $('rb').querySelectorAll('button').forEach((b,i)=>{b.onclick=()=>pick(i);b.onmouseenter=()=>pick(i)});pick(2);
+
+// extra trials; share of the simple method's cost, and savings missed against the best split
+$('x2').innerHTML=[['3 類、4 場',6.16],['6 類、6 場',8.01],['12 類、8 場',7.51]].map(([n,v])=>`<div class="opt"><span><b>${n}</b><b>${v}%</b></span><i style="width:${v/8.01*100}%"></i></div>`).join('');
+const X3=[['車輛載量',1.44,15.74],['修補工時',.65,12.62],['搬運費不同',2.95,36.31],['須全數滿足',4.35,64.12],['須全數滿足（改良後）',.27,15.03]];
+function x3(m){$('x3t').innerHTML=['平均','最差案例'].map((t,i)=>`<button data-m="${i}" aria-pressed="${i===m}">${t}</button>`).join('');const M=Math.max(...X3.map(x=>x[m+1]));$('x3').innerHTML=X3.map((x,i)=>`<div class="opt ${i===4?'best':''}"><span><b>${x[0]}</b><b>${x[m+1]}%</b></span><i style="width:${x[m+1]/M*100}%"></i></div>`).join('');$('x3n').textContent=m?'最差案例中，單位因少數物資不足而完全無法取得。':'多數限制下差距小；「須全數滿足」影響最大，因此加入該選項。改良方法為事後提出，仍需以新案例驗證。'}
+$('x3t').onclick=e=>{const b=e.target.closest('button');if(b){x3(+b.dataset.m);$('x3t').children[+b.dataset.m].focus()}};x3(0);
 
 // plan
 const RO=[['專案管理／訪談','安排訪談與時程','訪談與需求整理','協助開發與系統整合','訪談紀錄、進度表'],['研究／訪談','文獻整理、訪談設計','整理訪談資料','協助開發、撰寫報告','論文整理、期末報告'],['模型開發','建立計算模型','模擬與策略比較','整合決策服務','計算程式和結果'],['模型驗證','獨立建立驗證程式','核對結果、參數測試','原型測試與數值核對','檢查紀錄'],['後端與資料庫','設計資料庫','串接留存計算','修正與部署','資料庫'],['前端設計','互動原型','依訪談調整介面','串接後端與測試','網站畫面']];
@@ -632,8 +731,13 @@ let role=-1;function who(i){role=role===i?-1:i;$('who').querySelectorAll('button
   $('job').innerHTML=['1–2 月','3–4 月','5–6 月','要交什麼'].map((t,k)=>`<div><small>${t}</small><b>${r[k+1]}</b></div>`).join('')}
 $('who').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>who(i));who(-1);
 
+// live bar: visible while the controls or anything they feed is on screen
+{const on=new Set(),bar=$('live'),O=new IntersectionObserver(es=>{es.forEach(e=>on[e.isIntersecting?'add':'delete'](e.target.id));const pane=$('keep').getBoundingClientRect(),seen=pane.top<innerHeight-90&&pane.bottom>70;bar.classList.toggle('on',on.size>0&&!(on.has('studio')&&on.size===1&&seen))},{rootMargin:'-25% 0px -25% 0px',threshold:[0,.05,.1,.2,.3,.4,.5,.6,.7,.8,.9,1]});
+for(const i of['studio','decide','reuse','screens'])O.observe($(i));let q=0;addEventListener('scroll',()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;const p=$('keep').getBoundingClientRect(),seen=p.top<innerHeight-90&&p.bottom>70;bar.classList.toggle('on',on.size>0&&!(on.has('studio')&&seen))})},{passive:true})}
+
 // nav state and one-time number count
 const links=[...document.querySelectorAll('nav a')],spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollTo({left:a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:calm?'auto':'smooth'})}})}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('a[href="#price"]').forEach(a=>a.addEventListener('click',()=>{$('price').open=true}));
 links.forEach(a=>{const t=document.querySelector(a.hash);if(t)spy.observe(t)});
 if(!calm){const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cnt.unobserve(e.target);const N=+e.target.dataset.n,t0=performance.now();(function f(t){const q=Math.min(1,Math.max(0,(t-t0)/900));e.target.textContent=fmt(N*(1-(1-q)**3));if(q<1)requestAnimationFrame(f)})(t0)}));document.querySelectorAll('[data-n]').forEach(x=>cnt.observe(x))}
 
@@ -677,7 +781,7 @@ function booth(){
   [0,1,2].forEach(i=>$('m'+i).onclick=()=>set(i));const ro=new ResizeObserver(size);ro.observe(box);const vis=new IntersectionObserver(e=>{seen=e[0].isIntersecting});vis.observe(box);size();requestAnimationFrame(frame);
   return{sync(){$('tip').textContent=say()}}
 }
-const go=d=>{if(d&&d.ev&&d.ev.length===4){const{ch,...o}=d;S={...copy(START),...o};if(!Array.isArray(S.c))S.c=copy(START).c;if(ch!=null){$('chance').value=ch;story()}}draw();try{scene=booth()}catch(_){const d=document.createElement('p');d.className='nogl';d.textContent='此裝置無法顯示 3D，仍可使用下方試算。';$('stage').prepend(d);document.querySelector('.modes').hidden=true;$('tip').textContent=''}};
+const go=d=>{if(d&&d.ev&&d.ev.length===4){const{ch,...o}=d;S={...copy(START),...o};if(!Array.isArray(S.c))S.c=copy(START).c;if(!Array.isArray(S.al)||!S.u||S.h<180)S=copy(START);if(ch!=null){$('chance').value=ch;story()}}draw();try{scene=booth()}catch(_){const d=document.createElement('p');d.className='nogl';d.textContent='此裝置無法顯示 3D，仍可使用下方試算。';$('stage').prepend(d);document.querySelector('.modes').hidden=true;$('tip').textContent=''}};
 window.claude?.hot?.snapshot?.(()=>({...S,ch:$('chance').value}));
 window.claude?.hot?.ready?window.claude.hot.ready(go):go(window.claude?.hot?.data);
 }
