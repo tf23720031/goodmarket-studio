@@ -18,7 +18,8 @@ sh run_all.sh
 | `src/small_show_budget.py` | 小型展覽設備預算：沿用、租用與重做 |
 | `src/multi_shows.py` | 多場展覽共用物資：逐場安排與一起安排（實驗 10） |
 | `src/check_*.py`、`check_*.js` | 以另一套寫法核對結果 |
-| `rules/` | 執行前寫定的比較對象與判斷標準。規則 9 尚未執行 |
+| `rules/` | 執行前寫定的比較對象與判斷標準。規則 9 的結果在 `results/rule9/` |
+| `results/rule9/` | 實驗 11 的報告與逐題結果。程式待補，`run_all.sh` 不會重跑這一項 |
 
 說明：
 
