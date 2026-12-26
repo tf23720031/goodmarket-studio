@@ -100,7 +100,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
   </div>
 </header>
 
-<section id="brief" data-p="home" class="board cream"><h2>三分鐘看懂這個專題</h2><ol class="brf"><li><h3>解決什麼問題？</h3><p>展覽物資常用一次就丟，下一場又重做。因為不知道有什麼、能不能用、由誰保管。</p><a href="#what">看專題介紹</a></li><li><h3>要做出什麼？</h3><p>一個網頁工具：先用現有物資規劃展覽，再安排多場輪流使用，最後記錄借還。</p><a href="#share">看完整案例</a></li><li><h3>為什麼值得做？</h3><p>已有研究指出一次性木作缺乏回收機制。目前查到的工具，沒有同時處理規格、檔期與交接。</p><a href="#compare">看市面比較</a></li><li><h3>六個人怎麼分工？</h3><p>訪談與校內實測 2 人，計算與驗證 2 人，系統與畫面 2 人。</p><a href="#plan">看時程與分工</a></li><li><h3>做得完嗎？</h3><p>主要功能已有可操作的原型。最大的風險是 6 月前找不到校內展覽實測。</p><a href="#status">看目前進度</a></li><li><h3>需要什麼技術？</h3><p>網頁程式、整數規劃（算出最省的分配）、Python 與 C 模擬。不需要自己訓練 AI 模型。</p><a href="#tech">看技術清單</a></li></ol><p class="note"><b>優先給誰用：</b>學校的專題展與畢業展。專業展覽團隊是後續的進階情境。</p></section>
+<section id="brief" data-p="home" class="board cream"><h2>三分鐘看懂這個專題</h2><ol class="brf"><li><h3>解決什麼問題？</h3><p>展覽物資常用一次就丟，下一場又重做。因為不知道有什麼、能不能用、由誰保管。</p><a href="#what">看專題介紹</a></li><li><h3>要做出什麼？</h3><p>一個網頁工具：先用現有物資規劃展覽，再安排多場輪流使用，最後記錄借還。</p><a href="#share">看完整案例</a></li><li><h3>為什麼值得做？</h3><p>已有研究指出一次性木作缺乏回收機制。目前查到的工具，沒有同時處理規格、檔期與交接。</p><a href="#compare">看市面比較</a></li><li><h3>六個人怎麼分工？</h3><p>訪談與校內實測 2 人，計算與驗證 2 人，系統與畫面 2 人。</p><a href="#plan">看時程與分工</a></li><li><h3>做得完嗎？</h3><p>主要功能已有可操作的原型。最大的風險是 6 月前找不到校內展覽實測。</p><a href="#status">看目前進度</a></li><li><h3>需要什麼技術？</h3><p>網頁程式、整數規劃（算出最省的分配）、Python 與 C 模擬。不需要自己訓練 AI 模型。</p><a href="#tech">看技術清單</a></li></ol><p class="note"><b>優先給誰用：</b>校內管理共用展覽物資的單位，例如圖書館、藝文中心、學務處。單一科系一年只辦一場時，用清單與交接單就夠。</p></section>
 <style>.brf{list-style:none;counter-reset:q;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.brf li{counter-increment:q;border:2px solid var(--line);border-radius:22px;background:#fff;padding:18px 20px;display:flex;flex-direction:column}.brf h3::before{content:counter(q) '. '}.brf p{margin:8px 0 10px;font-size:16px}.brf a{margin-top:auto;color:inherit;font-weight:700;font-size:15px;display:inline-flex;align-items:center;min-height:32px;align-self:flex-start}@media(max-width:960px){.brf{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.brf{grid-template-columns:minmax(0,1fr)}}</style>
 <section id="nums" data-p="home" class="board dark">
   <h2>目前的數字與結論</h2>
@@ -115,7 +115,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 <style>
 .nm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}.nm a{display:flex;flex-direction:column;background:var(--cream);color:var(--ink);border-radius:22px;padding:20px;text-decoration:none;transition:transform .2s}.nm a:nth-child(even){background:var(--sky)}.nm b{font-size:clamp(30px,2.9vw,46px);line-height:1.1;font-weight:900;letter-spacing:-.03em}.nm p{margin:10px 0;font-size:16px}.nm strong{margin-top:auto;font-size:18px;line-height:1.4}.nm small{margin-top:8px;font-size:14px;color:var(--mute)}@media(hover:hover){.nm a:hover{transform:translateY(-4px)}}@media(max-width:1000px){.nm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.nm{grid-template-columns:minmax(0,1fr)}.nm a{padding:16px 18px}}
 </style>
-<div class="ent" data-p="home" role="navigation" aria-label="選擇工具"><a href="#fit"><div><small>我正要辦展</small><b>先看現有的夠不夠用</b><p>填作品數量與預算，算出還缺什麼、要花多少。</p><u>開始規劃</u></div><img src="img/expo.jpg" width="960" height="720" alt=""></a><a href="#school"><div><small>我是學生，剛辦完展</small><b>把展板留給下一屆</b><p>算花費、記錄物資、列印標籤與交接單。</p><u>開始使用</u></div><img src="img/itemA.jpg" width="960" height="720" alt=""></a><a href="#studio"><div><small>進階情境：專業展覽團隊</small><b>決定撤場後要留幾件</b><p>依檔期、倉儲與成本試算。</p><u>開始試算</u></div><img src="img/store.jpg" width="960" height="720" alt=""></a></div>
+<div class="ent" data-p="home" role="navigation" aria-label="選擇工具"><a href="#fit"><div><small>我正要辦展</small><b>先看現有的夠不夠用</b><p>填作品數量與預算，算出還缺什麼、要花多少。</p><u>開始規劃</u></div><img src="img/expo.jpg" width="960" height="720" alt=""></a><a href="#school"><div><small>我是學生，剛辦完展</small><b>把展板留給下一屆</b><p>算花費、記錄物資、列印標籤與交接單。</p><u>開始使用</u></div><img src="img/itemA.jpg" width="960" height="720" alt=""></a><a href="#share"><div><small>我管理共用物資</small><b>安排多場展覽輪流用</b><p>排檔期、看缺幾件、記錄借還。</p><u>開始安排</u></div><img src="img/store.jpg" width="960" height="720" alt=""></a></div>
 <style>
 .w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
 .w3 div{border:2px solid var(--line);border-radius:22px;padding:22px;background:var(--sky);transition:transform .25s}.w3 div:hover{transform:translateY(-6px)}
@@ -127,7 +127,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
   <h2>GoodMarket Studio 是什麼？</h2>
   <div class="q5">
     <article class="q1"><h3>這個專題在做什麼？</h3><p>很多展覽物資用一次就丟，下一場又重新做。等到撤展才想怎麼處理，錢已經花了，東西也做了。</p><p>GoodMarket 是一個網頁工具。<b>辦展前</b>，先看現有物資夠不夠用，只補不足的部分。<b>撤展後</b>，算出該留幾件，並記錄放在哪裡、由誰負責。</p></article>
-    <article><h3>給誰用？</h3><ul><li><b>優先：學校與學生。</b>每年辦專題展或畢業展，屆與屆之間沒人交接。也比較容易找到展覽實測。<a href="#fit">規劃展覽</a>、<a href="#school">學生展工具</a></li><li><b>進階：專業展覽團隊。</b>檔期多、規格雜，用來測試計算方法。目前沒有業者資料。<a href="#studio">互動試算</a></li></ul></article>
+    <article><h3>給誰用？</h3><ul><li><b>優先：校內管理共用物資的單位。</b>圖書館、藝文中心、學務處等，較可能同時遇到不同檔期的借用，待訪談確認。<a href="#share">多場共用</a></li><li><b>單一科系：</b>一年一場時，清單與交接單就夠。<a href="#school">學生展工具</a></li><li><b>研究用：專業展覽團隊。</b>目前沒有業者資料。<a href="#studio">互動試算</a></li></ul></article>
     <article><h3>有沒有依據？</h3><ul><li>台灣研究指出，一次性木作<a href="https://tdr.lib.ntu.edu.tw/handle/123456789/15501" target="_blank" rel="noopener">缺乏展後回收機制</a>。</li><li><a href="https://etds.lib.ntnu.edu.tw/thesis/detail/96769e735398013dd7a7ef5cc0915ab4" target="_blank" rel="noopener">博物館策展人訪談</a>提到儲藏空間小，也需要可再利用物資的清單。</li><li>普林斯頓大學美術館以清單管理展示構件，<a href="https://static.artmuseum.princeton.edu/ecologyofanexhibition/designing-the-exhibition/the-future-of-design" target="_blank" rel="noopener">臨時牆約重複使用 5 次</a>。</li></ul><small>本組訪談尚未開始，成效仍待驗證。</small></article>
     <article><h3>市面上有沒有？</h3><ul><li><b>租借管理軟體：</b>管理庫存與預約，如 Rentman。</li><li><b>物資交換平台：</b>館所之間轉讓展櫃與展板，如英國 <a href="https://ahi.org.uk/about-the-exchange/" target="_blank" rel="noopener">AHI Exchange</a>、奧地利 <a href="https://www.ne-mo.org/news-events/news-from-our-members/article/virtual-vitrinenboerse-showcase-market-place/" target="_blank" rel="noopener">Vitrinenbörse</a>。</li></ul><p>目前查到的工具，未見同時計算「該留幾件」並記錄「交給誰」。<a href="#compare">查看比較</a></p></article>
     <article class="q1 how5"><h3>怎麼運作？</h3><ol><li><b>登記現有物資</b>數量、尺寸、狀況與存放位置</li><li><b>規劃展覽</b>先用現有的，再修補，不夠才租或新做</li><li><b>撤展清點</b>比較保管與重做的花費，算出該留幾件</li><li><b>完成交接</b>印出標籤與交接單，留給下一場使用</li></ol></article>
@@ -289,7 +289,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 </style>
 <section id="share" data-p="fit" data-t="many" class="board sky">
   <h2>多場共用與追蹤</h2>
-  <p class="lead">同一批物資給多場展覽輪流用：先排給誰，再決定要省錢還是少做，最後記錄實際借還。</p>
+  <p class="lead">同一批物資給多場展覽輪流用：先排給誰，再決定要省錢還是少做，最後記錄實際借還。適合圖書館、藝文中心等管理共用物資的單位。</p>
   <div class="scb" style="margin-top:22px"><h3>完整案例：雲科大 2024 年 3–6 月的 5 場展覽</h3>
     <p style="margin-top:8px">如果這 5 場都向圖書館借展板與展示台，夠不夠用？</p>
     <ul class="why" style="margin-top:12px"><li><b>展板可以輪流用。</b>52 片展板可用 113 片次，只有建築系那場少 8 片。</li><li><b>展示台不夠。</b>圖書館有 18 座，三場分別少 4、2、2 座。</li><li><b>省錢和少做是兩件事。</b>最省錢要花 16,480 元、新做 10 件。多花 2,400 元，可以少做 2 件。</li></ul>
@@ -483,7 +483,7 @@ label{font-weight:700;display:block}
 @media(max-width:900px){.desk{grid-template-columns:minmax(0,1fr)}.pane{padding:16px}.pane:last-child{position:static}}
 </style>
 <section id="studio" data-p="team" data-t="calc" class="board cream">
-  <p class="tag2"><b>進階情境：</b>給檔期多的專業展覽團隊，資料為模擬。辦學校展覽請用<a href="#fit">規劃展覽</a>。</p>
+  <p class="tag2"><b>研究展示：</b>給專業展覽團隊的試算，資料為模擬。校內展覽請用<a href="#fit">規劃展覽</a>。</p>
   <div class="head"><div><h2>互動試算</h2><p class="lead">庫存來自物資清單：<b id="stk"></b>。調整未來四場展覽與倉儲條件，查看留存建議。</p></div>
   <div style="display:flex;gap:10px"><button class="pill" id="undo">上一步</button><button class="pill" id="reset">重新開始</button></div></div>
   <div class="tour"><h3>快速試算情境</h3>
@@ -743,7 +743,7 @@ label{font-weight:700;display:block}
   </tbody></table>
   <p class="note">4.3% 和 9–20% 不矛盾：後者場數較多，也計入運費與物資不足的情況。</p>
   <h3 style="margin-top:30px">什麼時候需要 GoodMarket？</h3>
-  <div class="two2" style="margin-top:12px"><div class="box" style="background:var(--sky)"><h3>適合使用</h3><ul class="why"><li>物資有多種尺寸或接合方式</li><li>展覽多、檔期常變，需要反覆重算</li><li>需要記錄放在哪裡、由誰接手</li></ul></div><div class="box"><h3>不一定需要</h3><ul class="why"><li>只有一種規格，數量也不多</li><li>展覽幾乎確定會辦</li><li>所需設備都能便宜租到</li></ul></div></div>
+  <div class="two2" style="margin-top:12px"><div class="box" style="background:var(--sky)"><h3>需要一起計算</h3><ul class="why"><li>半年內有 4 場以上展覽共用同一批物資</li><li>物資有多種尺寸，或數量不夠分</li><li>檔期常變，需要反覆重排</li></ul></div><div class="box"><h3>清單與交接單就夠</h3><ul class="why"><li>一個科系一年只辦一場</li><li>只有一種規格，數量也不多</li><li>所需設備都能便宜租到</li></ul></div></div>
   <h3 style="margin-top:30px">與五種做法比較</h3><p class="note">數字為與 GoodMarket 相比，平均多花的成本。每列 2,700 個模擬案例。</p>
   <div class="cmp lt" tabindex="0" role="region" aria-label="不同規格情況比較表"><table><thead><tr><th scope="col">物資情況</th><th scope="col">只看總數</th><th scope="col">能留就留</th><th scope="col">核對規格<br>人工估算</th><th scope="col">核對規格<br>簡單演算法</th><th scope="col">GoodMarket<br>不詢問</th></tr></thead><tbody><tr><th scope="row">每類一種規格</th><td>2.0%</td><td>16.7%</td><td>18.6%</td><td>1.7%</td><td>1.7%</td></tr><tr><th scope="row">每類兩種規格</th><td>24.7%</td><td>25.5%</td><td>17.7%</td><td>1.9%</td><td>1.9%</td></tr><tr><th scope="row">每類三種規格</th><td>21.8%</td><td>22.0%</td><td>13.3%</td><td>5.3%</td><td>1.7%</td></tr></tbody></table></div>
   <details class="how"><summary>這五種做法是什麼？</summary><p><b>只看總數：</b>會算成本與機率，但不看規格，留下的物資依庫存比例分配。</p><p><b>能留就留：</b>放滿倉庫為止。</p><p><b>核對規格，人工估算：</b>每種規格留下較忙半年的預期需求件數。</p><p><b>核對規格，簡單演算法：</b>逐件計算預期省下的重製費，由最划算的開始留（貪婪法）。不考慮改裝接合方式，也不詢問。</p><p><b>GoodMarket 不詢問：</b>核對規格並考慮改裝。</p><p>規格為一種或兩種時，不詢問的 GoodMarket 與簡單演算法幾乎相同，差距不到 0.1%。三種規格時少花約 3%，來自改裝接合方式。</p><p>比較對象與判斷標準在執行前寫定；簡單演算法另以獨立程式核對 264 題，結果一致。</p></details>
@@ -868,21 +868,27 @@ label{font-weight:700;display:block}
   <h2>目前進度</h2>
   <div class="now">
     <div><h3>已完成</h3><ul><li>確立研究方向</li><li>規劃一場展覽、安排多場共用、記錄借還，皆可操作</li><li>晚歸還、損壞與逾期會自動重排</li><li>撤展交接包、標籤與成果報告</li><li>11 項模擬實驗</li><li>4 個公開資料案例，與 1 個真實檔期的試算</li></ul></div>
-    <div><h3>預計完成</h3><ul><li>訪談 5–10 人，先從學校開始</li><li>至少 1 場校內展覽，實際借出並歸還</li><li>多人看到同一份借還紀錄</li><li>把三套計算整合成一套</li><li>使用者測試與修正</li></ul></div>
+    <div><h3>預計完成</h3><ul><li>訪談 5–10 人，先找校內管理共用物資的單位</li><li>至少 1 場校內展覽，實際借出並歸還</li><li>用一學期的過去借用紀錄，檢查一起安排是否真的有用（需單位同意）</li><li>多人看到同一份借還紀錄</li><li>三套計算共用同一份物資資料</li><li>使用者測試與修正</li></ul></div>
     <div><h3>暫不開發</h3><ul><li>跨公司物資互借與媒合</li><li>影像辨識、文件自動擷取</li><li>預測物資何時釋出、自動學習機率</li><li>碳排估算</li><li>自動生成展位設計圖</li></ul></div>
   </div>
   <div class="later" id="scope"><h3>功能範圍</h3><p class="lead">不再新增功能。時間不夠時，先保住核心功能。</p>
   <table class="ct" style="margin-top:14px"><thead><tr><th>重要程度</th><th>功能</th><th>接下來</th></tr></thead><tbody>
-    <tr class="us"><th scope="row">核心</th><td data-l="功能">用現有物資規劃展覽、多場輪流使用、記錄借還與重排</td><td data-l="接下來">整合計算、多人共用、實測</td></tr>
+    <tr class="us"><th scope="row">核心</th><td data-l="功能">用現有物資規劃展覽、多場輪流使用、記錄借還與重排</td><td data-l="接下來">共用同一份資料、多人使用、實測</td></tr>
     <tr><th scope="row">輔助</th><td data-l="功能">標籤與交接單、布展提醒、成果報告、學生花費試算</td><td data-l="接下來">只修錯，不加新功能</td></tr>
     <tr><th scope="row">研究展示</th><td data-l="功能">專業展覽團隊的留存試算、先詢問再決定、再利用設計示範</td><td data-l="接下來">維持現狀，用來說明研究結果</td></tr>
   </tbody></table></div>
   <div class="later" id="tech"><h3>需要的技術</h3>
   <table class="ct" style="margin-top:14px"><thead><tr><th>用在哪裡</th><th>技術</th><th>目前狀態</th></tr></thead><tbody>
     <tr><th scope="row">畫面</th><td data-l="技術">HTML、CSS、JavaScript</td><td data-l="目前狀態">已有原型</td></tr>
-    <tr><th scope="row">計算分配</th><td data-l="技術">整數規劃、動態規劃</td><td data-l="目前狀態">可在瀏覽器執行，待整合成一套</td></tr>
+    <tr><th scope="row">計算分配</th><td data-l="技術">整數規劃、動態規劃</td><td data-l="目前狀態">三套皆可在瀏覽器執行，資料各存各的</td></tr>
     <tr><th scope="row">模擬與核對</th><td data-l="技術">Python、C、OR-Tools</td><td data-l="目前狀態">已完成 11 項實驗</td></tr>
     <tr><th scope="row">多人共用資料</th><td data-l="技術">資料庫與登入，工具未定</td><td data-l="目前狀態">尚未開始，目前只存在單一裝置</td></tr>
+  </tbody></table></div>
+  <div class="later" id="three"><h3>三套計算怎麼配合？</h3><p class="lead">三個問題不同，不合併成一個算法。只共用物資規格、數量與借還狀態。目前資料各存各的，尚未串接。</p>
+  <table class="ct" style="margin-top:14px"><thead><tr><th>計算</th><th>回答什麼</th><th>什麼時候用</th></tr></thead><tbody>
+    <tr><th scope="row">單場規劃</th><td data-l="回答什麼">現有物資夠不夠？還要花多少？</td><td data-l="什麼時候用">辦展前</td></tr>
+    <tr><th scope="row">多場分配</th><td data-l="回答什麼">哪一批先給哪一場？晚歸還怎麼重排？</td><td data-l="什麼時候用">多場共用時</td></tr>
+    <tr><th scope="row">撤展留存</th><td data-l="回答什麼">撤場後要留幾件？</td><td data-l="什麼時候用">撤展後</td></tr>
   </tbody></table></div>
   <details class="how" style="margin-top:28px"><summary>未來應用場景（這學期不做）</summary><div style="padding:0 16px 16px"><div><p class="lead">劇場、市集與零售展示可作為後續驗證場景；尚未確認各產業的實際需求。</p>
   <div class="trip">
@@ -906,9 +912,9 @@ footer .t{display:grid;gap:10px}footer .t div{border:2px solid #6a6a70;border-ra
 </style>
 <div class="sw4" id="swot" data-p="plan" >
   <section class="cream"><span class="L" aria-hidden="true">S</span><h2>優勢</h2><ul><li>核對規格，不只看總數</li><li>可安排多場共用，並依實際借還重排</li><li>花費與新做件數分開呈現，可自行取捨</li><li>以單一組織使用為起點，不依賴跨企業媒合</li></ul></section>
-<section class="dark"><span class="L" aria-hidden="true">W</span><h2>劣勢</h2><ul><li>結果依賴成本、庫存及需求估計的正確性</li><li>沒有任何實際借還紀錄</li><li>實物相容性與安全仍須人工確認</li><li>尚未以業者資料驗證效益</li></ul></section>
-<section class="sky"><span class="L" aria-hidden="true">O</span><h2>機會</h2><ul><li>學校每年辦展，較容易找到實測對象</li><li>可補足既有庫存、租借工具的留存決策需求（待驗證）</li><li>模組化構件有跨檔期重複使用的機會</li><li>可延伸至劇場、活動與品牌展示</li></ul></section>
-<section style="background:var(--deep)"><span class="L" aria-hidden="true">T</span><h2>威脅</h2><ul><li>簡單案件以 Excel 或人工判斷可能已足夠</li><li>既有資產管理軟體可能新增類似功能</li><li>企業資料保密與導入成本可能限制採用</li><li>品牌規格、所有權及場地規定可能限制再利用</li></ul></section>
+<section class="dark"><span class="L" aria-hidden="true">W</span><h2>劣勢</h2><ul><li>結果依賴成本、庫存及需求估計的正確性</li><li>沒有任何實際借還紀錄，也還沒確認哪個單位需要</li><li>實物相容性與安全仍須人工確認</li><li>尚未以業者資料驗證效益</li></ul></section>
+<section class="sky"><span class="L" aria-hidden="true">O</span><h2>機會</h2><ul><li>已有學校圖書館出借展板，可優先詢問</li><li>可補足既有庫存、租借工具的留存決策需求（待驗證）</li><li>模組化構件有跨檔期重複使用的機會</li><li>可延伸至劇場、活動與品牌展示</li></ul></section>
+<section style="background:var(--deep)"><span class="L" aria-hidden="true">T</span><h2>威脅</h2><ul><li>單一科系用清單就夠，需要一起計算的單位可能不多</li><li>學校單位可能已有自己的借用系統</li><li>既有資產管理軟體可能新增類似功能</li><li>企業資料保密與導入成本可能限制採用</li><li>品牌規格、所有權及場地規定可能限制再利用</li></ul></section>
 </div>
 <style>.tag2{background:var(--sky);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin:0 0 20px;font-size:16px}.tag2 a{color:inherit;font-weight:700}</style>
 <style>
@@ -941,7 +947,7 @@ footer .t{display:grid;gap:10px}footer .t div{border:2px solid #6a6a70;border-ra
 <div id="print" aria-hidden="true"></div>
 <div id="live" aria-hidden="true"><div id="lvb"></div><a href="#studio" tabindex="-1">調整條件</a></div>
 <footer data-p="plan" class="board dark">
-  <div><h2>下一步：訪談與校內實測</h2><p class="lead">先了解學校怎麼保管與交接展覽物資，再找一場校內展覽實際借還一次。若沒有實際需求，將調整研究方向。</p><div class="t" style="margin-top:22px"><div><b>2 月底</b>安排 5 位受訪者</div><div><b>3 月底</b>確認方向與實測的展覽</div><div><b>4–5 月</b>校內展覽實測</div><div><b>6 月</b>口試或交件（日期待定）</div></div></div>
+  <div><h2>下一步：訪談與校內實測</h2><p class="lead">先了解圖書館、藝文中心等單位怎麼出借與保管展覽物資，再找一場校內展覽實際借還一次。若沒有實際需求，將調整研究方向。</p><div class="t" style="margin-top:22px"><div><b>2 月底</b>安排 5 位受訪者</div><div><b>3 月底</b>確認方向與實測的展覽</div><div><b>4–5 月</b>校內展覽實測</div><div><b>6 月</b>口試或交件（日期待定）</div></div></div>
   <img class="pic" src="img/interview.jpg" width="1200" height="900" alt="圓桌旁有兩張椅子、兩杯咖啡和一本筆記，後面是展板">
 </footer>
 <p class="ft">GoodMarket Studio，六人專題，2027 年 6 月完成。<a href="https://github.com/tf23720031/goodmarket-studio" target="_blank" rel="noopener">原始碼與實驗資料</a></p>
@@ -1237,12 +1243,12 @@ function x3(m){$('x3t').innerHTML=['平均','最差案例'].map((t,i)=>`<button 
 $('x3t').onclick=e=>{const b=e.target.closest('button');if(b){x3(+b.dataset.m);$('x3t').children[+b.dataset.m].focus()}};x3(0);
 
 // plan
-const RO=[['專案管理／場域','安排時程，列出校內展覽檔期','訪談，確認 1 場可實測的展覽','實測借還，蒐集實際紀錄','訪談紀錄、實測紀錄'],['研究／訪談','文獻整理、訪談設計','整理訪談，修正需求與假設','比較使用前後，撰寫報告','文獻整理、期末報告'],['計算開發','整理現有的三套計算','整合單場、多場與留存計算','依實測資料調整','計算程式與結果'],['計算驗證','獨立建立驗證程式','核對結果、極端情況測試','核對實測數字','檢查紀錄'],['資料保存','設計資料格式','讓多人看到同一份借還紀錄','修正與部署','資料庫與備份方式'],['畫面設計','找人試用現有原型','依訪談簡化操作','使用者測試與修正','網站畫面、簡報']];
-const GA=[['訪談準備',1,4,'2 個人',[0,1]],['訪談',5,4,'同樣 2 個人',[0,1]],['計算整合與驗證',1,8,'2 個人，互相對答案',[2,3]],['多人共用與畫面',3,8,'2 個人',[4,5]],['校內展覽實測',8,4,'2 個人',[0,1]],['測試與修正',9,3,'全部',[0,1,2,3,4,5]],['撰寫報告',9,4,'全部',[0,1,2,3,4,5]]];
+const RO=[['專案管理／場域','安排時程，列出校內出借展覽物資的單位','訪談，確認 1 場實測，並詢問過去借用紀錄','實測借還，蒐集實際紀錄','訪談紀錄、實測紀錄'],['研究／訪談','文獻整理、訪談設計','整理訪談，修正需求與假設','比較使用前後，撰寫報告','文獻整理、期末報告'],['計算開發','整理三套計算需要的資料','三套計算改讀同一份資料','依實測資料調整','計算程式與結果'],['計算驗證','獨立建立驗證程式','核對結果、極端情況測試','核對實測數字','檢查紀錄'],['資料保存','設計物資與借還的共用格式','建立資料庫，讓多人看到同一份紀錄','修正與部署','資料庫與備份方式'],['畫面設計','找人試用現有原型','依訪談簡化操作','使用者測試與修正','網站畫面、簡報']];
+const GA=[['訪談準備',1,4,'2 個人',[0,1]],['訪談',5,4,'同樣 2 個人',[0,1]],['計算串接與驗證',1,8,'2 個人，互相對答案',[2,3]],['多人共用與畫面',3,8,'2 個人',[4,5]],['校內展覽實測',8,4,'2 個人',[0,1]],['測試與修正',9,3,'全部',[0,1,2,3,4,5]],['撰寫報告',9,4,'全部',[0,1,2,3,4,5]]];
 $('gt').innerHTML='<div class="gr h"><b>工作</b>'+[1,2,3,4,5,6].map(m=>`<span>${m} 月</span>`).join('')+'</div>'+GA.map(g=>`<div class="gr"><span>${g[0]}</span><div class="gb" data-r="${g[4]}" style="grid-column:${g[1]+1}/span ${g[2]}">${g[3]}</div></div>`).join('')+`<div class="gr kd"><span>重要日期</span><div class="gb k" data-m="1–2 月" style="grid-column:2/span 4">約到 5 位</div><div class="gb k" data-m="3 月" style="grid-column:6/span 2">定方向</div><div class="gb k" data-m="4–5 月" style="grid-column:8/span 4">校內實測，只修錯</div><div class="gb k" data-m="6 月" style="grid-column:12/span 2">口試</div></div>`;
 $('who').innerHTML=RO.map(r=>`<button>${r[0]}</button>`).join('');
 let role=-1;function who(i){role=role===i?-1:i;$('who').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===role));$('gt').classList.toggle('pick',role>=0);
-  $('gt').querySelectorAll('[data-r]').forEach(b=>b.classList.toggle('on',b.dataset.r.split(',').includes(''+role)));const r=RO[role]||['','訪談準備、文獻、整理計算','訪談、計算整合、多人共用','校內實測、測試與報告','企劃書、網站、實測紀錄、期末報告'];
+  $('gt').querySelectorAll('[data-r]').forEach(b=>b.classList.toggle('on',b.dataset.r.split(',').includes(''+role)));const r=RO[role]||['','訪談準備、文獻、設計共用資料','訪談、計算串接、多人共用','校內實測、測試與報告','企劃書、網站、實測紀錄、期末報告'];
   $('job').innerHTML=['1–2 月','3–4 月','5–6 月','要交什麼'].map((t,k)=>`<div><small>${t}</small><b>${r[k+1]}</b></div>`).join('')}
 $('who').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>who(i));who(-1);
 
