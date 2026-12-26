@@ -1,0 +1,3 @@
+const fs=require('fs');let t=fs.readFileSync(__dirname+'/specs.js','utf8');
+t=t.replace("const out=[","const dump=[];const out=[").replace("  out.push([n,h","  if((q*27+[180,600,1800].indexOf(h)*9+[36,72,120].indexOf(W)*3+[.5,.7,.9].indexOf(p))%31===0)dump.push({n,h,W,p,d,rq,G:G.map(x=>x.map(y=>[y.s,y.I])),C:realx(ev,h,greedy(ev,h,W,G),G),D:realx(ev,h,hand(ev,h,W,G),G)});\n  else return_skip=1;if(0)out.push([n,h").replace("writeFileSync(__dirname+'/../results/specs.csv',out.join('\\n')+'\\n')","writeFileSync(''+__dirname+'/../results/specs_sample.json',JSON.stringify(dump))").replace("const share=","let return_skip;const share=");
+new Function('require','__dirname',t)(require,__dirname);
