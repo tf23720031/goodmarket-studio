@@ -13,6 +13,7 @@ node src/specs.js
 python3 src/allocate_limits.py > results/allocate_limits.txt
 python3 src/allocate_improved.py > results/allocate_improved.txt
 node src/public_cases.js > results/public_cases.txt
+python3 src/small_show_budget.py > results/small_show_budget.txt
 node src/check_repair.js > results/checks.txt
 node src/specs_sample.js && python3 src/check_specs.py results/specs_sample.json >> results/checks.txt
 python3 report.py | tee results/summary.txt

@@ -35,8 +35,8 @@ function cost(ev,h,s,cap){let c=h*sum(s);TY.forEach((T,k)=>{c+=T.b*want(ev,k);co
 function best(ev,h,W,lock,cap){const F=TY.map((T,k)=>{const g=path(ev,k,cap).g,a=[T.b*want(ev,k)];for(const v of g)a.push(a[a.length-1]+h-v);return a}),X=TY.map((T,k)=>room0(ev,k,cap)),m=lock?TY.map((_,k)=>need(ev,k)):[0,0,0];
   if(m[0]+m[1]+2*m[2]>W||m.some((x,k)=>x>X[k]))return rule(ev,h,W,lock,cap);let b=1e18,s=m;
   for(let z=m[2];z<=X[2];z++)for(let x=m[0];x<=X[0];x++)for(let y=m[1];y<=X[1]&&x+y+2*z<=W;y++){const c=F[0][x]+F[1][y]+F[2][z];if(c<b-1e-9){b=c;s=[x,y,z]}}return s}
-// the one decision every screen uses: simple rule, unless checking everything is at least 5% cheaper
-function choose(ev,h,W,lock,cap){const a=rule(ev,h,W,lock,cap),b=best(ev,h,W,lock,cap),x=cost(ev,h,a,cap);return x>0&&(x-cost(ev,h,b,cap))/x>=.05?b:a}
+// the one decision every screen uses: the cheaper of the simple rule and checking everything
+function choose(ev,h,W,lock,cap){const a=rule(ev,h,W,lock,cap),b=best(ev,h,W,lock,cap),x=cost(ev,h,a,cap);return cost(ev,h,b,cap)<x-.5?b:a}
 const vol=s=>s.reduce((a,x,k)=>a+x*TY[k].w,0);
 // asking about event i. o: ac answer accuracy, days, fee per slot-day, spare extra temporary slots
 function option(ev,h,W,i,o,lock,pick=choose){const e=ev[i],s=pick(ev,h,W,lock),now=cost(ev,h,s),ac=o.ac??1;

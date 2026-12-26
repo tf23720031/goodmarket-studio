@@ -15,6 +15,7 @@ sh run_all.sh
 | `data/algo_choice_cases.txt`、`more_types_cases.txt` | 實驗 1、2 的題目 |
 | `src/engine.js` | 網站使用的計算程式 |
 | `src/specs.js` | 規格實驗，含五種對照做法 |
+| `src/small_show_budget.py` | 小型展覽設備預算：沿用、租用與重做 |
 | `src/check_*.py`、`check_*.js` | 以另一套寫法核對結果 |
 | `rules/` | 執行前寫定的比較對象與判斷標準 |
 
