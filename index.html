@@ -234,7 +234,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 
 <section id="fit" data-p="fit" class="board sky">
   <h2>規劃展覽</h2>
-  <p class="lead">先用現有的，再修補，最後才租或新做。填入作品數量與預算，就能看到還缺什麼、要花多少。</p>
+  <p class="lead">先用現有的，再修補，最後才租或新做。填入作品數量與預算，就能看到要花多少，以及多花多少可以少做幾件。</p>
   <h3 class="st"><i>1</i>這場展覽需要什麼？</h3>
   <div class="ft2">
     <div class="scb"><div class="fl2">
@@ -262,9 +262,10 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
     <p class="note">預設值：展板 360 元為底板價格，不含海報輸出。展示台依<a href="https://www.galleryroomtaipei.com/rental" target="_blank" rel="noopener">一房藝術</a>每日 1,000 元、最少 2 日，以每座計（網頁未明寫）。55 吋螢幕依<a href="https://wowlivestudio.com/product/55%E5%90%8B%E8%9E%A2%E5%B9%95%E5%87%BA%E7%A7%9F%E5%90%AB%E8%9E%A2%E5%B9%95%E6%9E%B6/" target="_blank" rel="noopener">沃學影像</a>自取 3 天 3,000 元，未稅，之後每天加 1,000 元。燈具 500 元、展示台製作 4,800 元為假設。請改成實際報價。</p></div></details>
   <h3 class="st" id="f-res" tabindex="-1"><i>3</i>結果</h3>
   <div class="scb" aria-live="polite"><b class="big3" id="f-v"></b><p id="f-t" style="margin-top:8px"></p></div>
+  <div class="scb" id="f-w" hidden style="margin-top:14px"><div class="fwt"><div><h4 style="margin:0;font-size:19px;font-weight:900">多花多少錢，可以少做幾件？</h4><p id="f-wt" style="margin-top:8px"></p><label for="f-wr" style="margin-top:12px;font-size:15px">左邊最省錢，右邊最少做新的</label><input type="range" id="f-wr" min="0" step="1" aria-describedby="f-wt"></div><div id="f-wc"></div></div></div>
   <div class="ft2" id="f-r"></div>
   <div id="f-x"></div>
-  <div class="scr2"><button class="scbt d" id="f-o" type="button">列印布展清單</button><a class="pill alt" href="#school">撤展後留給下一場</a></div>
+  <div class="scr2"><button class="scbt d" id="f-o" type="button">列印布展清單</button><button class="scbt" id="f-o2" type="button" hidden>列印少做新的清單</button><a class="pill alt" href="#school">撤展後留給下一場</a></div>
   <p class="note">只計算展板、展示台、燈具、螢幕與貨車費。場地費、作品製作費、海報輸出與人力不在內。展板的站立方式、展示台承重與用電，仍需到現場確認。</p>
   <details class="how"><summary>不同預算能展幾件平面作品？</summary><div style="padding:0 16px 16px" id="f-b"></div></details>
   <details class="how"><summary>設計時注意這 5 點，下次才用得到</summary><ul style="padding:0 20px 16px 38px;display:grid;gap:6px"><li><b>用常見尺寸：</b>先看現有展板多大，再決定作品尺寸。</li><li><b>海報與底板分開：</b>用可撕膠或夾子，不要整面黏死。</li><li><b>用螺絲，不用膠固定：</b>拆得開，才收得起來。</li><li><b>做成小塊：</b>壞了只換一塊，不必整座重做。</li><li><b>不印年份與屆數在底板上：</b>下一屆才能直接用。</li></ul></details>
@@ -272,12 +273,13 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 <style>
 .ft2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px;align-items:start}.ft2.one{grid-template-columns:minmax(0,1fr)}
 #fit h3.st{margin-top:38px;font-size:clamp(21px,2vw,26px);display:flex;gap:12px;align-items:center}#fit h3.st i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font-size:19px}
-#fit input:not([type=checkbox]),#fit select{display:block;width:100%;min-width:0;margin-top:4px;font:700 16px/1.2 Montserrat,'Noto Sans TC',Arial,sans-serif;color:var(--ink);border:2px solid var(--line);border-radius:12px;background:#fff;min-height:44px;padding:6px 10px;-webkit-appearance:none;appearance:none}#fit select{-webkit-appearance:auto;appearance:auto}
+#fit input:not([type=checkbox]):not([type=range]),#fit select{display:block;width:100%;min-width:0;margin-top:4px;font:700 16px/1.2 Montserrat,'Noto Sans TC',Arial,sans-serif;color:var(--ink);border:2px solid var(--line);border-radius:12px;background:#fff;min-height:44px;padding:6px 10px;-webkit-appearance:none;appearance:none}#fit select{-webkit-appearance:auto;appearance:auto}
 #fit .ck{display:flex;gap:10px;align-items:center;min-height:44px}#fit .ck input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--ink)}
 #fit .note a,#impact td a,#impact th a,#impact .note a{color:inherit}#fit h3+.scb{margin-top:14px}#fit .dl{justify-self:start;padding:8px 12px}#fit details.how{margin-top:14px}
 .fpr{display:grid;gap:10px;margin-top:12px}.fpr div{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;align-items:end;font-size:15px}.fpr b{padding-bottom:11px}
 .fpl h4{margin:0;font-size:19px;font-weight:900}.fpl .big3{margin-top:2px}.fpl ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:14px}.fpl li>span{display:flex;justify-content:space-between;gap:10px;font-weight:700}.fpl li small{display:block;font-size:14px;margin-top:4px;overflow-wrap:anywhere}
 .fba{display:flex;height:18px;border:2px solid var(--line);border-radius:8px;overflow:hidden;margin-top:5px;background:#fff}.fba i:nth-child(1){background:var(--deep)}.fba i:nth-child(2){background:var(--sky)}.fba i:nth-child(3){background:#c9c6bb}.fba i:nth-child(4){background:var(--ink)}.fba i:nth-child(5){background:#f4dc8a}
+.fwt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}.fwt svg{display:block;width:100%;height:auto;font:700 14px Montserrat,'Noto Sans TC',Arial,sans-serif}.fwt circle{fill:#fff;stroke:var(--line);stroke-width:2}.fwt circle.on{fill:var(--deep)}@media(max-width:760px){.fwt svg{font-size:17px}.fwt{grid-template-columns:minmax(0,1fr);gap:12px}}
 .fle{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:700;margin-top:14px}.fle span::before{content:'';display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-radius:4px;margin-right:6px;vertical-align:-2px;background:var(--c)}
 @media(max-width:900px){.ft2{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.fpr div{grid-template-columns:1fr 1fr}.fpr b{grid-column:1/-1;padding:0}}
 @media(min-width:761px){.ent{grid-template-columns:repeat(3,minmax(0,1fr))!important}.ent a{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 1fr}.ent img{order:-1;height:clamp(130px,13vw,220px)!important;border-left:0!important;border-bottom:2px solid var(--line)}}
@@ -694,6 +696,10 @@ label{font-weight:700;display:block}
   <h3 style="margin-top:30px">與五種做法比較</h3><p class="note">數字為與 GoodMarket 相比，平均多花的成本。每列 2,700 個模擬案例。</p>
   <div class="cmp lt" tabindex="0" role="region" aria-label="不同規格情況比較表"><table><thead><tr><th scope="col">物資情況</th><th scope="col">只看總數</th><th scope="col">能留就留</th><th scope="col">核對規格<br>人工估算</th><th scope="col">核對規格<br>簡單演算法</th><th scope="col">GoodMarket<br>不詢問</th></tr></thead><tbody><tr><th scope="row">每類一種規格</th><td>2.0%</td><td>16.7%</td><td>18.6%</td><td>1.7%</td><td>1.7%</td></tr><tr><th scope="row">每類兩種規格</th><td>24.7%</td><td>25.5%</td><td>17.7%</td><td>1.9%</td><td>1.9%</td></tr><tr><th scope="row">每類三種規格</th><td>21.8%</td><td>22.0%</td><td>13.3%</td><td>5.3%</td><td>1.7%</td></tr></tbody></table></div>
   <details class="how"><summary>這五種做法是什麼？</summary><p><b>只看總數：</b>會算成本與機率，但不看規格，留下的物資依庫存比例分配。</p><p><b>能留就留：</b>放滿倉庫為止。</p><p><b>核對規格，人工估算：</b>每種規格留下較忙半年的預期需求件數。</p><p><b>核對規格，簡單演算法：</b>逐件計算預期省下的重製費，由最划算的開始留（貪婪法）。不考慮改裝接合方式，也不詢問。</p><p><b>GoodMarket 不詢問：</b>核對規格並考慮改裝。</p><p>規格為一種或兩種時，不詢問的 GoodMarket 與簡單演算法幾乎相同，差距不到 0.1%。三種規格時少花約 3%，來自改裝接合方式。</p><p>比較對象與判斷標準在執行前寫定；簡單演算法另以獨立程式核對 264 題，結果一致。</p></details>
+  <h3 style="margin-top:30px">接下來研究什麼？</h3>
+  <p style="margin-top:8px"><b>什麼情況用簡單演算法就夠，什麼情況才需要更完整的計算？</b></p>
+  <p style="margin-top:6px">目前的線索：決定留幾件時，物資有一到兩種規格，簡單演算法只多花不到 2%；三種規格時增為 5.3%。多場展覽共用物資時，2 場一起計算只少花 1.4%，6 場則少花 4.9%。<a href="#multi" style="color:inherit;font-weight:700">查看多場實驗</a></p>
+  <p style="margin-top:6px">下一步測試場數、檔期、物資多寡、運費與臨時變動，找出兩者的界線。<a href="https://github.com/tf23720031/goodmarket-studio/blob/main/experiments/rules/9_when_simple_fails.md" target="_blank" rel="noopener" style="color:inherit;font-weight:700">查看事先寫定的規則</a></p>
 </section>
 <section id="cases" data-p="research" data-t="cases" class="board cream">
   <h2>公開資料案例</h2>
@@ -725,7 +731,7 @@ label{font-weight:700;display:block}
 <section id="repro" data-p="research" data-t="repro" class="board cream">
   <h2>資料與重現方式</h2>
   <p class="lead">模擬資料、實驗程式、事先寫定的規則與結果皆已公開。</p>
-  <ol class="rp3"><li><b>下載</b>從 <a href="https://github.com/tf23720031/goodmarket-studio/tree/main/experiments" target="_blank" rel="noopener">GitHub 的 experiments 資料夾</a>取得檔案。</li><li><b>執行</b>輸入 <code>sh run_all.sh</code>，約 4–5 分鐘。需要 gcc、Node.js 18 與 Python 3。</li><li><b>核對</b>結果列在 <code>results/summary.txt</code>，可對照網站上的數字。</li></ol>
+  <ol class="rp3"><li><b>下載</b>從 <a href="https://github.com/tf23720031/goodmarket-studio/tree/main/experiments" target="_blank" rel="noopener">GitHub 的 experiments 資料夾</a>取得檔案。</li><li><b>執行</b>輸入 <code>sh run_all.sh</code>，約 4–5 分鐘。需要 gcc、Node.js 18 與 Python 3（含 numpy、scipy、ortools）。</li><li><b>核對</b>結果列在 <code>results/summary.txt</code>，可對照網站上的數字。</li></ol>
   <h3 style="margin-top:28px">包含哪些內容？</h3>
   <table class="ct"><thead><tr><th>資料夾</th><th>內容</th><th>說明</th></tr></thead><tbody><tr><th scope="row">data</th><td data-l="內容">固定的需求資料、公開案例</td><td data-l="說明">每次執行使用相同題目，結果可重現</td></tr><tr><th scope="row">src</th><td data-l="內容">模擬程式與網站的計算程式</td><td data-l="說明">網站與實驗使用同一個 engine.js</td></tr><tr><th scope="row">rules</th><td data-l="內容">各實驗的比較對象與判斷標準</td><td data-l="說明">在執行實驗前寫定</td></tr><tr><th scope="row">results</th><td data-l="內容">各案例結果與整理後數字</td><td data-l="說明">可自行重新分析</td></tr></tbody></table>
   <p class="note">需求資料為亂數產生，不是企業資料。</p>
@@ -770,6 +776,7 @@ label{font-weight:700;display:block}
       <div class="box"><h3>7. 每項功能都有用嗎？</h3><p>逐一移除功能後，平均多花的成本：</p><div id="x7"></div><p style="margin-top:12px">考量機率與先詢問的影響較大；額外暫存空間影響小。</p><p>目前各類物資不互相替代，自動選擇算法幾乎沒有差別；允許互相替代時，影響才較明顯。</p></div>
       <div class="box w2"><h3>8. 不只比較成本</h3><p>各做法的平均結果：</p><div class="cmp" tabindex="0" role="region" aria-label="各做法比較表"><table><thead><tr><th scope="col">做法</th><th scope="col">成本</th><th scope="col">最差情況</th><th scope="col">重製件數</th><th scope="col">需求由庫存滿足</th><th scope="col">倉庫使用率</th></tr></thead><tbody id="x8"></tbody></table></div><p class="note" style="color:var(--ink)">成本單位為萬元。「最差情況」指 16 種舉辦結果中成本最高者。GoodMarket 的平均成本最低，但最差情況與簡單規則相近。</p></div>
       <div class="box w2"><h3>9. 什麼情況才需要系統？</h3><p>物資有多種規格時，核對規格最重要。加入「核對規格的簡單演算法」後，與 GoodMarket 的差距由約 25% 縮小到 2% 左右。</p><p>抽查 180 題，系統建議與另行計算的最低成本一致。</p><p><a href="#result" style="color:inherit;font-weight:700">查看完整比較</a></p></div>
+      <div class="box w2" id="multi"><h3>10. 多場展覽要一起安排嗎？</h3><p class="big2">2 場差別很小，4 場以上才比較有用。</p><p>多場展覽共用同一批物資，比較「一場一場算」與「所有檔期一起算」：</p><div class="cmp" tabindex="0" role="region" aria-label="多場展覽安排方式比較"><table><thead><tr><th scope="col">展覽場數</th><th scope="col">一場一場算</th><th scope="col">一起算</th><th scope="col">少花</th><th scope="col">結果花費相同</th></tr></thead><tbody><tr><th scope="row">2 場</th><td>9,521 元</td><td>9,385 元</td><td>1.4%</td><td>85%</td></tr><tr><th scope="row">4 場</th><td>22,104 元</td><td>21,146 元</td><td>4.3%</td><td>46%</td></tr><tr><th scope="row">6 場</th><td>40,116 元</td><td>38,151 元</td><td>4.9%</td><td>18%</td></tr><tr class="on"><th scope="row">全部</th><td>23,914 元</td><td>22,894 元</td><td>4.3%</td><td>50%</td></tr></tbody></table></div><p style="margin-top:12px">平均少花 4.3%，未達事先訂定的 5%，因此不當成主要功能。</p><p class="note" style="color:var(--ink)">共 900 個模擬案例，均已算出最低花費。檔期都集中在 45 天內，實際上若較分散，差距可能更小。未計運費。</p></div>
     </div></div>
 </section>
 
@@ -1330,17 +1337,26 @@ form();calc();steps();list();log();
 function fitSize(z){const m=String(z).replace(/公分|cm/gi,'').match(/^\s*(\d+(?:\.\d+)?)\s*[x*×Ｘｘ＊]\s*(\d+(?:\.\d+)?)/i);return m?[+m[1],+m[2]]:null}
 function fitHold(z,F){const a=fitSize(z);if(!a)return 0;const n=(w,h)=>Math.floor((w+3)/(F.ww+3))*Math.floor((h+3)/(F.wh+3));return Math.max(n(a[0],a[1]),n(a[1],a[0]))*(F.t?2:1)}
 function fitCap(k,z,F){if(k>1)return 1;if(k===0)return fitHold(z,F);const a=fitSize(z);return a&&Math.min(a[0],a[1])>=F.sb?1:0}
-function fitPlan(F,own,mode){const need=[F.w,F.s,F.l,F.v],lim=1e15;
-  const kind=(k,truck)=>{const N=need[k],B=[];
+function fitPlan(F,own,mode,nx){const need=[F.w,F.s,F.l,F.v],lim=1e15;
+  const c0=k=>k===0?fitHold(F.nz,F):1;
+  const kind=(k,truck)=>{const N=nx?Math.max(0,need[k]-nx[k]*c0(k)):need[k],B=[];
     if(own)F.L.forEach((x,i)=>{if(x.k!==k||!x.q||(x.m&&!truck))return;const c=fitCap(k,x.z,F);if(c)B.push({t:x.f?1:0,i,c,p:x.f,q:x.q,m:x.m})});
-    const c=k===0?fitHold(F.nz,F):1,[r,n]=F.P[k];if(c&&r!==null)B.push({t:2,c,p:r,q:N});if(c&&n!==null)B.push({t:3,c,p:n,q:N});
+    const c=c0(k),[r,n]=F.P[k];if(c&&r!==null)B.push({t:2,c,p:r,q:N});if(!nx&&c&&n!==null)B.push({t:3,c,p:n,q:N});
     const wt=b=>mode?(b.t===3?1e7:0)+b.p+(b.t===2?1e-3:0)+1e-6:b.p+(b.t===3?1e-3:b.t===2?1e-4:0)+1e-6;
     let f=new Float64Array(N+1).fill(lim);f[0]=0;const H=[];
     for(const b of B){const g=new Float64Array(N+1),h=new Int16Array(N+1),w=wt(b);for(let j=0;j<=N;j++){let v=f[j],a=0;const M=Math.min(b.q,Math.ceil(j/b.c));for(let u=1;u<=M;u++){const y=f[Math.max(0,j-u*b.c)]+u*w;if(y<v){v=y;a=u}}g[j]=v;h[j]=a}H.push(h);f=g}
     let top=N;while(f[top]>=lim)top--;let j=top;const G=[];for(let x=B.length-1;x>=0;x--){const u=H[x][j];if(u){G.unshift({...B[x],n:u});j=Math.max(0,j-u*B[x].c)}}
-    return{need:N,miss:N-top,f,G,cost:G.reduce((a,b)=>a+b.n*b.p,0),w:f[top]+(N-top)*1e11,top}};
+    if(nx&&nx[k])G.push({t:3,c,p:n,q:need[k],n:nx[k]});
+    return{need:need[k],miss:N-top,f,G,cost:G.reduce((a,b)=>a+b.n*b.p,0),w:f[top]+(N-top)*1e11,top}};
   let best=null;for(const truck of own&&F.L.some(x=>x.m&&x.q)?[0,1]:[0]){const K=need.map((_,k)=>kind(k,truck)),used=K.some(x=>x.G.some(b=>b.m)),tr=used?F.tr:0,o={K,truck:used,on:truck,tr,cost:K.reduce((a,x)=>a+x.cost,0)+tr,w:K.reduce((a,x)=>a+x.w,0)+tr,miss:K.map(x=>x.miss)};if(!best||o.w<best.w-1e-9)best=o}
   return best}
+// every sensible trade-off: least cost for each number of new pieces, keeping only points where paying more really means fewer new ones
+function fitFront(F){const need=[F.w,F.s,F.l,F.v];let P=[];
+  for(const tr of F.L.some(x=>x.m&&x.q)?[0,1]:[0]){const G={...F,L:tr?F.L:F.L.map(x=>x.m?{...x,q:0}:x)},base=fitPlan({...G,P:F.P.map(p=>[p[0],null]),tr:0},true,0);let M=[[0,[]]];
+    for(let k=0;k<4;k++){const c=k===0?fitHold(F.nz,F):1,p=F.P[k][1],f=base.K[k].f,N=need[k],O=[];for(let n=0;n<=(p===null||!c?0:Math.ceil(N/c));n++){const v=f[Math.max(0,N-n*c)];if(v<1e14)O[n]=Math.floor(v+1e-4)+n*(p??0)}
+      const Q=[];M.forEach((a,i)=>O.forEach((v,n)=>{const y=a[0]+v;if(!Q[i+n]||y<Q[i+n][0])Q[i+n]=[y,[...a[1],n]]}));M=Q}
+    M.forEach((a,n)=>P.push({n,cost:a[0]+(tr?F.tr:0),nx:a[1]}))}
+  P.sort((a,b)=>a.cost-b.cost||a.n-b.n);let m=1e9;return P.filter(p=>p.n<m&&(m=p.n,true))}
 // most flat works that fit a budget, everything else unchanged
 function fitMost(F,own,b){let m=-1;for(const tr of[0,1]){const G={...F,L:tr?F.L:F.L.map(x=>x.m?{...x,q:0}:x)};let lo=0,hi=F.w;const ok=n=>{const o=fitPlan({...G,w:n},own,0);return!o.miss.some(Boolean)&&o.cost<=b};if(!ok(0))continue;while(lo<hi){const c=Math.ceil((lo+hi)/2);ok(c)?lo=c:hi=c-1}m=Math.max(m,lo)}return m}
 </script>
@@ -1352,15 +1368,19 @@ const DEMO=()=>({w:30,ww:60,wh:85,t:0,s:6,sb:35,l:6,v:1,b:5000,tr:1500,nz:'90×1
 const MX={w:[0,200],ww:[1,500],wh:[1,500],s:[0,200],sb:[1,300],l:[0,200],v:[0,50],b:[0,9999999],tr:[0,99999]};
 const batch=x=>({k:N(x.k,0,3),n:String(x.n??'').slice(0,20),z:String(x.z??'').slice(0,20),q:N(x.q,0,200),f:N(x.f,0,20000),m:x.m?1:0});
 function tidy(o){const d=DEMO();for(const k in MX)d[k]=o[k]===undefined?d[k]:N(o[k],...MX[k]);d.t=o.t?1:0;d.nz=String(o.nz??d.nz).slice(0,20);if(Array.isArray(o.P))d.P=d.P.map((p,i)=>Array.isArray(o.P[i])?[O(o.P[i][0]),O(o.P[i][1])]:p);d.L=(Array.isArray(o.L)?o.L:[]).filter(x=>x&&typeof x==='object').slice(0,30).map(batch);return d}
-let F=DEMO(),A,B2;try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&typeof o==='object')F=tidy(o)}catch(e){}
+let F=DEMO(),A,B2,W=[],at=null;try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&typeof o==='object')F=tidy(o)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(F))}catch(e){}};
 const cnt=(o,t)=>o.K.reduce((a,x)=>a+x.G.filter(b=>b.t===t).reduce((s,b)=>s+b.n,0),0);
 const name=b=>b.t<2?esc(F.L[b.i].n||'未命名'):WK[b.t];
 function card(o,t,tip){return`<div class="scb fpl"><h4>${t}</h4><b class="big3">${o.miss.some(Boolean)?'無法完成':fmt(o.cost)+' 元'}</b><p>${tip}</p><ul>${o.K.map((x,k)=>{if(!x.need)return'';const q=[0,1,2,3].map(t=>x.G.filter(b=>b.t===t).reduce((a,b)=>a+b.n,0)),all=q.reduce((a,b)=>a+b,0);
   return`<li><span><b>${K[k]} ${all} ${U[k]}</b><b>${fmt(x.cost)} 元</b></span><div class="fba" aria-hidden="true">${q.map(v=>`<i style="flex:${v}"></i>`).join('')}<i style="flex:${x.miss?Math.max(1,all*x.miss/Math.max(1,x.top)):0}"></i></div><small>${x.G.map(b=>`${name(b)} ${b.n} ${U[k]}${b.t===1?'（需修補）':''}`).join('、')||'沒有可用的'}${x.miss?`。還有 ${x.miss} 件作品或設備沒有著落`:''}</small></li>`}).join('')}${o.tr?`<li><span><b>貨車</b><b>${fmt(o.tr)} 元</b></span></li>`:''}</ul></div>`}
+function front(){const n=W.length;$('f-w').hidden=n<2;if(n<2)return;const a=W[0],z=W[at],l=W[n-1],e=$('f-wr');e.max=n-1;e.value=at;e.setAttribute('aria-valuetext',`${fmt(z.cost)} 元，新做 ${z.n} 件`);
+  $('f-wt').textContent=at?`多花 ${fmt(z.cost-a.cost)} 元，新做由 ${a.n} 件減為 ${z.n} 件，每少做一件約多花 ${fmt((z.cost-a.cost)/(a.n-z.n))} 元。`+(z.cost>F.b?`超出預算 ${fmt(z.cost-F.b)} 元。`:''):`最省錢的做法要新做 ${a.n} 件。往右拉，看看少做要多花多少。`;
+  const X=c=>52+(c-a.cost)/(l.cost-a.cost)*300,Y=v=>150-(a.n?v/a.n:0)*118;
+  $('f-wc').innerHTML=`<svg viewBox="0 0 390 196" role="img" aria-label="${n} 種做法，由 ${fmt(a.cost)} 元新做 ${a.n} 件，到 ${fmt(l.cost)} 元新做 ${l.n} 件"><path d="M30 14V162H380" fill="none" stroke="currentColor" stroke-width="2"/><text x="4" y="${Y(a.n)+5}">${a.n}</text>${l.n===0||a.n-l.n>a.n*.12?`<text x="4" y="${Y(l.n)+5}">${l.n}</text>`:''}<text x="36" y="13">新做幾件</text><text x="${X(a.cost)}" y="181" text-anchor="middle">${fmt(a.cost)}</text><text x="${X(l.cost)}" y="181" text-anchor="middle">${fmt(l.cost)}</text><text x="${X((a.cost+l.cost)/2)}" y="181" text-anchor="middle">花費（元）</text>${W.map((p,i)=>i===at?'':`<circle cx="${X(p.cost)}" cy="${Y(p.n)}" r="${n>25?4:6}"/>`).join('')}<circle class="on" cx="${X(z.cost)}" cy="${Y(z.n)}" r="10"/></svg>`}
 function why(x){const c=fitCap(x.k,x.z,F);return x.k<2&&!fitSize(x.z)?'尺寸未填':c?'':x.k?'放不下立體作品':'貼不下作品'}
-function run(){A=fitPlan(F,true,0);B2=fitPlan(F,true,1);const Z=fitPlan(F,false,0),bad=A.miss.some(Boolean),d=F.b-A.cost,tot=[0,1,2,3].reduce((a,t)=>a+cnt(A,t),0),own=cnt(A,0)+cnt(A,1),any=F.w+F.s+F.l+F.v;
-  const same=JSON.stringify(A.K.map(x=>x.G.map(b=>[b.t,b.i,b.n])))===JSON.stringify(B2.K.map(x=>x.G.map(b=>[b.t,b.i,b.n]))),nb=cnt(B2,3),na=cnt(A,3);
+function run(){A=fitPlan(F,true,0);W=A.miss.some(Boolean)?[]:fitFront(F);if(at===null||at>=W.length)at=W.length-1;B2=at>0?fitPlan(F,true,0,W[at].nx):A;const Z=fitPlan(F,false,0),bad=A.miss.some(Boolean),d=F.b-A.cost,tot=[0,1,2,3].reduce((a,t)=>a+cnt(A,t),0),own=cnt(A,0)+cnt(A,1),any=F.w+F.s+F.l+F.v;
+  const same=at<1,nb=cnt(B2,3),na=cnt(A,3);front();
   let v,t;if(!any){v='請先填寫作品或設備數量';t=''}
   else if(bad){v='還缺設備，無法完成';t=A.miss.map((m,k)=>m?`${K[k]}不足`:'').filter(Boolean).join('、')+'。請增加現有物資，或在第 2 步填寫租金或製作費。'}
   else{v=d>=0?`預算足夠，還剩 ${fmt(d)} 元`:`超出預算 ${fmt(-d)} 元`;t=`共需 ${tot} 件設備，其中 ${own} 件（${tot?Math.round(own/tot*100):0}%）用現有的。`;
@@ -1368,20 +1388,22 @@ function run(){A=fitPlan(F,true,0);B2=fitPlan(F,true,1);const Z=fitPlan(F,false,
     if(d<0){const m=F.w?fitMost(F,true,F.b):-1;t+=m>0?`平面作品減為 ${m} 件，就能在預算內。`:'減少平面作品仍不夠，請先調整其他設備。'}}
   $('f-v').textContent=v;$('f-t').textContent=t;
   const diff=B2.cost-A.cost;$('f-r').classList.toggle('one',same||!any);
-  $('f-r').innerHTML=!any?'':same?card(A,'建議做法','花費最低，也不能再少做新的。'):card(A,'花費最低',`新做或新買 ${na} 件。`)+card(B2,'盡量不做新的',`新做或新買 ${nb} 件，少 ${na-nb} 件，${diff?`多花 ${fmt(diff)} 元`:'花費相同'}。`);
+  $('f-r').innerHTML=!any?'':same?W.length>1?card(A,'花費最低',`新做或新買 ${na} 件。`):card(A,'建議做法','花費最低，也不能再少做新的。'):card(A,'花費最低',`新做或新買 ${na} 件。`)+card(B2,at===W.length-1?'盡量不做新的':'少做一些',`新做或新買 ${nb} 件，少 ${na-nb} 件，${diff?`多花 ${fmt(diff)} 元`:'花費相同'}。`);
   const no=F.L.filter(x=>x.q&&why(x));$('f-x').innerHTML=any?`<div class="fle">${[['var(--deep)',0],['var(--sky)',1],['#c9c6bb',2],['var(--ink)',3]].map(([c,i])=>`<span style="--c:${c}">${WK[i]}</span>`).join('')}</div>${no.length?`<p style="margin-top:12px"><b>這次用不到：</b>${no.map(x=>`${esc(x.n||'未命名')} ${x.q} ${U[x.k]}（${why(x)}）`).join('、')}。</p>`:''}`:'';
   const S=[2000,5000,10000,20000],c=n=>n<0?'其他設備就已超出':`${n} 件`;$('f-b').innerHTML=F.w?`<p>其他設備不變，目標 ${F.w} 件。</p><table class="ct" style="margin-top:10px"><thead><tr><th>布展預算</th><th>先用現有的</th><th>全部租或新做</th></tr></thead><tbody>${S.map(b=>`<tr><th scope="row">${fmt(b)} 元</th><td data-l="先用現有的">${c(fitMost(F,true,b))}</td><td data-l="全部租或新做">${c(fitMost(F,false,b))}</td></tr>`).join('')}</tbody></table>`:'<p>請先填寫平面作品數量。</p>';
-  F.L.forEach((x,i)=>{const e=$('f-s'+i);if(!e)return;const c=fitCap(x.k,x.z,F),w=why(x);e.textContent=w||(x.k===0?`每片貼 ${c} 件`:x.f?'需修補':'可使用');e.classList.toggle('no',!!w)});$('f-o').disabled=!any;save()}
+  F.L.forEach((x,i)=>{const e=$('f-s'+i);if(!e)return;const c=fitCap(x.k,x.z,F),w=why(x);e.textContent=w||(x.k===0?`每片貼 ${c} 件`:x.f?'需修補':'可使用');e.classList.toggle('no',!!w)});$('f-o').disabled=!any;$('f-o').textContent=same||!any?'列印布展清單':'列印花費最低的清單';$('f-o2').hidden=same||!any;$('f-o2').textContent=at===W.length-1?'列印盡量不做新的清單':'列印少做一些的清單';save()}
 function list(){$('f-l').innerHTML=F.L.map((x,i)=>`<article class="sci"><div class="tp"><b id="f-h${i}">${esc(x.n||'未命名')}</b><span class="kt" id="f-s${i}"></span></div><div class="fl2"><label>類型<select data-l="k${i}">${K.map((t,j)=>`<option value="${j}" ${j===x.k?'selected':''}>${t}</option>`).join('')}</select></label><label>名稱<input data-l="n${i}" maxlength="20" value="${esc(x.n)}"></label><label>可以用幾${U[x.k]}<input type="number" inputmode="numeric" data-l="q${i}" min="0" max="200" value="${x.q}"></label>${x.k<2?`<label>${x.k?'檯面':''}尺寸（公分）<input data-l="z${i}" maxlength="20" value="${esc(x.z)}" placeholder="${x.k?'40×40':'90×180'}"></label>`:''}<label>修補一${U[x.k]}（元）<input type="number" inputmode="numeric" data-l="f${i}" min="0" max="20000" value="${x.f}"></label><label class="ck"><input type="checkbox" data-l="m${i}" ${x.m?'checked':''}>需要貨車載</label><button class="scbt dl" type="button" data-del="${i}" aria-label="刪除${esc(x.n||'未命名')}">刪除</button></div></article>`).join('')||'<p>目前沒有現有物資。</p>'}
 function form(){document.querySelectorAll('#fit [data-g]').forEach(e=>{const v=F[e.dataset.g];e.type==='checkbox'?e.checked=!!v:e.value=v});$('f-pr').innerHTML=K.map((t,k)=>`<div><b>${t}</b><label>租一${U[k]}<input type="number" inputmode="numeric" min="0" max="99999" data-r="0${k}" value="${F.P[k][0]??''}" placeholder="無"></label><label>新做一${U[k]}<input type="number" inputmode="numeric" min="0" max="99999" data-r="1${k}" value="${F.P[k][1]??''}" placeholder="無"></label></div>`).join('')}
-$('fit').addEventListener('input',e=>{const{g,l,r}=e.target.dataset,v=e.target.type==='checkbox'?+e.target.checked:e.target.value;if(g)F[g]=g==='t'?v:g==='nz'?String(v).slice(0,20):N(v,...MX[g]);else if(l){const i=+l.slice(1),k=l[0],x=F.L[i];if(!x)return;x[k]=k==='n'||k==='z'?String(v).slice(0,20):k==='q'?N(v,0,200):k==='f'?N(v,0,20000):+v;if(k==='n')$('f-h'+i).textContent=x.n||'未命名';if(k==='k'){list();document.querySelector(`#fit [data-l=k${i}]`).focus()}}else if(r)F.P[+r[1]][+r[0]]=O(v);else return;run()});
+$('fit').addEventListener('input',e=>{const{g,l,r}=e.target.dataset,v=e.target.type==='checkbox'?+e.target.checked:e.target.value;if(g)F[g]=g==='t'?v:g==='nz'?String(v).slice(0,20):N(v,...MX[g]);else if(l){const i=+l.slice(1),k=l[0],x=F.L[i];if(!x)return;x[k]=k==='n'||k==='z'?String(v).slice(0,20):k==='q'?N(v,0,200):k==='f'?N(v,0,20000):+v;if(k==='n')$('f-h'+i).textContent=x.n||'未命名';if(k==='k'){list();document.querySelector(`#fit [data-l=k${i}]`).focus()}}else if(r)F.P[+r[1]][+r[0]]=O(v);else return;at=null;run()});
+$('f-wr').addEventListener('input',e=>{at=+e.target.value;run()});
 $('fit').addEventListener('change',e=>{const{g,l}=e.target.dataset;if(e.target.type!=='number')return;if(g)e.target.value=F[g];else if(l&&F.L[+l.slice(1)])e.target.value=F.L[+l.slice(1)][l[0]]});
-$('fit').addEventListener('click',e=>{const i=e.target.dataset?.del;if(i==null)return;F.L.splice(+i,1);list();run();$('f-m').textContent='已刪除一批。';$('f-a').focus({preventScroll:true})});
+$('fit').addEventListener('click',e=>{const i=e.target.dataset?.del;if(i==null)return;F.L.splice(+i,1);at=null;list();run();$('f-m').textContent='已刪除一批。';$('f-a').focus({preventScroll:true})});
 $('f-a').onclick=()=>{if(F.L.length>=30)return void($('f-m').textContent='最多 30 批。');F.L.push(batch({k:0,q:1}));list();run();document.querySelector(`#fit [data-l=n${F.L.length-1}]`).focus()};
-let sure=0;$('f-c').onclick=e=>{if(!sure){sure=setTimeout(()=>{sure=0;$('f-c').textContent='清空清單'},4000);e.target.textContent='再按一次確認清空';return}clearTimeout(sure);sure=0;e.target.textContent='清空清單';F.L=[];list();run();$('f-m').textContent='已清空現有物資。'};
+let sure=0;$('f-c').onclick=e=>{if(!sure){sure=setTimeout(()=>{sure=0;$('f-c').textContent='清空清單'},4000);e.target.textContent='再按一次確認清空';return}clearTimeout(sure);sure=0;e.target.textContent='清空清單';F.L=[];at=null;list();run();$('f-m').textContent='已清空現有物資。'};
 $('f-i').onclick=()=>{const S=window.GS.list().filter(x=>x.q&&x.s<2),G=S.filter(x=>x.k<2).slice(0,30);if(!G.length)return void($('f-m').textContent='學生展的清單中，沒有可用的展板或展示台。');const ks=new Set(G.map(x=>x.k));F.L=[...F.L.filter(x=>!ks.has(x.k)),...G.map(x=>batch({k:x.k,n:x.n,z:x.z,q:x.q,f:x.s?window.GS.fix():0}))].slice(0,30);list();run();$('f-m').textContent=`已帶入 ${G.length} 批，取代原本的${[...ks].sort().map(k=>K[k]).join('與')}。${S.length>G.length?`另有 ${S.length-G.length} 批類型不同，未帶入。`:''}`};
-$('f-o').onclick=()=>{const rows=A.K.flatMap((x,k)=>x.G.map(b=>`<tr><td>${K[k]}</td><td>${b.t<2?name(b):'－'}${b.t<2&&F.L[b.i].z?'，'+esc(F.L[b.i].z)+' 公分':''}</td><td>${b.n} ${U[k]}</td><td>${WK[b.t]}</td><td>${fmt(b.n*b.p)} 元</td><td></td></tr>`)),buy=A.K.map((x,k)=>{const n=x.G.filter(b=>b.t>1).reduce((a,b)=>a+b.n,0),h=F.L.filter(y=>y.k===k&&y.q),un=h.filter(why);return n?`<tr><td>${K[k]} ${n} ${U[k]}</td><td>${!h.length?'沒有現有的':`現有 ${h.reduce((a,y)=>a+y.q,0)} ${U[k]}`+(un.length?`，其中 ${un.reduce((a,y)=>a+y.q,0)} ${U[k]}${[...new Set(un.map(why))].join('、')}`:'')+(x.G.some(b=>b.t<2)?'，可用的仍不足或較貴':'')}</td><td>□ 已問過其他科系<br>□ 已確認需要</td></tr>`:''}).join('');
+const sheet=A=>{const rows=A.K.flatMap((x,k)=>x.G.map(b=>`<tr><td>${K[k]}</td><td>${b.t<2?name(b):'－'}${b.t<2&&F.L[b.i].z?'，'+esc(F.L[b.i].z)+' 公分':''}</td><td>${b.n} ${U[k]}</td><td>${WK[b.t]}</td><td>${fmt(b.n*b.p)} 元</td><td></td></tr>`)),buy=A.K.map((x,k)=>{const n=x.G.filter(b=>b.t>1).reduce((a,b)=>a+b.n,0),h=F.L.filter(y=>y.k===k&&y.q),un=h.filter(why);return n?`<tr><td>${K[k]} ${n} ${U[k]}</td><td>${!h.length?'沒有現有的':`現有 ${h.reduce((a,y)=>a+y.q,0)} ${U[k]}`+(un.length?`，其中 ${un.reduce((a,y)=>a+y.q,0)} ${U[k]}${[...new Set(un.map(why))].join('、')}`:'')+(x.G.some(b=>b.t<2)?'，可用的仍不足或較貴':'')}</td><td>□ 已問過其他科系<br>□ 已確認需要</td></tr>`:''}).join('');
   window.GS.out(`<h1>布展清單</h1><p>平面作品 ${F.w} 件，立體作品 ${F.s} 件。布展預算 ${fmt(F.b)} 元，預估花費 ${fmt(A.cost)} 元。<br>製表日期：${new Date().toLocaleDateString('sv').replace(/-/g,'/')}</p>${A.miss.some(Boolean)?'<p><b>設備仍不足，此清單尚未完成。</b></p>':''}<table><thead><tr><th>類型</th><th>名稱</th><th>數量</th><th>來源</th><th>費用</th><th>已備妥</th></tr></thead><tbody>${rows.join('')}${A.tr?`<tr><td>貨車</td><td></td><td></td><td></td><td>${fmt(A.tr)} 元</td><td></td></tr>`:''}</tbody></table>${buy?`<h2>租或新做之前，先確認</h2><table><thead><tr><th>準備租或新做</th><th>原因</th><th>確認</th></tr></thead><tbody>${buy}</tbody></table>`:''}<p>費用為預估，不含場地、作品製作、海報輸出與人力。</p>`)};
+$('f-o').onclick=()=>sheet(A);$('f-o2').onclick=()=>sheet(B2);
 $('f-g').onclick=()=>{$('f-res').scrollIntoView({block:'start'});$('f-res').focus({preventScroll:true})};form();list();run();
 }
 </script>

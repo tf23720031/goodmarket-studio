@@ -24,4 +24,4 @@ c=rd('misestimate_c.csv');print(f"【6】保守算法：最差情況 {mean([F(r[
 S=rd('specs.csv');print('【9】規格情況，與 GoodMarket 總成本相比多花')
 for n in'123':
     x=[r for r in S if r['spec']==n];t=lambda k:sum(F(r[k]) for r in x);print(f'  每類 {n} 種規格：'+'，'.join(f"{b} {(t(a)/t('gm')-1)*100:.1f}%" for a,b in(('total_greedy','只看總數的貪婪法'),('spec_hand','看規格的人工法'),('keep_all','能留就留'),('spec_greedy','看規格的貪婪法'),('noask','GoodMarket 不詢問'))))
-for f in('allocate_limits.txt','allocate_improved.txt','public_cases.txt','small_show_budget.txt','checks.txt'):print(f'【{f}】');print(open(os.path.join(D,f),encoding='utf8').read().rstrip())
+for f in('allocate_limits.txt','allocate_improved.txt','public_cases.txt','small_show_budget.txt','multi_shows.txt','checks.txt'):print(f'【{f}】');print(open(os.path.join(D,f),encoding='utf8').read().rstrip())

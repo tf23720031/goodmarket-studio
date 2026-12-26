@@ -1,6 +1,6 @@
 # 實驗資料與重現方式
 
-需要 gcc、Node.js 18 以上、Python 3（含 numpy、scipy）。
+需要 gcc、Node.js 18 以上、Python 3（含 numpy、scipy、ortools）。
 
 ```
 sh run_all.sh
@@ -16,8 +16,9 @@ sh run_all.sh
 | `src/engine.js` | 網站使用的計算程式 |
 | `src/specs.js` | 規格實驗，含五種對照做法 |
 | `src/small_show_budget.py` | 小型展覽設備預算：沿用、租用與重做 |
+| `src/multi_shows.py` | 多場展覽共用物資：逐場安排與一起安排（實驗 10） |
 | `src/check_*.py`、`check_*.js` | 以另一套寫法核對結果 |
-| `rules/` | 執行前寫定的比較對象與判斷標準 |
+| `rules/` | 執行前寫定的比較對象與判斷標準。規則 9 尚未執行 |
 
 說明：
 
