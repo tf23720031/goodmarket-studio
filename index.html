@@ -85,6 +85,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 </style>
 <nav aria-label="頁面導覽"><a href="#top" data-pg="home">首頁</a><a href="#what" data-pg="about">專題介紹</a><a href="#fit" data-pg="fit">規劃展覽</a><a href="#school" data-pg="school">學生展</a><a href="#studio" data-pg="team">展覽團隊</a><a href="#result" data-pg="research">實驗結果</a><a href="#impact" data-pg="impact">社會價值</a><a href="#plan" data-pg="plan">進度與分工</a></nav>
 <div class="sub" data-p="about" role="navigation" aria-label="專題介紹分頁"><a href="#what" data-k="intro">專題介紹</a><a href="#compare" data-k="market">市面比較</a><a href="#faq" data-k="faq">常見問題</a></div>
+<div class="sub" data-p="fit" role="navigation" aria-label="規劃展覽分頁"><a href="#fit" data-k="one">一場展覽</a><a href="#share" data-k="many">多場共用與追蹤</a></div>
 <div class="sub" data-p="team" role="navigation" aria-label="展覽團隊分頁"><a href="#studio" data-k="calc">互動試算</a><a href="#inventory" data-k="list">物資清單</a><a href="#decide" data-k="ask">先詢問</a><a href="#reuse" data-k="reuse">再利用</a><a href="#story" data-k="demo">案例與手機畫面</a></div>
 <div class="sub" data-p="research" role="navigation" aria-label="實驗結果分頁"><a href="#result" data-k="sum">結論</a><a href="#cases" data-k="cases">公開案例</a><a href="#research" data-k="all">全部實驗</a><a href="#repro" data-k="repro">資料與重現</a></div>
 <header id="top" data-p="home" class="board cream" style="margin-top:14px">
@@ -232,7 +233,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
   <p class="note">以上為個別案例，不代表所有學校。目前未找到學生展丟棄展板數量的公開統計。</p>
 </section>
 
-<section id="fit" data-p="fit" class="board sky">
+<section id="fit" data-p="fit" data-t="one" class="board sky">
   <h2>規劃展覽</h2>
   <p class="lead">先用現有的，再修補，最後才租或新做。填入作品數量與預算，就能看到要花多少，以及多花多少可以少做幾件。</p>
   <h3 class="st"><i>1</i>這場展覽需要什麼？</h3>
@@ -258,14 +259,14 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
   <p class="note" id="f-m" role="status">內容只保存在此裝置的瀏覽器。</p>
   <details class="how" id="f-p"><summary>現有的不夠時，租金與製作費是多少？</summary><div style="padding:0 16px 16px">
     <p>填整個展期一件的價格。沒有這個選項就留空。</p><div class="fpr" id="f-pr"></div>
-    <div class="fl2" style="margin-top:12px"><label>新做或租的展板尺寸（公分）<input data-g="nz" maxlength="20"></label><label>貨車費，整場合計（元）<input type="number" inputmode="numeric" data-g="tr" min="0" max="99999"></label></div>
+    <div class="fl2" style="margin-top:12px"><label>新做或租的展板，寬×高（公分）<input data-g="nz" maxlength="20"></label><label>貨車費，整場合計（元）<input type="number" inputmode="numeric" data-g="tr" min="0" max="99999"></label></div>
     <p class="note">預設值：展板 360 元為底板價格，不含海報輸出。展示台依<a href="https://www.galleryroomtaipei.com/rental" target="_blank" rel="noopener">一房藝術</a>每日 1,000 元、最少 2 日，以每座計（網頁未明寫）。55 吋螢幕依<a href="https://wowlivestudio.com/product/55%E5%90%8B%E8%9E%A2%E5%B9%95%E5%87%BA%E7%A7%9F%E5%90%AB%E8%9E%A2%E5%B9%95%E6%9E%B6/" target="_blank" rel="noopener">沃學影像</a>自取 3 天 3,000 元，未稅，之後每天加 1,000 元。燈具 500 元、展示台製作 4,800 元為假設。請改成實際報價。</p></div></details>
   <h3 class="st" id="f-res" tabindex="-1"><i>3</i>結果</h3>
   <div class="scb" aria-live="polite"><b class="big3" id="f-v"></b><p id="f-t" style="margin-top:8px"></p></div>
   <div class="scb" id="f-w" hidden style="margin-top:14px"><div class="fwt"><div><h4 style="margin:0;font-size:19px;font-weight:900">多花多少錢，可以少做幾件？</h4><p id="f-wt" style="margin-top:8px"></p><label for="f-wr" style="margin-top:12px;font-size:15px">左邊最省錢，右邊最少做新的</label><input type="range" id="f-wr" min="0" step="1" aria-describedby="f-wt"></div><div id="f-wc"></div></div></div>
   <div class="ft2" id="f-r"></div>
   <div id="f-x"></div>
-  <div class="scr2"><button class="scbt d" id="f-o" type="button">列印布展清單</button><button class="scbt" id="f-o2" type="button" hidden>列印少做新的清單</button><a class="pill alt" href="#school">撤展後留給下一場</a></div>
+  <div class="scr2"><button class="scbt d" id="f-o" type="button">列印布展清單</button><button class="scbt" id="f-o2" type="button" hidden>列印少做新的清單</button><a class="pill alt" href="#school">撤展後留給下一場</a><a class="pill alt" href="#share">多場展覽共用物資</a></div>
   <p class="note">只計算展板、展示台、燈具、螢幕與貨車費。場地費、作品製作費、海報輸出與人力不在內。展板的站立方式、展示台承重與用電，仍需到現場確認。</p>
   <details class="how"><summary>不同預算能展幾件平面作品？</summary><div style="padding:0 16px 16px" id="f-b"></div></details>
   <details class="how"><summary>設計時注意這 5 點，下次才用得到</summary><ul style="padding:0 20px 16px 38px;display:grid;gap:6px"><li><b>用常見尺寸：</b>先看現有展板多大，再決定作品尺寸。</li><li><b>海報與底板分開：</b>用可撕膠或夾子，不要整面黏死。</li><li><b>用螺絲，不用膠固定：</b>拆得開，才收得起來。</li><li><b>做成小塊：</b>壞了只換一塊，不必整座重做。</li><li><b>不印年份與屆數在底板上：</b>下一屆才能直接用。</li></ul></details>
@@ -283,6 +284,39 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .fle{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:700;margin-top:14px}.fle span::before{content:'';display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-radius:4px;margin-right:6px;vertical-align:-2px;background:var(--c)}
 @media(max-width:900px){.ft2{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.fpr div{grid-template-columns:1fr 1fr}.fpr b{grid-column:1/-1;padding:0}}
 @media(min-width:761px){.ent{grid-template-columns:repeat(3,minmax(0,1fr))!important}.ent a{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 1fr}.ent img{order:-1;height:clamp(130px,13vw,220px)!important;border-left:0!important;border-bottom:2px solid var(--line)}}
+</style>
+<section id="share" data-p="fit" data-t="many" class="board sky">
+  <h2>多場共用與追蹤</h2>
+  <p class="lead">同一批物資給多場展覽輪流用：先排給誰，再決定要省錢還是少做，最後記錄實際借還。</p>
+  <div class="scb" style="margin-top:22px"><h3>完整案例：雲科大 2024 年 3–6 月的 5 場展覽</h3>
+    <p style="margin-top:8px">如果這 5 場都向圖書館借展板與展示台，夠不夠用？</p>
+    <ul class="why" style="margin-top:12px"><li><b>展板可以輪流用。</b>52 片展板可用 113 片次，只有建築系那場少 8 片。</li><li><b>展示台不夠。</b>圖書館有 18 座，三場分別少 4、2、2 座。</li><li><b>省錢和少做是兩件事。</b>最省錢要花 16,480 元、新做 10 件。多花 2,400 元，可以少做 2 件。</li></ul>
+    <p class="note">展覽日期、圖書館物資的數量與尺寸是公開資料。<b>各場需要幾件多為假設，也不代表這些展覽當時的做法。</b>這是用真實檔期做的試算，不是實際成果。</p>
+    <details class="how"><summary>資料從哪裡來？</summary><div style="padding:0 16px 16px"><table class="ct"><thead><tr><th>展覽</th><th>日期</th><th>作品數</th><th>本組假設的需求</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.cna.com.tw/postwrite/chi/366205" target="_blank" rel="noopener">全國創新商業專題競賽決賽</a></th><td data-l="日期">3/22</td><td data-l="作品數">決賽 21 件（公開）</td><td data-l="本組假設的需求">展板貼 21 張海報</td></tr><tr><th scope="row"><a href="https://tw.news.yahoo.com/%E9%9B%B2%E7%A7%91%E5%A4%A7%E8%A8%AD%E8%A8%88%E5%AD%B8%E9%99%A2%E7%95%A2%E6%A5%AD%E8%81%AF%E5%B1%95-%E4%BA%8B%E5%8D%8A%E5%8A%9F%E5%80%8D%E7%A7%80%E5%89%B5%E6%84%8F-091146782.html" target="_blank" rel="noopener">設計學院五系畢業聯展</a></th><td data-l="日期">5/1–5/5</td><td data-l="作品數">未公開</td><td data-l="本組假設的需求">80 件平面、22 件立體</td></tr><tr><th scope="row"><a href="https://www.yuntechartcenter.com/parallel" target="_blank" rel="noopener">建築與室內設計系畢業展</a></th><td data-l="日期">5/9–5/14</td><td data-l="作品數">未公開</td><td data-l="本組假設的需求">60 張大圖、20 座模型</td></tr><tr><th scope="row"><a href="https://times.586.com.tw/2024/04/672280/" target="_blank" rel="noopener">通識中心成果展</a></th><td data-l="日期">5/29</td><td data-l="作品數">未公開</td><td data-l="本組假設的需求">20 件平面</td></tr><tr><th scope="row"><a href="https://www.cna.com.tw/postwrite/chi/373315" target="_blank" rel="noopener">創意生活設計系工藝展</a></th><td data-l="日期">6/8–6/14</td><td data-l="作品數">近百件（公開）</td><td data-l="本組假設的需求">小件合放，用 20 座展示台</td></tr></tbody></table><p class="note">物資：<a href="https://www.lib.yuntech.edu.tw/wSite/public/Data/f1677219947727.pdf" target="_blank" rel="noopener">雲科大圖書館器材清單</a>，白色展板 52 片（90×200 公分）、黑色展示櫃 18 座（45×45×100 公分），清單未註明年份。五系聯展有報導寫 5/2 開始，此處採 5/1。整理 2 天為假設。費用沿用「一場展覽」的預設值，未計運費。實際借用需先問過館方。</p></div></details></div>
+  <h3 class="st"><i>1</i>有哪些展覽？</h3>
+  <details class="how" id="s-d1"><summary id="s-c1"></summary><div style="padding:0 16px 16px"><div class="scs" id="s-l"></div><div class="scr2"><button class="scbt d" type="button" id="s-a">新增展覽</button></div></div></details>
+  <h3 class="st"><i>2</i>有哪些共用物資？</h3>
+  <details class="how" id="s-d2"><summary id="s-c2"></summary><div style="padding:0 16px 16px"><div class="scs" id="s-b"></div><div class="scr2"><button class="scbt d" type="button" id="s-ab">新增物資</button></div>
+    <h4 style="margin:22px 0 0;font-size:18px">不夠時的費用與整理時間</h4><div class="fpr" id="s-p"></div><div class="fl2" style="margin-top:12px"><label>歸還後整理幾天<input type="number" inputmode="numeric" data-g="turn" min="0" max="60"></label></div><p class="note">租金為每場一件的價格。沒有這個選項就留空。</p></div></details>
+  <div class="scr2"><button class="scbt" type="button" id="s-new">清空，填自己的展覽</button><button class="scbt" type="button" id="s-demo">回到雲科大案例</button></div><p class="note" id="s-m" role="status">內容只保存在此裝置的瀏覽器。</p>
+  <h3 class="st"><i>3</i>怎麼排？</h3>
+  <div class="scb"><div id="s-g" class="sgt"></div><p id="s-h" style="margin-top:12px"></p></div>
+  <div class="scb" style="margin-top:14px" aria-live="polite"><b class="big3" id="s-v"></b><p id="s-t" style="margin-top:8px"></p>
+    <div id="s-w" hidden><label for="s-r" style="margin-top:14px;font-size:15px;display:block">左邊最省錢，右邊最少做新的</label><input type="range" id="s-r" min="0" step="1"></div></div>
+  <div id="s-o"></div>
+  <h3 class="st" id="track"><i>4</i>實際借還紀錄</h3>
+  <p style="margin-top:8px">每次取出、歸還都記一筆。有損壞或待修，後面的展覽會自動重排。</p>
+  <div class="scs" id="s-s"></div>
+  <div class="ft2"><form class="scb" id="s-f" novalidate><div class="fl2"><label>動作<select id="s-f1"><option value="out">取出</option><option value="in">歸還</option><option value="fix">修好入庫</option></select></label><label id="s-l2">展覽<select id="s-f2"></select></label><label>物資<select id="s-f3"></select></label><label>日期<input type="date" id="s-f4"></label><label id="s-l5">件數<input type="number" inputmode="numeric" min="0" max="999" id="s-f5"></label><label id="s-l6" hidden>待修<input type="number" inputmode="numeric" min="0" max="999" id="s-f6"></label><label id="s-l7" hidden>不能用或遺失<input type="number" inputmode="numeric" min="0" max="999" id="s-f7"></label><label class="w">負責單位（不要填個人姓名）<input id="s-f8" maxlength="20" placeholder="例如：系學會"></label></div><div class="scr2"><button class="scbt d" type="submit">記錄</button></div><p class="note" id="s-fm" role="status"></p></form>
+    <div class="scb" aria-live="polite"><b class="big3" id="s-q"></b><p id="s-qt" style="margin-top:8px"></p><ul class="ulg" id="s-u"></ul></div></div>
+  <div class="scr2"><button class="scbt" type="button" id="s-x">載入示範紀錄</button><button class="scbt" type="button" id="s-z">復原上一筆</button><button class="scbt" type="button" id="s-e">匯出 CSV</button><button class="scbt" type="button" id="s-j">存成檔案</button><button class="scbt" type="button" id="s-i">開啟檔案</button><input type="file" id="s-if" accept=".json,application/json" hidden></div>
+</section>
+<style>
+#share h3.st{margin-top:38px;font-size:clamp(21px,2vw,26px);display:flex;gap:12px;align-items:center}#share h3.st i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font-size:19px}#share h3.st+.scb{margin-top:14px}#share details.how{margin-top:14px}
+#share input:not([type=checkbox]):not([type=range]):not([type=file]),#share select{display:block;width:100%;min-width:0;margin-top:4px;font:700 16px/1.2 Montserrat,'Noto Sans TC',Arial,sans-serif;color:var(--ink);border:2px solid var(--line);border-radius:12px;background:#fff;min-height:44px;padding:6px 10px;-webkit-appearance:none;appearance:none}#share select{-webkit-appearance:auto;appearance:auto}#share .note a,#share th a{color:inherit}#share .dl{align-self:end;justify-self:start}
+.sgt{display:grid;gap:8px}.sgt>div{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;font-size:15px;font-weight:700}.sgt span{overflow-wrap:anywhere}.sgt small{display:block;font-weight:500;font-size:14px;color:var(--mute)}.sgt u{display:block;position:relative;height:26px;border:2px solid var(--line);border-radius:8px;background:repeating-linear-gradient(90deg,#fff,#fff calc(25% - 1px),#dcd9cd 25%);text-decoration:none;overflow:hidden}.sgt u i{position:absolute;top:0;bottom:0;min-width:5px;background:var(--deep)}.sgt u i+i{background:#c9c6bb}.sgt .no u i:first-child{background:#e79a5a}
+.sst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}.sst div{border:1px solid #dcd9cd;border-radius:12px;padding:8px 2px}.sst b{display:block;font-size:24px;line-height:1.2}.sst small{font-size:14px}
+@media(max-width:640px){.sgt>div{grid-template-columns:minmax(0,1fr);gap:3px}}
 </style>
 <section id="things" data-p="team" data-t="list" class="board cream">
   <h2>目前支援的物資</h2>
@@ -591,7 +625,7 @@ label{font-weight:700;display:block}
   <p class="note">2027 年 6 月前的目標：完成 1–3 場交接，至少 1 場真的再用。</p>
   <h3>任何學校都能直接使用</h3>
   <p style="margin-top:8px">撤展交接包有步驟、空白交接單與標籤，印出來就能用，不需要註冊或安裝。</p>
-  <div class="scr2"><a class="pill" href="#u-pk">取得撤展交接包</a><a class="pill alt" href="#reused">記錄展覽成果</a></div>
+  <div class="scr2"><a class="pill" href="#u-pk">取得撤展交接包</a><a class="pill alt" href="#reused">記錄展覽成果</a><a class="pill alt" href="#track">記錄借還</a></div>
   <h3>物資怎麼循環？</h3>
   <div class="imf">
     <figure><img class="pic" src="img/tear.jpg" width="960" height="720" loading="lazy" alt="拆到一半的展位，旁邊堆著木箱"><figcaption><b>這次展覽撤場</b>留下仍可使用的展板、展示台與燈箱。</figcaption></figure><i aria-hidden="true">→</i>
@@ -703,6 +737,7 @@ label{font-weight:700;display:block}
   <div class="cmp lt fit" style="margin-top:12px" tabindex="0" role="region" aria-label="展覽場數與花費比較表"><table><thead><tr><th scope="col">展覽場數</th><th scope="col">一場一場算</th><th scope="col">一起算</th><th scope="col">少花</th></tr></thead><tbody><tr><th scope="row">2 場</th><td>16,726 元</td><td>16,224 元</td><td>3.0%</td></tr><tr class="on"><th scope="row">4 場</th><td>28,754 元</td><td>26,118 元</td><td>9.2%</td></tr><tr class="on"><th scope="row">6 場</th><td>38,565 元</td><td>33,395 元</td><td>13.4%</td></tr><tr class="on"><th scope="row">10 場</th><td>57,205 元</td><td>45,975 元</td><td>19.6%</td></tr></tbody></table></div>
   <ul class="why" style="margin-top:14px"><li><b>物資越缺，差距越大。</b>現有物資只有需求的一半時少花 16.8%，充足時少花 9.6%。</li><li><b>省錢不等於減廢。</b>兩種做法平均都新做約 8 件。想少做，仍要另外限制新做件數。</li><li><b>只能用現有物資時，簡單演算法就夠。</b>一起算幾乎沒有多辦成展覽。</li><li><b>臨時有變動時，可以少改很多。</b>多花約 1–2%，改動的物資就能減少 57–86%。</li></ul>
   <p class="note">10,800 個模擬案例，依<a href="https://github.com/tf23720031/goodmarket-studio/blob/main/experiments/rules/9_when_simple_fails.md" target="_blank" rel="noopener" style="color:inherit">事先寫定的規則</a>執行。「簡單演算法」是本組設計的做法，換成更好的簡單做法，差距可能縮小。<a href="#x11" style="color:inherit">查看完整實驗</a></p>
+  <div class="scr2"><a class="pill" href="#share">試排多場展覽</a></div>
 </section>
 <section id="cases" data-p="research" data-t="cases" class="board cream">
   <h2>公開資料案例</h2>
@@ -1339,7 +1374,7 @@ form();calc();steps();list();log();
 // cheapest set of equipment for one show. pure function, no page access.
 // works needed j -> least cost, by trying every count of every batch; exact because each kind is separate once the truck is fixed
 function fitSize(z){const m=String(z).replace(/公分|cm/gi,'').match(/^\s*(\d+(?:\.\d+)?)\s*[x*×Ｘｘ＊]\s*(\d+(?:\.\d+)?)/i);return m?[+m[1],+m[2]]:null}
-function fitHold(z,F){const a=fitSize(z);if(!a)return 0;const n=(w,h)=>Math.floor((w+3)/(F.ww+3))*Math.floor((h+3)/(F.wh+3));return Math.max(n(a[0],a[1]),n(a[1],a[0]))*(F.t?2:1)}
+function fitHold(z,F){const a=fitSize(z);if(!a)return 0;return Math.floor((a[0]+3)/(F.ww+3))*Math.floor((a[1]+3)/(F.wh+3))*(F.t?2:1)}
 function fitCap(k,z,F){if(k>1)return 1;if(k===0)return fitHold(z,F);const a=fitSize(z);return a&&Math.min(a[0],a[1])>=F.sb?1:0}
 function fitPlan(F,own,mode,nx){const need=[F.w,F.s,F.l,F.v],lim=1e15;
   const c0=k=>k===0?fitHold(F.nz,F):1;
@@ -1396,7 +1431,7 @@ function run(){A=fitPlan(F,true,0);W=A.miss.some(Boolean)?[]:fitFront(F);if(at==
   const no=F.L.filter(x=>x.q&&why(x));$('f-x').innerHTML=any?`<div class="fle">${[['var(--deep)',0],['var(--sky)',1],['#c9c6bb',2],['var(--ink)',3]].map(([c,i])=>`<span style="--c:${c}">${WK[i]}</span>`).join('')}</div>${no.length?`<p style="margin-top:12px"><b>這次用不到：</b>${no.map(x=>`${esc(x.n||'未命名')} ${x.q} ${U[x.k]}（${why(x)}）`).join('、')}。</p>`:''}`:'';
   const S=[2000,5000,10000,20000],c=n=>n<0?'其他設備就已超出':`${n} 件`;$('f-b').innerHTML=F.w?`<p>其他設備不變，目標 ${F.w} 件。</p><table class="ct" style="margin-top:10px"><thead><tr><th>布展預算</th><th>先用現有的</th><th>全部租或新做</th></tr></thead><tbody>${S.map(b=>`<tr><th scope="row">${fmt(b)} 元</th><td data-l="先用現有的">${c(fitMost(F,true,b))}</td><td data-l="全部租或新做">${c(fitMost(F,false,b))}</td></tr>`).join('')}</tbody></table>`:'<p>請先填寫平面作品數量。</p>';
   F.L.forEach((x,i)=>{const e=$('f-s'+i);if(!e)return;const c=fitCap(x.k,x.z,F),w=why(x);e.textContent=w||(x.k===0?`每片貼 ${c} 件`:x.f?'需修補':'可使用');e.classList.toggle('no',!!w)});$('f-o').disabled=!any;$('f-o').textContent=same||!any?'列印布展清單':'列印花費最低的清單';$('f-o2').hidden=same||!any;$('f-o2').textContent=at===W.length-1?'列印盡量不做新的清單':'列印少做一些的清單';save()}
-function list(){$('f-l').innerHTML=F.L.map((x,i)=>`<article class="sci"><div class="tp"><b id="f-h${i}">${esc(x.n||'未命名')}</b><span class="kt" id="f-s${i}"></span></div><div class="fl2"><label>類型<select data-l="k${i}">${K.map((t,j)=>`<option value="${j}" ${j===x.k?'selected':''}>${t}</option>`).join('')}</select></label><label>名稱<input data-l="n${i}" maxlength="20" value="${esc(x.n)}"></label><label>可以用幾${U[x.k]}<input type="number" inputmode="numeric" data-l="q${i}" min="0" max="200" value="${x.q}"></label>${x.k<2?`<label>${x.k?'檯面':''}尺寸（公分）<input data-l="z${i}" maxlength="20" value="${esc(x.z)}" placeholder="${x.k?'40×40':'90×180'}"></label>`:''}<label>修補一${U[x.k]}（元）<input type="number" inputmode="numeric" data-l="f${i}" min="0" max="20000" value="${x.f}"></label><label class="ck"><input type="checkbox" data-l="m${i}" ${x.m?'checked':''}>需要貨車載</label><button class="scbt dl" type="button" data-del="${i}" aria-label="刪除${esc(x.n||'未命名')}">刪除</button></div></article>`).join('')||'<p>目前沒有現有物資。</p>'}
+function list(){$('f-l').innerHTML=F.L.map((x,i)=>`<article class="sci"><div class="tp"><b id="f-h${i}">${esc(x.n||'未命名')}</b><span class="kt" id="f-s${i}"></span></div><div class="fl2"><label>類型<select data-l="k${i}">${K.map((t,j)=>`<option value="${j}" ${j===x.k?'selected':''}>${t}</option>`).join('')}</select></label><label>名稱<input data-l="n${i}" maxlength="20" value="${esc(x.n)}"></label><label>可以用幾${U[x.k]}<input type="number" inputmode="numeric" data-l="q${i}" min="0" max="200" value="${x.q}"></label>${x.k<2?`<label>${x.k?'檯面長×寬':'寬×高'}（公分）<input data-l="z${i}" maxlength="20" value="${esc(x.z)}" placeholder="${x.k?'40×40':'90×180'}"></label>`:''}<label>修補一${U[x.k]}（元）<input type="number" inputmode="numeric" data-l="f${i}" min="0" max="20000" value="${x.f}"></label><label class="ck"><input type="checkbox" data-l="m${i}" ${x.m?'checked':''}>需要貨車載</label><button class="scbt dl" type="button" data-del="${i}" aria-label="刪除${esc(x.n||'未命名')}">刪除</button></div></article>`).join('')||'<p>目前沒有現有物資。</p>'}
 function form(){document.querySelectorAll('#fit [data-g]').forEach(e=>{const v=F[e.dataset.g];e.type==='checkbox'?e.checked=!!v:e.value=v});$('f-pr').innerHTML=K.map((t,k)=>`<div><b>${t}</b><label>租一${U[k]}<input type="number" inputmode="numeric" min="0" max="99999" data-r="0${k}" value="${F.P[k][0]??''}" placeholder="無"></label><label>新做一${U[k]}<input type="number" inputmode="numeric" min="0" max="99999" data-r="1${k}" value="${F.P[k][1]??''}" placeholder="無"></label></div>`).join('')}
 $('fit').addEventListener('input',e=>{const{g,l,r}=e.target.dataset,v=e.target.type==='checkbox'?+e.target.checked:e.target.value;if(g)F[g]=g==='t'?v:g==='nz'?String(v).slice(0,20):N(v,...MX[g]);else if(l){const i=+l.slice(1),k=l[0],x=F.L[i];if(!x)return;x[k]=k==='n'||k==='z'?String(v).slice(0,20):k==='q'?N(v,0,200):k==='f'?N(v,0,20000):+v;if(k==='n')$('f-h'+i).textContent=x.n||'未命名';if(k==='k'){list();document.querySelector(`#fit [data-l=k${i}]`).focus()}}else if(r)F.P[+r[1]][+r[0]]=O(v);else return;at=null;run()});
 $('f-wr').addEventListener('input',e=>{at=+e.target.value;run()});
@@ -1409,6 +1444,100 @@ const sheet=A=>{const rows=A.K.flatMap((x,k)=>x.G.map(b=>`<tr><td>${K[k]}</td><t
   window.GS.out(`<h1>布展清單</h1><p>平面作品 ${F.w} 件，立體作品 ${F.s} 件。布展預算 ${fmt(F.b)} 元，預估花費 ${fmt(A.cost)} 元。<br>製表日期：${new Date().toLocaleDateString('sv').replace(/-/g,'/')}</p>${A.miss.some(Boolean)?'<p><b>設備仍不足，此清單尚未完成。</b></p>':''}<table><thead><tr><th>類型</th><th>名稱</th><th>數量</th><th>來源</th><th>費用</th><th>已備妥</th></tr></thead><tbody>${rows.join('')}${A.tr?`<tr><td>貨車</td><td></td><td></td><td></td><td>${fmt(A.tr)} 元</td><td></td></tr>`:''}</tbody></table>${buy?`<h2>租或新做之前，先確認</h2><table><thead><tr><th>準備租或新做</th><th>原因</th><th>確認</th></tr></thead><tbody>${buy}</tbody></table>`:''}<p>費用為預估，不含場地、作品製作、海報輸出與人力。</p>`)};
 $('f-o').onclick=()=>sheet(A);$('f-o2').onclick=()=>sheet(B2);
 $('f-g').onclick=()=>{$('f-res').scrollIntoView({block:'start'});$('f-res').focus({preventScroll:true})};form();list();run();
+}
+</script>
+<script src="lib/yalps.js"></script>
+<script id="shareeng">
+// shared pool, several shows. exact integer plan per kind (panels, stands); no page access.
+// D={S:[{a,b,w,z,n,e}] sorted or not, B:[{k,z,q}], P:[[rent,new],[rent,new]], nz:[size,size], turn}; days are whole numbers
+// opt.loss[i] = [{d,n}] units gone from batch i on day d; opt.fix[s] = {i:units} already taken (at least); opt.done['k_s'] = that show is over for this kind, so nothing about it changes; opt.hold[k][s] = its new and rented pieces; opt.prev = earlier plan to stay close to
+const shSize=z=>{const m=String(z).replace(/公分|cm/gi,'').match(/(\d+(?:\.\d+)?)\s*[x*×Ｘｘ＊]\s*(\d+(?:\.\d+)?)/i);return m?[+m[1],+m[2]]:null};
+function shCap(k,z,s){const a=shSize(z);if(!a)return 0;if(k)return Math.min(a[0],a[1])>=s.e?1:0;const g=shSize(s.z);if(!g)return 0;return Math.floor((a[0]+3)/(g[0]+3))*Math.floor((a[1]+3)/(g[1]+3))}
+const shNeed=(k,s)=>k?s.n:s.w;
+const shBusy=(D,r,s)=>r===s||(D.S[r].a<=D.S[s].a&&D.S[s].a<=D.S[r].b+D.turn);
+function shKind(D,k,opt={},maxNew=null){const S=D.S,R=S.map((_,i)=>i),V={},C={},own=opt.own!==false,use=opt.only??R;
+  const pool=own?D.B.map((x,i)=>({i,q:x.q,z:x.z,k:x.k})).filter(x=>x.k===k&&x.q):[],[rent,price]=D.P[k],nc=s=>shCap(k,D.nz[k],S[s]);
+  let any=false;for(const s of use){const N=shNeed(k,S[s]);if(!N)continue;any=true;const over=opt.done?.[k+'_'+s];C['c'+s]={min:over?0:N};
+    for(const p of pool){const c=shCap(k,p.z,S[s]),f=opt.fix?.[s];if(over||f?.[p.i]){C[`f${p.i}_${s}`]=over?{equal:f?.[p.i]||0}:{min:f[p.i]};V[`x${p.i}_${s}`]={['c'+s]:c,[`f${p.i}_${s}`]:1,cost:1e-3}}else if(c)V[`x${p.i}_${s}`]={['c'+s]:c,cost:1e-3+p.i*1e-5}}
+    if(rent!==null&&nc(s))V['z'+s]={['c'+s]:nc(s),cost:rent+2e-3};if(price!==null&&nc(s))V['n'+s]={['c'+s]:nc(s),cost:1e-3}}
+  if(!any)return{cost:0,N:0,x:{},n:{},z:{},ok:true};
+  if(price!==null)V.y={cost:price,N:1};if(maxNew!==null)C.N={max:maxNew};
+  for(const s of use){for(const p of pool){const gone=(opt.loss?.[p.i]||[]).filter(l=>l.d<=S[s].a).reduce((a,l)=>a+l.n,0),id=`k${p.i}_${s}`;C[id]={max:Math.max(0,p.q-gone)};for(const r of use)if(shBusy(D,r,s)&&V[`x${p.i}_${r}`])V[`x${p.i}_${r}`][id]=1}
+    if(price!==null){C['m'+s]={max:0};V.y['m'+s]=-1;for(const r of use)if(shBusy(D,r,s)&&V['n'+r])V['n'+r]['m'+s]=1}}
+  const H=opt.hold?.[k]||{};for(const r in H)for(const t of['n','z'])if(V[t+r]){C['h'+t+r]={equal:H[r][t]};V[t+r]['h'+t+r]=1}
+  if(opt.prev)for(const s of use)for(const p of pool){const v=V[`x${p.i}_${s}`],o=opt.prev.x[s]?.[p.i]||0;if(v&&o&&!opt.done?.[k+'_'+s]){C[`d${p.i}_${s}`]={min:o};v[`d${p.i}_${s}`]=1;V[`d${p.i}_${s}`]={[`d${p.i}_${s}`]:1,cost:.5}}}
+  const r=YALPS.solve({direction:'minimize',objective:'cost',constraints:C,variables:V,integers:true},{timeout:2500,maxIterations:60000,tolerance:0});
+  if(r.status!=='optimal')return{ok:false,late:r.status==='timedout'};
+  const o={x:{},n:{},z:{},N:0,ok:true};for(const[v,q]of r.variables){const u=Math.round(q);if(!u)continue;if(v==='y')o.N=u;else if(v[0]==='x'){const[i,s]=v.slice(1).split('_');(o.x[s]??={})[i]=u}else if(v[0]==='n')o.n[v.slice(1)]=u;else if(v[0]==='z')o.z[v.slice(1)]=u}
+  o.cost=o.N*(price??0)+Object.values(o.z).reduce((a,b)=>a+b,0)*(rent??0);return o}
+// least cost for each number of new pieces, both kinds together
+function shFront(D,opt={}){const F=[0,1].map(k=>{const L=[],a=shKind(D,k,opt);if(!a.ok)return a.late?'late':null;L.push(a);const st=Math.max(1,Math.ceil(a.N/25));let c=a.N-st;while(D.P[k][0]!==null&&L[L.length-1].N>0){const b=shKind(D,k,opt,Math.max(0,c));if(!b.ok)break;if(b.N<L[L.length-1].N)L.push(b);c=b.N-st;if(b.N===0)break}return L});
+  if(F.some(f=>f===null||f==='late'))return{ok:false,late:F.includes('late'),bad:F.map(f=>f===null)};
+  const P=[];for(const a of F[0])for(const b of F[1])P.push({N:a.N+b.N,cost:a.cost+b.cost,K:[a,b]});P.sort((a,b)=>a.cost-b.cost||a.N-b.N);let m=1e9;return{ok:true,L:P.filter(p=>p.N<m&&(m=p.N,true))}}
+// one show at a time in date order, new pieces kept for later shows
+function shStep(D,opt={}){const T=D.S.map((_,i)=>i).sort((a,b)=>D.S[a].a-D.S[b].a||D.S[a].b-D.S[b].b);let cost=0,N=0;for(const k of[0,1]){const fix={...opt.fix},hold={...opt.hold?.[k]},done={...opt.done},use=[];let last=null;for(const s of T){use.push(s);last=shKind(D,k,{...opt,only:[...use],fix,hold:{[k]:hold},done});if(!last.ok)return null;fix[s]=last.x[s]||{};hold[s]={n:last.n[s]||0,z:last.z[s]||0};done[k+'_'+s]=1}cost+=last.cost;N+=last.N}return{cost,N}}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>Math.round(n).toLocaleString('en-US'),esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),KEY='goodmarket-share-1',K=['展板','展示台'],U=['片','座'],N=(v,a,b)=>Math.min(b,Math.max(a,Math.round(+v)||0)),O=v=>v===null||v===undefined||String(v).trim()===''?null:N(v,0,99999),T=(v,n)=>String(v??'').slice(0,n),DT=v=>/^\d{4}-\d\d-\d\d$/.test(v)?v:'';
+const day=s=>Math.round(Date.UTC(...s.split('-').map((x,i)=>i===1?x-1:+x))/864e5),md=s=>s?`${+s.slice(5,7)}/${+s.slice(8)}`:'未填',A1='60×85';
+const DEMO=()=>({S:[['全國創新商業專題競賽決賽','2024-03-22','2024-03-22',21,A1,0],['設計學院五系畢業聯展','2024-05-01','2024-05-05',80,A1,22],['建築與室內設計系畢業展','2024-05-09','2024-05-14',60,'85×120',20],['通識中心成果展','2024-05-29','2024-05-29',20,A1,0],['創意生活設計系工藝展','2024-06-08','2024-06-14',0,A1,20]].map(([m,a,b,w,z,n],i)=>({id:i+1,m,a,b,w,z,n,e:40})),B:[{id:1,k:0,m:'圖書館白色展板',z:'90×200',q:52,p:'圖書館'},{id:2,k:1,m:'圖書館黑色展示櫃',z:'45×45',q:18,p:'圖書館'}],P:[[null,360],[2000,4800]],nz:['90×180','45×45'],turn:2,R:[],demo:0});
+const LOG=[['out',1,1,11,0,0,'2024-03-21'],['in',1,1,11,0,0,'2024-03-23'],['out',2,1,40,0,0,'2024-04-30'],['out',2,2,18,0,0,'2024-04-30'],['in',2,1,36,3,1,'2024-05-06'],['in',2,2,17,1,0,'2024-05-06'],['fix',0,1,2,0,0,'2024-05-08']];
+function tidy(o){const d=DEMO(),L=(v,n)=>(Array.isArray(v)?v:[]).filter(x=>x&&typeof x==='object').slice(0,n);const s=L(o.S,8).map((x,i)=>{const a=DT(x.a),b=DT(x.b);return{id:N(x.id,1,9999)||i+1,m:T(x.m,24),a,b:a&&b&&b<a?a:b,w:N(x.w,0,300),z:T(x.z,14)||A1,n:N(x.n,0,100),e:N(x.e,1,300)}}),b=L(o.B,8).map((x,i)=>({id:N(x.id,1,9999)||i+1,k:N(x.k,0,1),m:T(x.m,20),z:T(x.z,14),q:N(x.q,0,500),p:T(x.p,20)}));
+  const P=d.P.map((p,k)=>Array.isArray(o.P?.[k])?[O(o.P[k][0]),O(o.P[k][1])]:p);return{S:s,B:b,P,nz:d.nz.map((z,k)=>T(o.nz?.[k]??z,14)),turn:N(o.turn??2,0,60),demo:o.demo?1:0,R:L(o.R,300).filter(r=>['out','in','fix'].includes(r.t)&&b.some(x=>x.id===r.b)&&(r.t==='fix'||s.some(x=>x.id===r.s))&&DT(r.d)).map(r=>({t:r.t,s:N(r.s,0,9999),b:N(r.b,1,9999),n:N(r.n,0,999),f:N(r.f,0,999),x:N(r.x,0,999),d:DT(r.d),w:T(r.w,20)}))}}
+let F=DEMO(),W=[],at=null,Q=null;try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.S))F=tidy(o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(F))}catch(e){}};
+const sum=(f,g)=>F.R.filter(f).reduce((a,r)=>a+g(r),0),stat=b=>{const o=sum(r=>r.b===b.id&&r.t==='out',r=>r.n),i=sum(r=>r.b===b.id&&r.t==='in',r=>r.n+r.f+r.x),x=sum(r=>r.b===b.id&&r.t==='in',r=>r.x),f=sum(r=>r.b===b.id&&r.t==='in',r=>r.f)-sum(r=>r.b===b.id&&r.t==='fix',r=>r.n);return{out:o-i,fix:f,bad:x,home:b.q-(o-i)-f-x}},owe=(s,b)=>sum(r=>r.s===s&&r.b===b&&r.t==='out',r=>r.n)-sum(r=>r.s===s&&r.b===b&&r.t==='in',r=>r.n+r.f+r.x);
+const good=()=>F.S.filter(s=>s.a&&s.b),count=(p,k)=>p.K[k],name=s=>esc(s.m||'未命名');
+function solve(){const S=good(),D={S:S.map(s=>({...s,a:day(s.a),b:day(s.b)})),B:F.B,P:F.P,nz:F.nz,turn:F.turn},loss={},fix={};
+  F.R.forEach(r=>{const i=F.B.findIndex(b=>b.id===r.b),s=S.findIndex(x=>x.id===r.s);if(r.t==='in'&&r.f+r.x)(loss[i]??=[]).push({d:day(r.d),n:r.f+r.x});if(r.t==='fix')(loss[i]??=[]).push({d:day(r.d),n:-r.n});if(r.t==='out'&&s>=0){fix[s]??={};fix[s][i]=(fix[s][i]||0)+r.n}});
+  const base=shFront(D);if(!base.ok)return{S,D,bad:base};const done={},hold=[{},{}];F.R.forEach(r=>{if(r.t!=='in')return;const s=S.findIndex(x=>x.id===r.s),k=F.B.find(b=>b.id===r.b).k;if(s<0||F.B.some(b=>b.k===k&&owe(r.s,b.id)>0))return;done[k+'_'+s]=1;const K=base.L[0].K[k];hold[k][s]={n:K.n[s]||0,z:K.z[s]||0}});const opt=F.R.length?{loss,fix,done,hold,prev:{x:base.L[0].K.reduce((a,k)=>{for(const s in k.x)a[s]={...a[s],...k.x[s]};return a},{})}}:{},now=F.R.length?shFront(D,opt):base;return{S,D,base,now,bad:now.ok?null:now,step:shStep(D,opt)}}
+function run(){Q=null;const S=good(),miss=F.S.length-S.length,need=S.some(s=>s.w||s.n);$('s-c1').textContent=F.S.length?`${F.S.length} 場展覽，按此查看或修改`:'還沒有展覽，按此新增';$('s-c2').textContent=F.B.length?F.B.map(b=>`${b.m||'未命名'} ${b.q} ${U[b.k]}`).join('、')+'，按此修改':'還沒有物資，按此新增';
+  gantt(S);$('s-w').hidden=true;$('s-o').innerHTML='';
+  if(!S.length||!need){$('s-v').textContent='請先填寫展覽日期與需求';$('s-t').textContent='';track();save();return}
+  const q=solve();if(q.bad){$('s-v').textContent=q.bad.late?'資料太多，算不完':'物資不夠，排不出來';$('s-t').textContent=q.bad.late?'請把相同尺寸的物資合併成一批，或減少展覽場數。':`${q.bad.bad.map((b,k)=>b?K[k]:'').filter(Boolean).join('、')}不足，或紀錄的取出件數超過當時可用的件數。請增加物資、填寫租金或製作費，或檢查紀錄。`;track();save();return}
+  Q=q;W=q.now.L;if(at===null||at>=W.length)at=0;const p=W[at],a=W[0],l=W[W.length-1],own=p.K.reduce((t,k)=>t+Object.values(k.x).reduce((u,o)=>u+Object.values(o).reduce((v,n)=>v+n,0),0),0),rent=p.K.reduce((t,k)=>t+Object.values(k.z).reduce((u,n)=>u+n,0),0);
+  $('s-v').textContent=!p.N&&!rent?'現有物資就夠，不用租也不用新做':`還要花 ${fmt(p.cost)} 元，新做 ${p.N} 件`;
+  let t=`現有物資共可用 ${own} 件次${rent?`，另租 ${rent} 件次`:''}。`;if(at)t+=`比最省錢的做法多花 ${fmt(p.cost-a.cost)} 元，少做 ${a.N-p.N} 件。`;else if(q.step&&q.step.cost>p.cost)t+=`一場一場排要 ${fmt(q.step.cost)} 元；一起排少花 ${fmt(q.step.cost-p.cost)} 元${q.step.N===p.N?'':q.step.N<p.N?`，但多做 ${p.N-q.step.N} 件`:`，也少做 ${q.step.N-p.N} 件`}。`;else if(q.step&&S.length>1)t+='一場一場排，花費也相同。';
+  if(F.R.length&&q.base.L[0].cost!==a.cost)t+=`依借還紀錄重排後，花費由 ${fmt(q.base.L[0].cost)} 元變為 ${fmt(a.cost)} 元。`;if(miss)t+=`${miss} 場未填日期，沒有列入。`;$('s-t').textContent=t;
+  if(W.length>1){$('s-w').hidden=false;const r=$('s-r');r.max=W.length-1;r.value=at;r.setAttribute('aria-valuetext',`${fmt(p.cost)} 元，新做 ${p.N} 件`)}
+  const cell=(k,s)=>{const o=p.K[k],L=Object.entries(o.x[s]||{}).map(([i,n])=>`${esc(F.B[i].m||'未命名')} ${n} ${U[k]}`);if(o.n[s])L.push(`<b>新做的 ${o.n[s]} ${U[k]}</b>`);if(o.z[s])L.push(`<b>租 ${o.z[s]} ${U[k]}</b>`);return L.join('<br>')||'－'};
+  $('s-o').innerHTML=`<table class="ct" style="margin-top:14px"><thead><tr><th>展覽</th><th>展板</th><th>展示台</th></tr></thead><tbody>${S.map((s,i)=>[s,i]).sort((x,y)=>x[0].a<y[0].a?-1:1).map(([s,i])=>`<tr><th scope="row">${name(s)}</th><td data-l="展板">${cell(0,i)}</td><td data-l="展示台">${cell(1,i)}</td></tr>`).join('')}</tbody></table><p class="note">新做的物資會留給後面的展覽，所以同一件可能出現在好幾場。未計運費、海報輸出與人力。</p>`;track();save()}
+function gantt(S){if(!S.length){$('s-g').innerHTML='';$('s-h').textContent='尚無日期。';return}const L=[...S].sort((x,y)=>x.a<y.a?-1:1),lo=Math.min(...L.map(s=>day(s.a))),hi=Math.max(...L.map(s=>day(s.b)+F.turn))+1,X=d=>(d-lo)/(hi-lo)*100,C=[];L.forEach((x,i)=>L.slice(i+1).forEach(y=>{if(day(y.a)<=day(x.b)+F.turn)C.push([x,y])}));
+  $('s-g').innerHTML=L.map(s=>{const a=day(s.a),b=day(s.b)+1;return`<div class="${C.some(c=>c.includes(s))?'no':''}"><span>${name(s)}<small>${md(s.a)}${s.b===s.a?'':'–'+md(s.b)}</small></span><u aria-hidden="true"><i style="left:${X(a)}%;width:${X(b)-X(a)}%"></i><i style="left:${X(b)}%;width:${F.turn/(hi-lo)*100}%"></i></u></div>`}).join('');
+  $('s-h').innerHTML=C.length?`<b>檔期太近，不能用同一件：</b>${C.map(([x,y])=>`${name(x)}和${name(y)}`).join('、')}。`:L.length>1?`<b>沒有撞期。</b>每場之間都留有 ${F.turn} 天以上整理，同一件物資可以輪流用。`:'';}
+function track(){$('s-s').innerHTML=F.B.map(b=>{const s=stat(b);return`<article class="sci"><div class="tp"><b>${esc(b.m||'未命名')}<small>${b.q} ${U[b.k]}${b.p?'，存放：'+esc(b.p):''}</small></b></div><div class="sst">${[['在庫',s.home],['借出中',s.out],['待修',s.fix],['不能用',s.bad]].map(([t,n])=>`<div><b>${n}</b><small>${t}</small></div>`).join('')}</div></article>`}).join('');
+  const o=$('s-f2').value,p=$('s-f3').value;$('s-f2').innerHTML=F.S.map(s=>`<option value="${s.id}">${name(s)}</option>`).join('');$('s-f3').innerHTML=F.B.map(b=>`<option value="${b.id}">${esc(b.m||'未命名')}</option>`).join('');if(F.S.some(s=>s.id==o))$('s-f2').value=o;if(F.B.some(b=>b.id==p))$('s-f3').value=p;
+  const R=F.R,out=sum(r=>r.t==='out',r=>r.n),ok=sum(r=>r.t==='in',r=>r.n),f=sum(r=>r.t==='in',r=>r.f),x=sum(r=>r.t==='in',r=>r.x),sh=new Set(R.filter(r=>r.t==='out').map(r=>r.s)).size;
+  $('s-q').textContent=!R.length?'尚無實際紀錄':F.demo?'虛構的示範，不是實際成果':`${sh} 場展覽，實際用了 ${out} 件次`;$('s-qt').textContent=!R.length?'等真的有展覽借用時再開始記。':`${F.demo?`${sh} 場展覽取出 ${out} 件次。`:''}歸還良好 ${ok} 件次${f?`、待修 ${f} 件次`:''}${x?`、不能用或遺失 ${x} 件`:''}，${out-ok-f-x} 件尚未歸還。`;
+  $('s-u').innerHTML=[...R].reverse().map(r=>{const b=F.B.find(b=>b.id===r.b),s=F.S.find(s=>s.id===r.s);return`<li><div><b>${{out:'取出',in:'歸還',fix:'修好入庫'}[r.t]} ${r.n+(r.t==='in'?r.f+r.x:0)} ${U[b.k]}</b><small>${r.d.replace(/-/g,'/')}　${esc(b.m||'未命名')}${r.t==='fix'?'':'，'+name(s)}${r.t==='in'&&r.f+r.x?`（良好 ${r.n}、待修 ${r.f}、不能用 ${r.x}）`:''}${r.w?'，'+esc(r.w):''}</small></div></li>`}).join('');
+  $('s-x').hidden=!!R.length;$('s-z').hidden=!R.length;$('s-z').textContent=F.demo?'清除示範紀錄':'復原上一筆';$('s-e').disabled=!R.length;shape()}
+function shape(){const t=$('s-f1').value,s=+$('s-f2').value,b=+$('s-f3').value,B=F.B.find(x=>x.id===b);$('s-l2').hidden=t==='fix';$('s-l6').hidden=$('s-l7').hidden=t!=='in';$('s-l5').firstChild.textContent=t==='in'?'良好':'件數';if(!B)return;let n=0,d='';const S=F.S.find(x=>x.id===s);if(t==='in'){n=owe(s,b);d=S?.b}else if(t==='fix')n=stat(B).fix;else{d=S?.a;if(Q){const i=Q.S.findIndex(x=>x.id===s),j=F.B.indexOf(B);n=Math.max(0,(W[at].K[B.k].x[i]?.[j]||0)-sum(r=>r.t==='out'&&r.s===s&&r.b===b,r=>r.n))}}$('s-f5').value=n;$('s-f6').value=$('s-f7').value=0;$('s-f4').value=d||new Date().toLocaleDateString('sv')}
+for(const i of['s-f1','s-f2','s-f3'])$(i).addEventListener('change',()=>{$('s-fm').textContent='';shape()});
+$('s-f').addEventListener('submit',e=>{e.preventDefault();const say=t=>{$('s-fm').textContent=t},t=$('s-f1').value,s=t==='fix'?0:+$('s-f2').value,b=+$('s-f3').value,B=F.B.find(x=>x.id===b),d=DT($('s-f4').value),n=N($('s-f5').value,0,999),f=t==='in'?N($('s-f6').value,0,999):0,x=t==='in'?N($('s-f7').value,0,999):0,last=F.R.filter(r=>r.b===b).at(-1);
+  if(F.demo)return say('目前是示範紀錄，請先按「清除示範紀錄」。');if(!B||t!=='fix'&&!F.S.some(y=>y.id===s))return say('請先新增展覽與物資。');if(!d)return say('請填寫日期。');if(d>new Date().toLocaleDateString('sv'))return say('日期不能晚於今天，請在實際借還後再記。');if(last&&d<last.d)return say(`日期不能早於上一筆（${last.d.replace(/-/g,'/')}）。`);if(!(n+f+x))return say('請填寫件數。');
+  if(t==='out'&&n>stat(B).home)return say(`在庫只有 ${stat(B).home} ${U[B.k]}。`);if(t==='in'&&n+f+x>owe(s,b))return say(`這場尚未歸還的只有 ${owe(s,b)} ${U[B.k]}。`);if(t==='fix'&&n>stat(B).fix)return say(`待修的只有 ${stat(B).fix} ${U[B.k]}。`);
+  F.R.push({t,s,b,n,f,x,d,w:T($('s-f8').value.trim(),20)});at=null;run();say('已記錄。後面的展覽已重新計算。')});
+function list(){$('s-l').innerHTML=F.S.map((x,i)=>`<article class="sci"><div class="fl2"><label class="w">展覽名稱<input data-s="m${i}" maxlength="24" value="${esc(x.m)}"></label><label>開始<input type="date" data-s="a${i}" value="${x.a}"></label><label>結束<input type="date" data-s="b${i}" value="${x.b}"></label><label>平面作品（件）<input type="number" inputmode="numeric" data-s="w${i}" min="0" max="300" value="${x.w}"></label><label>作品寬×高（公分）<input data-s="z${i}" maxlength="14" value="${esc(x.z)}"></label><label>展示台（座）<input type="number" inputmode="numeric" data-s="n${i}" min="0" max="100" value="${x.n}"></label><label>檯面至少（公分）<input type="number" inputmode="numeric" data-s="e${i}" min="1" max="300" value="${x.e}"></label><button class="scbt dl" type="button" data-ds="${i}" aria-label="刪除${name(x)}">刪除</button></div></article>`).join('');
+  $('s-b').innerHTML=F.B.map((x,i)=>`<article class="sci"><div class="fl2"><label>類型<select data-b="k${i}">${K.map((t,j)=>`<option value="${j}" ${j===x.k?'selected':''}>${t}</option>`).join('')}</select></label><label>名稱<input data-b="m${i}" maxlength="20" value="${esc(x.m)}"></label><label>${x.k?'檯面長×寬':'寬×高'}（公分）<input data-b="z${i}" maxlength="14" value="${esc(x.z)}"></label><label>數量<input type="number" inputmode="numeric" data-b="q${i}" min="0" max="500" value="${x.q}"></label><label>存放位置<input data-b="p${i}" maxlength="20" value="${esc(x.p)}"></label><button class="scbt dl" type="button" data-db="${i}" aria-label="刪除${esc(x.m||'未命名')}">刪除</button></div></article>`).join('');
+  $('s-p').innerHTML=K.map((t,k)=>`<div><b>${t}</b><label>租一${U[k]}<input type="number" inputmode="numeric" min="0" data-c="0${k}" value="${F.P[k][0]??''}" placeholder="無"></label><label>新做一${U[k]}<input type="number" inputmode="numeric" min="0" data-c="1${k}" value="${F.P[k][1]??''}" placeholder="無"></label></div>`).join('');document.querySelector('#share [data-g=turn]').value=F.turn}
+let tm=0;const later=()=>{clearTimeout(tm);tm=setTimeout(()=>{at=null;run()},250)};
+$('share').addEventListener('input',e=>{const{s,b,c,g}=e.target.dataset,v=e.target.value;if(s){const x=F.S[+s.slice(1)],k=s[0];x[k]=k==='m'?T(v,24):k==='z'?T(v,14):k==='a'||k==='b'?DT(v):N(v,...{w:[0,300],n:[0,100],e:[1,300]}[k])}else if(b){const x=F.B[+b.slice(1)],k=b[0];x[k]=k==='q'?N(v,0,500):k==='k'?+v:T(v,20);if(k==='k')list()}else if(c)F.P[+c[1]][+c[0]]=O(v);else if(g)F.turn=N(v,0,60);else return;later()});
+$('share').addEventListener('change',e=>{const{s}=e.target.dataset;if(!s||!'ab'.includes(s[0]))return;const x=F.S[+s.slice(1)];if(x.a&&(!x.b||x.b<x.a)){x.b=x.a;list();later()}});
+$('share').addEventListener('click',e=>{const{ds,db}=e.target.dataset;if(ds==null&&db==null)return;const L=ds!=null?F.S:F.B,i=+(ds??db),id=L[i].id;if(F.R.some(r=>ds!=null?r.s===id:r.b===id))return void($('s-m').textContent='已有借還紀錄，不能刪除。');L.splice(i,1);at=null;list();run();$('s-m').textContent='已刪除。'});
+const nid=L=>Math.max(0,...L.map(x=>x.id))+1;
+$('s-a').onclick=()=>{if(F.S.length>=8)return void($('s-m').textContent='最多 8 場。');F.S.push({id:nid(F.S),m:'',a:'',b:'',w:0,z:A1,n:0,e:40});list();run();document.querySelector(`#share [data-s=m${F.S.length-1}]`).focus()};
+$('s-ab').onclick=()=>{if(F.B.length>=8)return void($('s-m').textContent='最多 8 批。');F.B.push({id:nid(F.B),k:0,m:'',z:'90×180',q:0,p:''});list();run();document.querySelector(`#share [data-b=m${F.B.length-1}]`).focus()};
+const twice=(b,t,f)=>{let h=0;$(b).onclick=()=>{if(!h){h=setTimeout(()=>{h=0;$(b).textContent=t},4000);$(b).textContent='再按一次確認';return}clearTimeout(h);h=0;$(b).textContent=t;f()}};
+twice('s-new','清空，填自己的展覽',()=>{F={...DEMO(),S:[],B:[]};at=null;list();run();$('s-d1').open=$('s-d2').open=true;$('s-m').textContent='已清空。請新增展覽與物資。'});twice('s-demo','回到雲科大案例',()=>{F=DEMO();at=null;list();run();$('s-m').textContent='已回到雲科大案例。'});
+$('s-x').onclick=()=>{F=DEMO();F.demo=1;F.R=LOG.map(([t,s,b,n,f,x,d])=>({t,s,b,n,f,x,d,w:''}));at=null;list();run();$('s-fm').textContent='這是虛構的示範：假設五系聯展歸還時，有 1 片展板不能用、4 件待修，後面的展覽會自動重排。'};
+$('s-z').onclick=()=>{F.demo?(F.R=[],F.demo=0):F.R.pop();at=null;run();$('s-fm').textContent='已復原。'};
+$('s-r').addEventListener('input',e=>{at=+e.target.value;run()});
+const down=(t,n,m)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('s-e').onclick=()=>{const q=v=>{v=String(v);if(/^[=+\-@\t]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'};down('\ufeff'+[['日期','動作','展覽','物資','良好','待修','不能用或遺失','負責單位','備註'],...F.R.map(r=>[r.d,{out:'取出',in:'歸還',fix:'修好入庫'}[r.t],F.S.find(s=>s.id===r.s)?.m||'',F.B.find(b=>b.id===r.b)?.m||'',r.n,r.f,r.x,r.w,F.demo?'虛構的示範紀錄':''])].map(r=>r.map(q).join(',')).join('\r\n'),'借還紀錄.csv','text/csv')};
+$('s-j').onclick=()=>{down(JSON.stringify({goodmarket:'share',...F}),'多場共用紀錄.json','application/json');$('s-fm').textContent='已存成檔案。換裝置時，用「開啟檔案」繼續記錄。'};
+$('s-i').onclick=()=>$('s-if').click();$('s-if').onchange=async()=>{const f=$('s-if').files[0];$('s-if').value='';if(!f)return;try{const o=JSON.parse(await f.text());if(o.goodmarket!=='share')throw 0;F=tidy(o);at=null;list();run();$('s-fm').textContent='已開啟檔案。'}catch(e){$('s-fm').textContent='無法開啟。請選擇由這裡存出的檔案。'}};
+list();run();
 }
 </script>
 <script>
